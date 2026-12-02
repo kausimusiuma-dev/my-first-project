@@ -1,6 +1,6 @@
 # S002 (FR) — 2 secondes sur ta langue. Une montagne sur ta balance.
 
-> ⚠️ Source NON vérifiée — voir `SOURCES.md`. Durée : ~35 s. Voix seule.
+> ✅ Source vérifiée (sunnah.com, dorar.net) — voir `SOURCES.md`. Durée : ~35 s. Voix seule.
 
 **[0–3 s – Accroche]** *(texte : « 2 secondes. »)*
 Il existe deux phrases qui prennent deux secondes… et qui pèsent lourd le Jour du Jugement.

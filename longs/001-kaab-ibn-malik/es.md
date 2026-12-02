@@ -1,6 +1,6 @@
 # L001 (ES) — Podía mentir y salvarse. Eligió la verdad.
 
-> ⚠️ Fuentes NO verificadas — ver `SOURCES.md` antes de grabar.
+> ✅ Hadiz verificado (Bujari 4418, Muslim 2769). ⚠️ Algunos detalles quedan por verificar — ver `SOURCES.md`.
 > Duración: 10–12 min. Solo voz, sin música. Sin representar a los Compañeros.
 
 ## Títulos (a elegir)

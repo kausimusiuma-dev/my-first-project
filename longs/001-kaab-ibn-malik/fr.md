@@ -1,6 +1,6 @@
 # L001 (FR) — Il pouvait mentir et être sauvé. Il a choisi la vérité.
 
-> ⚠️ Sources NON vérifiées — voir `SOURCES.md` avant enregistrement.
+> ✅ Hadith vérifié (Bukhârî 4418, Muslim 2769). ⚠️ Quelques détails restent à vérifier — voir `SOURCES.md`.
 > Durée visée : 10–12 min. Voix seule, sans musique. Aucune représentation des Compagnons.
 
 ## Titres (au choix)

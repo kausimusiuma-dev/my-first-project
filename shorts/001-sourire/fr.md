@@ -1,6 +1,6 @@
 # S001 (FR) — Tu as perdu une aumône aujourd'hui… sans le savoir
 
-> ⚠️ Source NON vérifiée — voir `SOURCES.md`. Durée : ~30 s. Voix seule.
+> ✅ Source vérifiée (sunnah.com, dorar.net) — voir `SOURCES.md`. Durée : ~30 s. Voix seule.
 
 **[0–3 s – Accroche]** *(texte à l'écran : « Tu l'as perdue aujourd'hui… »)*
 Aujourd'hui, tu as peut-être raté une aumône… sans même le remarquer.

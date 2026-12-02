@@ -1,6 +1,6 @@
 # S002 (ES) — 2 segundos en tu lengua. Una montaña en tu balanza.
 
-> ⚠️ Fuente NO verificada — ver `SOURCES.md`. Duración: ~35 s. Solo voz.
+> ✅ Fuente verificada (sunnah.com, dorar.net) — ver `SOURCES.md`. Duración: ~35 s. Solo voz.
 
 **[0–3 s – Gancho]** *(texto: «2 segundos.»)*
 Hay dos frases que tardas dos segundos en decir… y pesan muchísimo el Día del Juicio.

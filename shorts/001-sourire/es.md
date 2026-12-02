@@ -1,6 +1,6 @@
 # S001 (ES) — Hoy perdiste una caridad… sin darte cuenta
 
-> ⚠️ Fuente NO verificada — ver `SOURCES.md`. Duración: ~30 s. Solo voz.
+> ✅ Fuente verificada (sunnah.com, dorar.net) — ver `SOURCES.md`. Duración: ~30 s. Solo voz.
 
 **[0–3 s – Gancho]** *(texto en pantalla: «Hoy la perdiste…»)*
 Hoy quizás perdiste una caridad… sin siquiera notarlo.
