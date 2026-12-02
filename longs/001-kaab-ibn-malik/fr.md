@@ -4,6 +4,7 @@
 > Durée visée : 10–12 min. Voix seule, sans musique. Aucune représentation des Compagnons.
 
 ## Titres (au choix)
+- Les Compagnons #1 — Il pouvait mentir au Prophète ﷺ… Il a choisi la vérité
 - Il pouvait mentir au Prophète ﷺ… Il a choisi la vérité
 - 50 jours où personne ne lui parlait — l'histoire de Ka'b ibn Malik
 - Le roi lui a écrit une lettre. Il l'a jetée au feu.

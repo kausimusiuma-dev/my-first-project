@@ -4,6 +4,7 @@
 > Duración: 10–12 min. Solo voz, sin música. Sin representar a los Compañeros.
 
 ## Títulos (a elegir)
+- Los Compañeros #1 — Podía mentirle al Profeta ﷺ… y eligió la verdad
 - Podía mentirle al Profeta ﷺ… y eligió la verdad
 - 50 días sin que nadie le hablara — la historia de Ka'b ibn Malik
 - Un rey le escribió una carta. Él la echó al fuego.
