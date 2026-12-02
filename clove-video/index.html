@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=540, initial-scale=1">
+<title>Гвоздика в кофе</title>
+<style>
+  :root {
+    --bg1: #2a1810;
+    --bg2: #120a06;
+    --cream: #f6e7d2;
+    --gold: #e8a85a;
+    --clove: #8a3f22;
+    --muted: #c9ad8f;
+    --warn: #ff9a6b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 540px; height: 960px; overflow: hidden; background: var(--bg2); }
+  body { font-family: "Inter", "DejaVu Sans", sans-serif; color: var(--cream); }
+  #stage {
+    position: relative; width: 540px; height: 960px; overflow: hidden;
+    background: radial-gradient(120% 80% at 50% 30%, var(--bg1) 0%, var(--bg2) 70%);
+  }
+  #glow { position: absolute; width: 700px; height: 700px; left: -80px; top: 80px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(232,168,90,.22), rgba(232,168,90,0) 60%); }
+  #particles { position: absolute; inset: 0; }
+  .bars { position: absolute; top: 22px; left: 22px; right: 22px; display: flex; gap: 5px; z-index: 5; }
+  .bar { flex: 1; height: 4px; border-radius: 2px; background: rgba(246,231,210,.22); overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--cream); }
+  .scene { position: absolute; inset: 0; padding: 120px 44px 90px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; visibility: hidden; }
+  .el { will-change: transform, opacity; }
+  .kicker { font-size: 17px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 18px; }
+  h1 { font-family: "Inter Display", "Inter", sans-serif; font-size: 62px; line-height: 1.02; font-weight: 800; letter-spacing: -.02em; }
+  h2 { font-family: "Inter Display", "Inter", sans-serif; font-size: 50px; line-height: 1.05; font-weight: 800; letter-spacing: -.02em; margin: 26px 0 18px; }
+  p { font-size: 25px; line-height: 1.38; color: var(--muted); font-weight: 500; max-width: 440px; }
+  p b { color: var(--cream); font-weight: 700; }
+  .num { position: absolute; top: 70px; right: 44px; font-size: 18px; font-weight: 700; color: rgba(246,231,210,.45); }
+  .icon { width: 170px; height: 170px; }
+  .steps { display: flex; flex-direction: column; gap: 16px; width: 100%; margin-top: 10px; }
+  .step { display: flex; align-items: center; gap: 18px; text-align: left; background: rgba(246,231,210,.07);
+    border: 1px solid rgba(246,231,210,.12); border-radius: 22px; padding: 18px 22px; }
+  .step .n { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--gold); color: var(--bg2);
+    font-weight: 800; font-size: 22px; display: grid; place-items: center; }
+  .step span { font-size: 23px; line-height: 1.3; font-weight: 600; }
+  .warn h2 { color: var(--warn); }
+  .note { position: absolute; bottom: 46px; left: 44px; right: 44px; font-size: 15px; line-height: 1.4; color: rgba(246,231,210,.5); text-align: center; }
+  #cupScene .cupwrap { position: relative; width: 300px; height: 330px; margin-bottom: 30px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="glow"></div>
+  <svg id="particles" viewBox="0 0 540 960"></svg>
+  <div class="bars" id="bars"></div>
+
+  <!-- 0. Hook -->
+  <section class="scene" id="cupScene" data-start="0" data-dur="4.6">
+    <div class="cupwrap el" data-d="0">
+      <svg viewBox="0 0 300 330" width="300" height="330">
+        <g id="steam" fill="none" stroke="rgba(246,231,210,.5)" stroke-width="6" stroke-linecap="round">
+          <path id="s1" d="M110 120 q-14 -22 0 -44 q14 -22 0 -44"/>
+          <path id="s2" d="M150 120 q-14 -22 0 -44 q14 -22 0 -44"/>
+          <path id="s3" d="M190 120 q-14 -22 0 -44 q14 -22 0 -44"/>
+        </g>
+        <path d="M232 170 q52 0 52 46 q0 46 -58 46" fill="none" stroke="#f6e7d2" stroke-width="16"/>
+        <path d="M50 140 h200 l-16 140 q-4 34 -40 34 h-88 q-36 0 -40 -34 z" fill="#f6e7d2"/>
+        <ellipse cx="150" cy="142" rx="100" ry="16" fill="#4a2414"/>
+        <ellipse id="ripple" cx="150" cy="142" rx="10" ry="3" fill="none" stroke="#e8a85a" stroke-width="3" opacity="0"/>
+        <g id="drop1"><use href="#cloveShape"/></g>
+        <g id="drop2"><use href="#cloveShape"/></g>
+      </svg>
+    </div>
+    <div class="kicker el" data-d="0.9">Черновик · по мотивам ролика</div>
+    <h1 class="el" data-d="1.1">Гвоздика<br>в кофе</h1>
+    <p class="el" data-d="1.5" style="margin-top:16px;font-size:30px;color:var(--gold);font-weight:700">Что будет?</p>
+  </section>
+
+  <!-- 1. Antioxidants -->
+  <section class="scene" data-start="4.6" data-dur="4.6">
+    <div class="num">1 / 4</div>
+    <svg class="icon el" data-d="0" viewBox="0 0 170 170">
+      <path d="M85 14 l58 22 v46 q0 50 -58 74 q-58 -24 -58 -74 v-46 z" fill="rgba(232,168,90,.16)" stroke="#e8a85a" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M58 86 l18 18 l38 -40" fill="none" stroke="#f6e7d2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <h2 class="el" data-d="0.25">Антиоксиданты</h2>
+    <p class="el" data-d="0.5">В гвоздике много <b>эвгенола</b>, и это одна из самых богатых антиоксидантами специй.</p>
+  </section>
+
+  <!-- 2. Aroma, less sugar -->
+  <section class="scene" data-start="9.2" data-dur="4.6">
+    <div class="num">2 / 4</div>
+    <svg class="icon el" data-d="0" viewBox="0 0 170 170" fill="none" stroke-linecap="round">
+      <path d="M40 120 q-18 -26 0 -52 q18 -26 0 -52" stroke="#e8a85a" stroke-width="8"/>
+      <path d="M85 130 q-18 -26 0 -52 q18 -26 0 -52" stroke="#f6e7d2" stroke-width="8"/>
+      <path d="M130 120 q-18 -26 0 -52 q18 -26 0 -52" stroke="#e8a85a" stroke-width="8"/>
+      <path d="M30 150 h110" stroke="rgba(246,231,210,.4)" stroke-width="6"/>
+    </svg>
+    <h2 class="el" data-d="0.25">Пряный аромат</h2>
+    <p class="el" data-d="0.5">Кофе становится тёплым и пряным, и можно класть <b>меньше сахара</b>.</p>
+  </section>
+
+  <!-- 3. Digestion -->
+  <section class="scene" data-start="13.8" data-dur="4.6">
+    <div class="num">3 / 4</div>
+    <svg class="icon el" data-d="0" viewBox="0 0 170 170" fill="none">
+      <circle cx="85" cy="85" r="62" stroke="#e8a85a" stroke-width="6" fill="rgba(232,168,90,.12)"/>
+      <path d="M55 92 q15 -24 30 0 t30 0" stroke="#f6e7d2" stroke-width="8" stroke-linecap="round"/>
+    </svg>
+    <h2 class="el" data-d="0.25">Пищеварение</h2>
+    <p class="el" data-d="0.5">Гвоздику <b>традиционно</b> используют, чтобы уменьшить тяжесть и вздутие после еды.</p>
+  </section>
+
+  <!-- 4. Blood sugar -->
+  <section class="scene" data-start="18.4" data-dur="4.6">
+    <div class="num">4 / 4</div>
+    <svg class="icon el" data-d="0" viewBox="0 0 170 170" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M85 18 q44 56 44 86 a44 44 0 0 1 -88 0 q0 -30 44 -86 z" stroke="#e8a85a" stroke-width="6" fill="rgba(232,168,90,.12)"/>
+      <path d="M62 112 l16 -14 l14 10 l18 -22" stroke="#f6e7d2" stroke-width="7"/>
+    </svg>
+    <h2 class="el" data-d="0.25">Сахар в крови</h2>
+    <p class="el" data-d="0.5">Первые исследования <b>обнадёживают</b>, но надёжных данных пока мало.</p>
+  </section>
+
+  <!-- 5. How to -->
+  <section class="scene" data-start="23" data-dur="5.4">
+    <div class="kicker el" data-d="0">Как добавить</div>
+    <div class="steps">
+      <div class="step el" data-d="0.3"><div class="n">1</div><span>1–2 бутона в турку во время варки</span></div>
+      <div class="step el" data-d="0.7"><div class="n">2</div><span>Или щепотку молотой гвоздики в чашку</span></div>
+      <div class="step el" data-d="1.1"><div class="n">3</div><span>Дайте настояться 2–3 минуты</span></div>
+    </div>
+  </section>
+
+  <!-- 6. Caution -->
+  <section class="scene warn" data-start="28.4" data-dur="5.2">
+    <svg class="icon el" data-d="0" viewBox="0 0 170 170" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M85 22 l68 120 h-136 z" stroke="#ff9a6b" stroke-width="7" fill="rgba(255,154,107,.12)"/>
+      <path d="M85 70 v34" stroke="#f6e7d2" stroke-width="9"/>
+      <circle cx="85" cy="122" r="5" fill="#f6e7d2"/>
+    </svg>
+    <h2 class="el" data-d="0.25">Осторожно</h2>
+    <p class="el" data-d="0.5">Не больше <b>2–3 бутонов в день</b>.</p>
+    <p class="el" data-d="0.8" style="margin-top:14px">Если пьёте <b>разжижающие кровь</b> препараты, беременны или есть болезни печени, сначала спросите врача.</p>
+  </section>
+
+  <!-- 7. Outro -->
+  <section class="scene" data-start="33.6" data-dur="4.4">
+    <svg class="el" data-d="0" viewBox="0 0 170 120" width="200" height="140"><use href="#cloveShape" transform="translate(30 60) rotate(-35) scale(1.6)"/><use href="#cloveShape" transform="translate(100 70) rotate(20) scale(1.6)"/></svg>
+    <h1 class="el" data-d="0.25" style="font-size:54px;margin-top:20px">Попробуйте<br>завтра утром</h1>
+    <p class="el" data-d="0.6" style="margin-top:18px">Сохраните, чтобы не забыть</p>
+    <div class="note el" data-d="0.9">Черновик по мотивам ролика доктора. Не является медицинской рекомендацией.</div>
+  </section>
+
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <g id="cloveShape">
+        <path d="M-3 0 L-2 30 Q0 34 2 30 L3 0 Z" fill="#6e2f17"/>
+        <circle cx="0" cy="-4" r="7" fill="#8a3f22"/>
+        <circle cx="-7" cy="-2" r="4" fill="#a24d29"/>
+        <circle cx="7" cy="-2" r="4" fill="#a24d29"/>
+        <circle cx="0" cy="-11" r="4" fill="#a24d29"/>
+      </g>
+    </defs>
+  </svg>
+</div>
+
+<script>
+const TOTAL = 38;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const easeOut = x => 1 - Math.pow(1 - x, 3);
+const easeIn = x => x * x * x;
+const scenes = [...document.querySelectorAll('.scene')].map(s => ({
+  node: s, start: +s.dataset.start, dur: +s.dataset.dur,
+  els: [...s.querySelectorAll('.el')].map(e => ({ node: e, d: +e.dataset.d || 0 }))
+}));
+
+const bars = document.getElementById('bars');
+scenes.forEach(() => { const b = document.createElement('div'); b.className = 'bar'; b.innerHTML = '<i></i>'; bars.appendChild(b); });
+const barFills = [...bars.querySelectorAll('i')];
+
+// Floating background cloves, deterministic.
+const P = document.getElementById('particles');
+const parts = Array.from({ length: 14 }, (_, i) => {
+  const r = n => { const x = Math.sin(i * 127.1 + n * 311.7) * 43758.5453; return x - Math.floor(x); };
+  const g = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+  g.setAttribute('href', '#cloveShape');
+  g.setAttribute('opacity', (0.10 + r(1) * 0.14).toFixed(2));
+  P.appendChild(g);
+  return { g, x: r(2) * 540, y: r(3) * 960, sp: 8 + r(4) * 18, rot: r(5) * 360, vr: (r(6) - .5) * 30, s: .7 + r(7) * .8 };
+});
+
+function render(t) {
+  parts.forEach(p => {
+    const y = ((p.y - p.sp * t) % 1040 + 1040) % 1040 - 40;
+    p.g.setAttribute('transform', `translate(${p.x.toFixed(1)} ${y.toFixed(1)}) rotate(${(p.rot + p.vr * t).toFixed(1)}) scale(${p.s})`);
+  });
+  document.getElementById('glow').style.transform = `translate(${Math.sin(t * .4) * 30}px, ${Math.cos(t * .3) * 40}px)`;
+
+  scenes.forEach((s, i) => {
+    const lt = t - s.start;
+    barFills[i].style.width = (clamp(lt / s.dur) * 100) + '%';
+    const on = lt >= 0 && lt < s.dur;
+    s.node.style.visibility = on ? 'visible' : 'hidden';
+    if (!on) return;
+    const out = easeIn(clamp((lt - (s.dur - 0.45)) / 0.45));
+    s.els.forEach(e => {
+      const a = easeOut(clamp((lt - e.d) / 0.55));
+      e.node.style.opacity = (a * (1 - out)).toFixed(3);
+      e.node.style.transform = `translateY(${((1 - a) * 46 - out * 34).toFixed(1)}px) scale(${(0.96 + a * 0.04).toFixed(3)})`;
+    });
+  });
+
+  // Hook scene: cloves drop into the cup, ripple, steam.
+  const drop = (id, t0, x, rot) => {
+    const k = clamp((t - t0) / 0.6);
+    const y = -60 + easeIn(k) * 200;
+    const el = document.getElementById(id);
+    el.setAttribute('transform', `translate(${x} ${y.toFixed(1)}) rotate(${rot + k * 90})`);
+    el.setAttribute('opacity', k >= 1 ? 0 : 1);
+  };
+  drop('drop1', 0.5, 135, -20);
+  drop('drop2', 0.95, 168, 25);
+  const rk = clamp((t - 1.1) / 0.9);
+  const rp = document.getElementById('ripple');
+  rp.setAttribute('rx', 10 + rk * 80); rp.setAttribute('ry', 3 + rk * 12);
+  rp.setAttribute('opacity', rk > 0 && rk < 1 ? (1 - rk).toFixed(2) : 0);
+  ['s1', 's2', 's3'].forEach((id, j) => {
+    const el = document.getElementById(id);
+    const ph = (t * 0.8 + j * 0.33) % 1;
+    el.setAttribute('transform', `translate(0 ${(-ph * 30).toFixed(1)})`);
+    el.setAttribute('opacity', (Math.sin(ph * Math.PI) * 0.9).toFixed(2));
+  });
+}
+
+window.renderAt = render;
+window.TOTAL = TOTAL;
+if (!location.search.includes('capture')) {
+  const t0 = performance.now();
+  (function loop() { render(((performance.now() - t0) / 1000) % TOTAL); requestAnimationFrame(loop); })();
+} else {
+  render(0);
+}
+</script>
+</body>
+</html>
