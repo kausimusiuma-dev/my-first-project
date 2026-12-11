@@ -1,0 +1,11 @@
+# Скопируйте в users.yaml и добавляйте людей командой:  python -m factory.users add <логин>
+users:
+  alex:
+    password_hash: "<заполнит команда factory.users>"
+    monthly_budget_usd: 50
+    # Свои ключи у каждого = свой баланс, никакой путаницы в расходах.
+    # Если ключ не указан, берётся общий из .env
+    keys:
+      OPENROUTER_API_KEY: ""
+      FAL_KEY: ""
+      ELEVENLABS_API_KEY: ""
