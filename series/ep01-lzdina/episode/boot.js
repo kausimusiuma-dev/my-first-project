@@ -1,6 +1,7 @@
 // Builds the timeline from SHOTS and drives rendering.
 let acc=0;
-SHOTS.forEach(sh=>{
+SHOTS.forEach((sh,i)=>{
+ if(window.VOICE){sh.d=VOICE.d[i];if(sh.s)sh.s=VOICE.subs[i];}
  if(!sh.d){const words=sh.s?sh.s[1].split(' ').length:6;sh.d=clamp(1.3+words*.36,3,5)}
  sh.t0=acc;acc+=sh.d;sh.t1=acc;
  if(sh.s&&!Array.isArray(sh.s[0]))sh.subs=[[sh.t0+.15,sh.t1-.1,sh.s[0],sh.s[1]]];

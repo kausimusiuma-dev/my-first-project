@@ -1,2 +1,4 @@
 series/**/render.log
 series/**/episode.mp4
+series/**/voice/*.wav
+series/**/voice/*.m4a

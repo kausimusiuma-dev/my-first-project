@@ -93,9 +93,9 @@ const sea_=(o)=>(t,u,p)=>sea(t,u,p,o);
 
 const SHOTS=[
 /* ===== HOOK & INTRO (from approved pilot) ===== */
-{d:3.6,s:[[0.15,1.7,'norm','Ты один посреди *океана*…'],[1.7,3.6,'shock','И ЛЁД ТРЕСКАЕТСЯ!']],f:(t,u,p)=>{const k=u-1.55;
+{d:3.6,s:[[0.15,1.7,'norm','Ты один посреди *океана*…'],[1.7,3.6,'shock','И ЛЁД ТРЕСКАЕТСЯ!']],f:(t,u,p)=>{const H=window.VOICE?VOICE.hook-.05:1.55,k=u-H;
  sea(t,u,p,{cam:[960,640,2.1+.25*ease(p)],shake:k>0?Math.exp(-k*3)*18:0,hero:{e:k>0?'shock':'worry',mouth:k>0?'shock':'flat',pose:k>0?'hug':'stand',squash:k>0&&k<.25?-.08*Math.sin(k/.25*Math.PI):0,pom:k>0?Math.sin(k*20)*20*Math.exp(-k*3):0,armL:k>0?-55:0,armR:k>0?55:0},
-  props:{crack:(u-.9)/.65,chips:k}});$('flash').style.opacity=k>0?Math.max(0,.6-k*3):0;}},
+  props:{crack:(u-H+.65)/.65,chips:k}});$('flash').style.opacity=k>0?Math.max(0,.6-k*3):0;}},
 {d:3.8,s:['big','Целый год. Одна льдина. *Никого* вокруг.'],f:(t,u,p)=>sea(t,u,p,{cam:[960,720,3.2-2.85*eOut(p*1.2)],rock:2,hero:{e:'worry'}})},
 {d:3.6,s:null,f:(t,u,p)=>{card(t,u,p,{art:A.timurWave,snow:1});rig(pose('wave',t,u,{e:'calm',look:-10}));
  const a=back(u/.35);$('title1').style.opacity=lin(u/.15);$('title1').style.transform=`scale(${a}) rotate(${(1-lin(u/.35))*-8}deg)`;
