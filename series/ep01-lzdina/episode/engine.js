@@ -58,7 +58,7 @@ function rig(o){
  const sq=o.squash||0;
  $('torso').setAttribute('transform',`translate(0 ${o.sit?70:0}) translate(180 450) scale(${1+sq*.5} ${1-sq}) translate(-180 -450)`);
  $('legs').setAttribute('opacity',o.sit?0:1);$('legsSit').setAttribute('opacity',o.sit?1:0);
- $('plaid').setAttribute('opacity',o.plaid?1:0);$('sweat').setAttribute('opacity',o.sweat?1:0);$('frost').setAttribute('opacity',o.frost?1:0);
+ $('plaid').setAttribute('opacity',o.plaid?1:0);$('straps').setAttribute('opacity',o.plaid?0:1);$('sweat').setAttribute('opacity',o.sweat?1:0);$('frost').setAttribute('opacity',o.frost?1:0);
  $('handProp').innerHTML=o.prop||'';
 }
 const BLINKS=[];for(let x=1.3;x<800;x+=2.6+((x*7.3)%1.7))BLINKS.push(x);
@@ -120,7 +120,7 @@ function sea(t,u,p,o={}){
  $('aur3').setAttribute('d',`M-600 ${40+Math.sin(t*.5)*30} Q700 ${-120+Math.cos(t*.7)*40} 1500 ${60+Math.sin(t*.6)*30} T2600 ${0+Math.cos(t*.9)*30} L2600 140 Q1200 ${200+Math.sin(t)*20} -600 160Z`);
  const rockA=o.rock??1.5, bob=Math.sin(t*1.1)*8, ang=Math.sin(t*.9)*rockA;
  $('floeG').setAttribute('transform',`translate(960 ${770+bob}) rotate(${ang})`);
- $('floeScale').setAttribute('transform',`scale(${o.floeScale??1} ${Math.max(.6,o.floeScale??1)})`);
+ {const fs=o.floeScale??2.3;$('floeScale').setAttribute('transform',`scale(${fs} ${fs>1?1.15:Math.max(.6,fs)})`)}
  const c=camOf(o.cam,p); let sh=o.shake||0; setCam('cam',c[0]+Math.sin(t*70)*sh,c[1]+Math.cos(t*63)*sh,c[2],(o.rot||0)+Math.sin(t*40)*sh*.05);
  // hero
  if(o.hero===false){$('heroSea').setAttribute('opacity',0)}else{
@@ -135,7 +135,7 @@ function sea(t,u,p,o={}){
  const pr=o.props||{};
  $('iglooG').setAttribute('opacity',pr.igloo!==undefined?1:0);
  $('iglooClipR').setAttribute('y',-220+(1-(pr.igloo??1))*240);$('iglooClipR').setAttribute('height',240);
- $('iglooG').setAttribute('transform',`translate(${pr.iglooX??-170} -8)`);
+ $('iglooG').setAttribute('transform',`translate(${pr.iglooX??-360} -8)`);
  $('blocksG').setAttribute('opacity',pr.blocks?1:0);blocks.forEach((b,i)=>b.setAttribute('opacity',i<(pr.blocks||0)?1:0));
  $('holeG').setAttribute('opacity',pr.hole?1:0);
  $('oldIceG').setAttribute('opacity',pr.oldIce?1:0);
@@ -177,7 +177,7 @@ function face(t,u,p,o={}){show('faceShot');snowFx(FL.snow2,t,o.wind?380:30);
  rig(pose(o.pose||'stand',t,u,o));
 }
 function inside(t,u,p,o={}){show('insideShot');
- $('insideGlow').setAttribute('opacity',(o.glow??1)*(.85+.15*Math.sin(t*9)*Math.sin(t*5)));
+ $('insideGlow').setAttribute('opacity',(o.lamp===0?0:1)*(o.glow??1)*(.85+.15*Math.sin(t*9)*Math.sin(t*5)));$('insideLamp').setAttribute('opacity',o.lamp===0?0:1);
  $('insideHero').setAttribute('transform',`translate(${o.x??620} ${505+(o.sitY||0)}) scale(.95)`);
  rig(pose(o.pose||'stand',t,u,o));
  $('insideShot').setAttribute('transform',`translate(960 540) scale(${mix(1,1.06,ease(p))}) translate(-960 -540)`);

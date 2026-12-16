@@ -26,8 +26,8 @@ svg#sv{position:absolute;inset:0;width:960px;height:540px}
 #label span{background:#fff;border:4px solid #111;border-radius:16px;padding:6px 18px;font-weight:900;font-size:24px;color:#111;box-shadow:0 4px 0 #111}
 #cardT{position:absolute;left:60px;right:60px;top:40px;text-align:center;font-family:'Rubik Mono One',Nunito;font-size:40px;color:#ffd23f;opacity:0;
  text-shadow:0 5px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000;line-height:1.15}
-#listH{position:absolute;left:110px;top:70px;opacity:0}
-#listH div{font-size:36px;font-weight:900;color:#fff;margin:14px 0;text-shadow:0 3px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000;display:flex;align-items:center;gap:18px}
+#listH{position:absolute;left:110px;top:44px;opacity:0}
+#listH div{font-size:36px;font-weight:900;color:#fff;margin:9px 0;text-shadow:0 3px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000;display:flex;align-items:center;gap:18px}
 #listH b{display:inline-flex;width:46px;height:46px;border:4px solid #111;border-radius:12px;background:#fff;align-items:center;justify-content:center;color:#1faa4b;font-size:38px;box-shadow:0 3px 0 #111}
 </style></head><body><div id="stage">
 <svg viewBox="0 0 1920 1080" id="sv">
@@ -65,11 +65,13 @@ svg#sv{position:absolute;inset:0;width:960px;height:540px}
    <path d="M196 436 h22 v36 h-30z" fill="#7a4a2a"/><path d="M262 436 h22 v36 h-30z" fill="#7a4a2a"/>
   </g>
   <g id="torso">
+   <rect id="pack" x="84" y="244" width="192" height="150" rx="34" fill="#8d6e3f"/>
    <path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="#2f7de1"/>
    <path d="M196 236 q34 4 52 14 l10 125 q-30 9-62 11z" fill="#2160b8" stroke="none"/>
    <path d="M124 262 q20-12 40-16 l-6 40 q-18 4-30 12z" fill="#6aaaf5" stroke="none" opacity=".7"/>
    <path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="none"/>
    <line x1="180" y1="232" x2="180" y2="370" stroke-width="5"/>
+   <path id="straps" d="M134 244 l6 124 M226 244 l-6 124" stroke="#5c4524" stroke-width="12"/>
    <g id="plaid" opacity="0"><path d="M100 240 q80-40 160 0 l14 140 q-94 26-188 0z" fill="#c0392b"/><path d="M110 280 h150 M106 320 h158 M150 236 v150 M210 236 v150" stroke="#f1c40f" stroke-width="5"/></g>
    <g id="armL"><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="30"/><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="18" stroke="#2f7de1"/><circle cx="90" cy="372" r="14" fill="#f6c49a"/></g>
    <g id="armR"><path d="M248 255 q30 50 22 110" fill="none" stroke-width="30"/><path d="M248 255 q30 50 22 110" fill="none" stroke-width="18" stroke="#2160b8"/><circle cx="270" cy="372" r="14" fill="#f6c49a"/>
@@ -168,7 +170,7 @@ svg#sv{position:absolute;inset:0;width:960px;height:540px}
    <g id="blocksG" opacity="0"></g>
    <g id="holeG" opacity="0"><ellipse cx="120" cy="2" rx="60" ry="14" fill="#0b1f45" stroke="#111" stroke-width="5"/></g>
    <g id="oldIceG" opacity="0"><path d="M170 -6 l30 -90 l40 30 l30 -70 l60 130z" fill="url(#oldIce)" stroke="#111" stroke-width="6" stroke-linejoin="round"/></g>
-   <g id="potG" opacity="0" transform="translate(160 -4)"><use href="#lamp"/><g transform="translate(0 -40)"><use href="#pot"/></g><g id="steam" fill="none" stroke="#fff" stroke-width="5" opacity=".7"></g></g>
+   <g id="potG" opacity="0" transform="translate(160 -4)"><use href="#lamp"/><g id="steam" fill="none" stroke="#fff" stroke-width="5" opacity=".7"></g></g>
    <g id="sealG" opacity="0"><use href="#seal"/></g>
    <g id="heroSea"><use href="#timur"/></g>
    <g id="nearBear" opacity="0"><use href="#bear"/></g>
@@ -199,7 +201,7 @@ svg#sv{position:absolute;inset:0;width:960px;height:540px}
  <g stroke="#4f6f98" stroke-width="5" fill="none"><path d="M120 820 Q960 0 1800 820"/><path d="M300 620 Q960 100 1620 620"/><path d="M520 420 Q960 160 1400 420"/></g>
  <rect x="0" y="900" width="1920" height="180" fill="#dfe9f5" stroke="#111" stroke-width="6"/>
  <circle id="insideGlow" cx="1250" cy="820" r="520" fill="url(#warm)"/>
- <g transform="translate(1250 905) scale(1.6)"><use href="#lamp"/></g>
+ <g id="insideLamp" transform="translate(1250 905) scale(1.6)"><use href="#lamp"/></g>
  <g id="insideHero" transform="translate(620 505) scale(.95)"><use href="#timur"/></g>
 </g>
 
@@ -280,7 +282,7 @@ svg#sv{position:absolute;inset:0;width:960px;height:540px}
 </g>
 </svg>
 <div id="title1">ЧТО ЕСЛИ…</div>
-<div id="title2">ты 10 лет живёшь на дрейфующей льдине?</div>
+<div id="title2">ты целый год живёшь на дрейфующей льдине?</div>
 <div id="cardT"></div><div id="listH"></div>
 <div id="label"><span></span></div>
 <div id="vig"></div><div id="sub"></div><div id="flash"></div><div id="fade"></div>
