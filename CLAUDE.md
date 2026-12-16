@@ -8,3 +8,9 @@ Rules:
 - Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
 - After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).
 - A committed graphify-out/graph.json is rewritten whole on every build, so a large diff to it in a pull request is expected. Do not flag it as churn or suggest skipping the graph rebuild or its hooks.
+
+## Видео для канала «Laisse une trace»
+
+- Отвечай пользователю по-русски.
+- Каждый сделанный ролик сразу записывай в `videos/`: строка в каталоге `videos/README.md` и отдельный файл серии `videos/epNN-<slug>.md`. В файле — французский текст и русский перевод всего: озвучка по таймингам, текст на экране, название, описание, хэштеги, закреплённый комментарий, источник (хадис/аят с номером).
+- Пользователю нужен русский перевод каждого ролика, чтобы знать, о чём он. Когда спрашивают о ролике или делают следующую серию, сначала прочитай `videos/`.
