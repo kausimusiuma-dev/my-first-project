@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#1d2b4a;font-family:Arial,sans-serif;color:#fff}
+.row{display:flex;gap:20px;padding:24px;justify-content:center}
+.card{background:linear-gradient(#2e4a7d,#16233f);border-radius:24px;width:300px;text-align:center;padding-bottom:16px}
+h2{margin:6px 0 2px;font-size:26px}p{margin:0 10px;font-size:15px;opacity:.85}svg{display:block;margin:auto}
+</style></head><body><div class="row" id="row"></div><script>
+const V=[
+ {n:'А. Тимур',d:'оригинал: оранжевая шапка, синяя куртка',hat:'beanie',hc:'#ff7a1a',hb:'#e0600a',pom:'#ffd23f',jc:'#2f7de1',pants:'#2b2f45'},
+ {n:'Б. Тимур с шарфом',d:'зелёная шапка, шарф, рюкзак, веснушки',hat:'beanie',hc:'#2fbf71',hb:'#1f9457',pom:'#fff',jc:'#f2f2f2',pants:'#34495e',scarf:'#e63946',pack:1,freck:1},
+ {n:'В. Тимур в ушанке',d:'шапка-ушанка, красная куртка',hat:'ushanka',hc:'#8a5a33',hb:'#d9c3a5',jc:'#d62828',pants:'#1f2a44'},
+ {n:'Г. Тимур постарше',d:'подросток: кепка, очки, худи',hat:'cap',hc:'#3a86ff',hb:'#265dbe',jc:'#6c3fc4',pants:'#2b2f45',glasses:1,hair:'#3b2414'},
+];
+function arm(x1,c,dir){const p=`M${x1} 255 q${-30*dir} 50 ${-22*dir} 110`;return `<path d="${p}" fill="none" stroke-width="30"/><path d="${p}" fill="none" stroke-width="18" stroke="${c}"/>`}
+function svg(v){let s=`<svg width="300" height="440" viewBox="20 10 320 480" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="180" cy="478" rx="95" ry="14" fill="#0d1628" stroke="none"/>`;
+ if(v.pack) s+=`<rect x="92" y="250" width="176" height="120" rx="30" fill="#8d6e3f"/>`;
+ s+=`<rect x="140" y="360" width="34" height="95" rx="14" fill="${v.pants}"/><rect x="186" y="360" width="34" height="95" rx="14" fill="${v.pants}"/>
+<path d="M128 450 h50 v22 h-58 q0-22 8-22z" fill="#7a4a2a"/><path d="M182 450 h50 q8 0 8 22 h-58z" fill="#7a4a2a"/>
+<path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="${v.jc}"/><line x1="180" y1="232" x2="180" y2="370" stroke-width="5"/>`;
+ if(v.hat==='cap') s+=`<path d="M150 250 q30 30 60 0" fill="none" stroke-width="5"/><rect x="150" y="310" width="60" height="30" rx="8" fill="none" stroke-width="5"/>`;
+ s+=arm(112,v.jc,1)+arm(248,v.jc,-1)+`<circle cx="90" cy="372" r="14" fill="#f6c49a"/><circle cx="270" cy="372" r="14" fill="#f6c49a"/>`;
+ if(v.pack) s+=`<path d="M125 248 l10 110 M235 248 l-10 110" stroke="#5c4524" stroke-width="12"/>`;
+ if(v.scarf) s+=`<path d="M118 238 q62 30 124 0 l-4 26 q-58 26-116 0z" fill="${v.scarf}"/><path d="M200 255 l10 60 l22-4 l-8-58z" fill="${v.scarf}"/>`;
+ s+=`<circle cx="180" cy="160" r="88" fill="#f6c49a"/>`;
+ if(v.hat==='beanie') s+=`<path d="M92 140 q88-110 176 0 z" fill="${v.hc}"/><rect x="88" y="128" width="184" height="26" rx="13" fill="${v.hb}"/><circle cx="180" cy="52" r="20" fill="${v.pom}"/>`;
+ if(v.hat==='ushanka') s+=`<path d="M90 135 q90-120 180 0 z" fill="${v.hc}"/><rect x="84" y="118" width="192" height="34" rx="17" fill="${v.hb}"/><path d="M90 145 q-12 60 10 85 q20-10 22-40 q-4-30-10-45z" fill="${v.hb}"/><path d="M270 145 q12 60-10 85 q-20-10-22-40 q4-30 10-45z" fill="${v.hb}"/>`;
+ if(v.hat==='cap') s+=`<path d="M96 138 q-4-70 84-72 q88 2 84 72z" fill="${v.hair}"/><path d="M100 122 q80-100 160 0z" fill="${v.hc}"/><path d="M100 122 h-50 q0 14 20 16 h40z" fill="${v.hb}"/>`;
+ s+=`<ellipse cx="148" cy="180" rx="11" ry="15" fill="#111" stroke="none"/><ellipse cx="212" cy="180" rx="11" ry="15" fill="#111" stroke="none"/>
+<circle cx="152" cy="175" r="4" fill="#fff" stroke="none"/><circle cx="216" cy="175" r="4" fill="#fff" stroke="none"/>`;
+ if(v.glasses) s+=`<circle cx="148" cy="180" r="24" fill="none" stroke-width="5"/><circle cx="212" cy="180" r="24" fill="none" stroke-width="5"/><line x1="172" y1="180" x2="188" y2="180" stroke-width="5"/>`;
+ s+=`<circle cx="125" cy="210" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/><circle cx="235" cy="210" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/>`;
+ if(v.freck) s+=[[120,200],[130,212],[112,214],[240,200],[230,212],[248,214]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="#b5651d" stroke="none"/>`).join('');
+ s+=`<path d="M160 215 q20 18 40 0" fill="none"/></svg>`;return s}
+document.getElementById('row').innerHTML=V.map(v=>`<div class="card">${svg(v)}<h2>${v.n}</h2><p>${v.d}</p></div>`).join('');
+</script></body></html>
