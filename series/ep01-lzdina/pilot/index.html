@@ -1,160 +1,349 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Серия 1 — пилот</title>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+<!doctype html><html><head><meta charset="utf-8"><title>Серия 1: пилот v2</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,700;0,900;1,800&family=Rubik+Mono+One&display=swap" rel="stylesheet">
 <style>
 html,body{margin:0;background:#000;overflow:hidden}
 #stage{width:960px;height:540px;position:relative;overflow:hidden;font-family:Nunito,Arial,sans-serif}
-svg{position:absolute;inset:0;width:960px;height:540px}
-#sub{position:absolute;left:60px;right:60px;bottom:22px;text-align:center;color:#fff;font-size:24px;font-weight:900;line-height:1.25;
- text-shadow:0 0 6px #000,0 2px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
-#title{position:absolute;left:0;right:0;top:40px;text-align:center;color:#fff;font-weight:900;font-size:40px;text-shadow:0 3px 0 #000,0 0 12px #000;opacity:0}
+svg#sv{position:absolute;inset:0;width:960px;height:540px}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
 #fade{position:absolute;inset:0;background:#000;opacity:0}
+/* subtitles */
+#sub{position:absolute;left:40px;right:40px;bottom:30px;text-align:center;line-height:1.15}
+#sub .w{display:inline-block;margin:0 .14em;transform-origin:50% 80%}
+.norm{color:#fff;font-size:30px;font-weight:900;text-shadow:0 3px 0 #000,0 0 3px #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
+.norm .hi{color:#ffd23f}
+.shock{color:#ff3b30;font-size:50px;font-family:'Rubik Mono One',Nunito;letter-spacing:1px;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000,0 0 18px rgba(255,59,48,.7)}
+.whisper{color:#bcd3ff;font-size:28px;font-style:italic;font-weight:800;text-shadow:0 2px 0 #000,0 0 10px #000;letter-spacing:.5px}
+.whisper .hi{color:#ff5a4e}
+.big{color:#fff;font-size:44px;font-weight:900;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000}
+.big .hi{color:#5fd3ff}
+#title1,#title2{position:absolute;left:0;right:0;text-align:center;opacity:0}
+#title1{top:150px;font-family:'Rubik Mono One',Nunito;font-size:78px;color:#ffd23f;text-shadow:0 6px 0 #000,4px 0 0 #000,-4px 0 0 #000,0 -4px 0 #000}
+#title2{top:270px;font-size:40px;font-weight:900;color:#fff;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000}
+#label{position:absolute;left:0;right:0;top:26px;text-align:center;opacity:0}
+#label span{background:#fff;border:4px solid #111;border-radius:16px;padding:6px 18px;font-weight:900;font-size:24px;color:#111;box-shadow:0 4px 0 #111}
 </style></head><body><div id="stage">
 <svg viewBox="0 0 1920 1080" id="sv">
 <defs>
- <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b22"/><stop offset="1" stop-color="#1b2d5c"/></linearGradient>
- <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f45"/><stop offset="1" stop-color="#050a1c"/></linearGradient>
- <radialGradient id="moonGlow"><stop offset="0" stop-color="#fff7d6" stop-opacity=".55"/><stop offset="1" stop-color="#fff7d6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05081c"/><stop offset=".7" stop-color="#16295a"/><stop offset="1" stop-color="#2a4a86"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10275a"/><stop offset="1" stop-color="#030716"/></linearGradient>
+ <linearGradient id="iceTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8e8fa"/></linearGradient>
+ <linearGradient id="iceSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb9e6"/><stop offset="1" stop-color="#3f6fa8"/></linearGradient>
+ <radialGradient id="moonGlow"><stop offset="0" stop-color="#fff7d6" stop-opacity=".6"/><stop offset="1" stop-color="#fff7d6" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ocean" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#2a6db3"/><stop offset="1" stop-color="#123a6e"/></radialGradient>
+ <radialGradient id="faceShade" cx=".38" cy=".35" r=".75"><stop offset=".6" stop-color="#f6c49a" stop-opacity="0"/><stop offset="1" stop-color="#d9946a" stop-opacity=".8"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+ <!-- ===== TIMUR (cel-shaded) ===== -->
  <g id="timur" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="180" cy="474" rx="90" ry="12" fill="#000" opacity=".25" stroke="none"/>
   <rect x="140" y="360" width="34" height="95" rx="14" fill="#2b2f45"/><rect x="186" y="360" width="34" height="95" rx="14" fill="#2b2f45"/>
+  <rect x="200" y="365" width="14" height="85" fill="#1c1f30" stroke="none"/>
   <path d="M128 450 h50 v22 h-58 q0-22 8-22z" fill="#7a4a2a"/><path d="M182 450 h50 q8 0 8 22 h-58z" fill="#7a4a2a"/>
-  <path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="#2f7de1"/><line x1="180" y1="232" x2="180" y2="370" stroke-width="5"/>
-  <g id="armL"><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="30"/><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="18" stroke="#2f7de1"/><circle cx="90" cy="372" r="14" fill="#f6c49a"/></g>
-  <g id="armR"><path d="M248 255 q30 50 22 110" fill="none" stroke-width="30"/><path d="M248 255 q30 50 22 110" fill="none" stroke-width="18" stroke="#2f7de1"/><circle cx="270" cy="372" r="14" fill="#f6c49a"/></g>
-  <g id="head">
-   <circle cx="180" cy="160" r="88" fill="#f6c49a"/>
-   <path d="M92 140 q88-110 176 0 z" fill="#ff7a1a"/><rect x="88" y="128" width="184" height="26" rx="13" fill="#e0600a"/><circle cx="180" cy="52" r="20" fill="#ffd23f"/>
-   <g id="eyes"><g id="pupils">
-    <ellipse cx="148" cy="180" rx="11" ry="15" fill="#111" stroke="none"/><ellipse cx="212" cy="180" rx="11" ry="15" fill="#111" stroke="none"/>
-    <circle cx="152" cy="175" r="4" fill="#fff" stroke="none"/><circle cx="216" cy="175" r="4" fill="#fff" stroke="none"/></g></g>
-   <circle cx="125" cy="208" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/><circle cx="235" cy="208" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/>
-   <path id="mouth" d="M160 215 q20 18 40 0" fill="none"/>
+  <g id="torso">
+   <path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="#2f7de1"/>
+   <path d="M196 236 q34 4 52 14 l10 125 q-30 9-62 11z" fill="#2160b8" stroke="none"/>
+   <path d="M124 262 q20-12 40-16 l-6 40 q-18 4-30 12z" fill="#6aaaf5" stroke="none" opacity=".7"/>
+   <path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="none"/>
+   <line x1="180" y1="232" x2="180" y2="370" stroke-width="5"/>
+   <g id="armL"><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="30"/><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="18" stroke="#2f7de1"/><circle cx="90" cy="372" r="14" fill="#f6c49a"/></g>
+   <g id="armR"><path d="M248 255 q30 50 22 110" fill="none" stroke-width="30"/><path d="M248 255 q30 50 22 110" fill="none" stroke-width="18" stroke="#2160b8"/><circle cx="270" cy="372" r="14" fill="#f6c49a"/></g>
+   <g id="head">
+    <circle cx="180" cy="160" r="88" fill="#f6c49a"/>
+    <circle cx="180" cy="160" r="85" fill="url(#faceShade)" stroke="none"/>
+    <circle cx="180" cy="160" r="88" fill="none"/>
+    <path d="M92 140 q88-110 176 0 z" fill="#ff7a1a"/>
+    <path d="M200 66 q50 20 68 74 h-50 q-4-40-18-74z" fill="#e0600a" stroke="none"/>
+    <path d="M120 112 q20-30 50-40" stroke="#ffb37a" stroke-width="8" fill="none"/>
+    <path d="M92 140 q88-110 176 0 z" fill="none"/>
+    <rect x="88" y="128" width="184" height="26" rx="13" fill="#e0600a"/>
+    <g id="pom"><circle cx="180" cy="52" r="20" fill="#ffd23f"/><circle cx="173" cy="45" r="6" fill="#fff6c0" stroke="none"/></g>
+    <g id="eyes"><g id="pupils">
+     <ellipse cx="148" cy="180" rx="11" ry="15" fill="#111" stroke="none"/><ellipse cx="212" cy="180" rx="11" ry="15" fill="#111" stroke="none"/>
+     <circle cx="152" cy="175" r="4" fill="#fff" stroke="none"/><circle cx="216" cy="175" r="4" fill="#fff" stroke="none"/></g></g>
+    <path id="lidL" d="M134 180 q14 6 28 0" fill="none" opacity="0"/><path id="lidR" d="M198 180 q14 6 28 0" fill="none" opacity="0"/>
+    <path id="browL" d="M134 158 q14-8 28 -2" fill="none" stroke-width="5"/><path id="browR" d="M198 156 q14-6 28 2" fill="none" stroke-width="5"/>
+    <circle cx="125" cy="208" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/><circle cx="235" cy="208" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/>
+    <path id="mouth" d="M160 215 q20 18 40 0" fill="none"/>
+   </g>
   </g>
+ </g>
+ <!-- floe -->
+ <g id="floe">
+  <path d="M-330 0 q60-40 310-38 q250-2 330 40 l-30 56 q-300 34-590 0z" fill="url(#iceSide)" stroke="#111" stroke-width="6"/>
+  <path d="M-330 0 q60-40 310-38 q250-2 330 40 q-320 34-640 -2z" fill="url(#iceTop)" stroke="#111" stroke-width="6"/>
+  <path d="M-230 -14 q40-8 70 0 M100 -18 q40-6 80 2 M-60 8 q30 4 60 0" stroke="#c4d9f0" stroke-width="5" fill="none"/>
  </g>
 </defs>
 
-<!-- ============ SEA SCENE ============ -->
-<g id="seaScene">
+<g id="world">
+<!-- ===== SEA SHOTS (shared background) ===== -->
+<g id="seaBG">
  <g id="cam">
-  <rect x="-400" y="-300" width="2720" height="1680" fill="url(#sky)"/>
+  <rect x="-2000" y="-1500" width="6000" height="2300" fill="url(#sky)"/>
   <g id="stars"></g>
-  <circle cx="1660" cy="250" r="220" fill="url(#moonGlow)"/>
-  <circle cx="1660" cy="250" r="80" fill="#fff4c2" stroke="#111" stroke-width="6"/>
-  <circle cx="1630" cy="230" r="14" fill="#efe2a8"/><circle cx="1685" cy="275" r="10" fill="#efe2a8"/>
-  <rect x="-400" y="700" width="2720" height="1000" fill="url(#sea)"/>
-  <g id="moonPath" fill="#fff4c2"></g>
-  <path id="wave1" fill="#13295a" stroke="#0a1636" stroke-width="4"/>
-  <g id="floeGrp">
-   <path d="M650 770 q60-40 310-38 q250-2 330 40 l-30 50 q-300 30-590 0z" fill="#9fc3e6" stroke="#111" stroke-width="6"/>
-   <path d="M650 770 q60-40 310-38 q250-2 330 40 q-320 34-640 -2z" fill="#f3f8ff" stroke="#111" stroke-width="6"/>
-   <path d="M760 760 q40-8 70 0 M1080 756 q40-6 80 2" stroke="#cfe0f3" stroke-width="5" fill="none"/>
-   <g id="hero" transform="translate(807 345) scale(.85)"><use href="#timur"/></g>
-   <g id="qmarks" opacity="0" font-family="Nunito" font-weight="900" font-size="70" fill="#ffd23f" stroke="#111" stroke-width="4">
-    <text x="830" y="420">?</text><text x="1080" y="400">?</text>
-   </g>
+  <g id="aurora" opacity=".35"><path id="aur1" fill="#33ffb0" filter="url(#soft)"/><path id="aur2" fill="#36c8ff" filter="url(#soft)" opacity=".7"/></g>
+  <g id="moon"><circle cx="1650" cy="230" r="230" fill="url(#moonGlow)"/><circle cx="1650" cy="230" r="80" fill="#fff4c2" stroke="#111" stroke-width="6"/>
+   <circle cx="1622" cy="210" r="14" fill="#efe2a8"/><circle cx="1676" cy="256" r="10" fill="#efe2a8"/></g>
+  <g id="bergs" fill="#a9c4e6" stroke="#111" stroke-width="5" opacity=".9">
+   <path d="M-900 715 l70-90 l40 30 l50-70 l80 130z"/><path d="M2500 715 l60-60 l50 20 l60-50 l70 90z"/><path d="M3100 715 l90-120 l90 120z"/>
+  </g>
+  <rect x="-2000" y="700" width="6000" height="1400" fill="url(#sea)"/>
+  <g id="glints"></g>
+  <path id="wave1" fill="#14306a" stroke="#0a1636" stroke-width="4"/>
+  <g id="floeG"><use href="#floe"/><g id="crack" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path id="crackP" d="M-300 4 L-220 -6 L-170 10 L-110 -4 L-60 12 L-10 -2" stroke="#111" stroke-width="7"/>
+    <path id="crackB" d="M-170 10 L-150 30 M-110 -4 L-90 -22" stroke="#111" stroke-width="5"/></g>
+   <g id="heroSea"><use href="#timur"/></g>
+   <g id="chips" fill="#fff" stroke="#111" stroke-width="3"></g>
   </g>
   <path id="wave2" fill="#0f2350" stroke="#0a1636" stroke-width="4"/>
+  <g id="speedLines" stroke="#5f86c9" stroke-width="5" stroke-linecap="round" opacity="0"></g>
  </g>
+ <g id="snow" fill="#fff"></g>
 </g>
 
-<!-- ============ MAP SCENE ============ -->
-<g id="mapScene" opacity="0">
- <rect width="1920" height="1080" fill="#d9c9a3"/>
+<!-- ===== CLOSE-UP FACE ===== -->
+<g id="faceShot" opacity="0">
+ <rect width="1920" height="1080" fill="url(#sky)"/>
+ <g id="faceCam"><g transform="translate(960 600) scale(3.4) translate(-180 -170)"><use href="#timur"/></g></g>
+ <g id="snow2" fill="#fff"></g>
+</g>
+
+<!-- ===== TITLE ===== -->
+<g id="titleShot" opacity="0">
+ <rect width="1920" height="1080" fill="#0b1433"/>
+ <g id="rays" opacity=".18" fill="#3a66c4"></g>
+ <g id="titleHero"><use href="#timur"/></g>
+ <g id="snow3" fill="#fff"></g>
+</g>
+
+<!-- ===== MAP ===== -->
+<g id="mapShot" opacity="0">
+ <rect width="1920" height="1080" fill="#0e2d57"/>
  <g id="mapCam">
-  <circle cx="960" cy="540" r="470" fill="#1d4f8c" stroke="#111" stroke-width="8"/>
-  <!-- land masses -->
-  <g fill="#f1e6c8" stroke="#111" stroke-width="7" stroke-linejoin="round">
-   <path d="M520 820 q-60-120 20-250 q60-60 140-20 q70 60 40 170 q-40 110-110 150 q-60 10-90-50z"/> <!-- Greenland -->
-   <path d="M300 250 q150-60 260 20 q40 80-60 110 q-120 0-200 80 q-80-60-0-210z"/> <!-- Canada -->
-   <path d="M1180 120 q300 40 470 260 q40 120-40 170 q-90-30-200-110 q-120-60-260-100 q-60-120 30-220z"/> <!-- Russia -->
-   <path d="M1100 860 q60-60 160-50 q60 40 40 120 q-120 70-210 30z"/> <!-- Scandinavia -->
-   <path d="M990 760 q40-30 80-10 q10 40-30 60 q-40 0-50-50z"/> <!-- Svalbard -->
-  </g>
-  <g font-family="Nunito" font-weight="900" font-size="34" fill="#3b2a12" text-anchor="middle">
-   <text x="600" y="680">Гренландия</text><text x="1440" y="300">Россия</text><text x="420" y="320">Канада</text>
-   <text x="1035" y="855" font-size="26">Шпицберген</text>
-  </g>
-  <text x="960" y="62" font-family="Nunito" font-weight="900" font-size="40" fill="#3b2a12" text-anchor="middle">Северный Ледовитый океан</text>
-  <!-- pole -->
-  <g transform="translate(960 520)"><path d="M0 -26 L7 -8 L26 -8 L11 4 L16 24 L0 12 L-16 24 L-11 4 L-26 -8 L-7 -8z" fill="#fff" stroke="#111" stroke-width="4"/></g>
-  <text x="960" y="490" font-family="Nunito" font-weight="900" font-size="28" fill="#fff" text-anchor="middle" stroke="#111" stroke-width="2" paint-order="stroke">Северный полюс</text>
-  <!-- drift arrows -->
-  <g id="arrows" opacity="0" fill="none" stroke="#9ee7ff" stroke-width="10" stroke-linecap="round" stroke-dasharray="30 26">
-   <path id="drift" d="M1300 330 Q1120 430 1010 560 Q960 640 940 760"/>
-   <path d="M1450 420 Q1250 520 1110 620"/>
-   <path d="M700 380 Q620 470 640 560" stroke="#7fc8ff"/>
-  </g>
-  <g id="dot"><circle r="34" fill="#ff7a1a" stroke="#111" stroke-width="6"/><circle r="12" fill="#ffd23f" stroke="#111" stroke-width="4" cy="-38"/></g>
-  <g id="speed" opacity="0">
-   <rect x="1350" y="760" width="400" height="110" rx="24" fill="#fff" stroke="#111" stroke-width="6"/>
-   <text x="1550" y="832" font-family="Nunito" font-weight="900" font-size="46" text-anchor="middle" fill="#111">≈ 5 км в день</text>
-  </g>
+  <rect x="-3000" y="-3000" width="8000" height="8000" fill="url(#ocean)"/>
+  <path id="gGrat" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <path id="gC66" fill="none" stroke="#9ee7ff" stroke-opacity=".35" stroke-width="3" stroke-dasharray="12 12"/>
+  <path id="gLandSh" fill="#000" opacity=".25" transform="translate(6 8)"/>
+  <path id="gLand" fill="#efe4c6" stroke="#1b1b1b" stroke-width="2.5" stroke-linejoin="round"/>
+  <path id="gBord" fill="none" stroke="#b39d73" stroke-width="2" stroke-dasharray="6 6"/>
+  <g id="iceCap" opacity=".0"><circle id="iceCapC" r="430" fill="#eaf4ff" opacity=".35" filter="url(#soft)"/></g>
+  <g id="gyre" fill="none" stroke="#9ee7ff" stroke-width="9" stroke-linecap="round" stroke-dasharray="26 22" opacity="0"></g>
+  <path id="driftP" fill="none" stroke="#5fd3ff" stroke-width="12" stroke-linecap="round" stroke-dasharray="34 26" opacity="0"/>
+  <path id="driftTrail" fill="none" stroke="#ff7a1a" stroke-width="10" stroke-linecap="round" opacity="0"/>
+  <g id="labels" font-family="Nunito" font-weight="900" text-anchor="middle" fill="#3b2a12" font-size="34"></g>
+  <g id="pole"><circle r="34" fill="#fff" opacity=".25"/><path d="M0 -26 L7 -8 L26 -8 L11 4 L16 24 L0 12 L-16 24 L-11 4 L-26 -8 L-7 -8z" fill="#fff" stroke="#111" stroke-width="4"/></g>
+  <g id="framQ" opacity="0" font-family="Nunito" font-weight="900" font-size="90" text-anchor="middle" fill="#ffd23f" stroke="#111" stroke-width="5" paint-order="stroke"><text>?</text></g>
+  <g id="pin"><path d="M0 0 q-34-40-34-62 a34 34 0 0 1 68 0 q0 22-34 62z" fill="#ff7a1a" stroke="#111" stroke-width="6"/><circle cy="-62" r="16" fill="#ffd23f" stroke="#111" stroke-width="5"/></g>
+ </g>
+ <g id="odo" opacity="0">
+  <rect x="1380" y="90" width="460" height="140" rx="28" fill="#fff" stroke="#111" stroke-width="7"/>
+  <text id="odoT" x="1610" y="182" font-family="Rubik Mono One" font-size="52" text-anchor="middle" fill="#111">0 км</text>
  </g>
 </g>
+</g>
 </svg>
-<div id="title">Что если ты 10 лет живёшь на льдине?</div>
-<div id="sub"></div><div id="fade"></div>
+<div id="title1">ЧТО ЕСЛИ…</div>
+<div id="title2">ты 10 лет живёшь на дрейфующей льдине?</div>
+<div id="label"><span></span></div>
+<div id="vig"></div><div id="sub"></div><div id="flash"></div><div id="fade"></div>
 </div>
+<script src="map-data.js"></script>
 <script>
 const $=id=>document.getElementById(id);
-const TOTAL=56; window.TOTAL=TOTAL;
-const SUBS=[
- [0.8,5.8,'Представь: ты просыпаешься, а вокруг — только лёд и тёмная вода.'],
- [5.8,9.8,'Ни берега, ни корабля, ни звука.'],
- [9.8,13.6,'Только ты и льдина.'],
- [14.2,20.5,'Сегодня мы узнаем, что будет, если прожить на дрейфующей льдине целых десять лет.'],
- [20.5,27.5,'Сможешь ли ты выжить? И куда тебя унесёт?'],
- [28.4,34.5,'Ты в Северном Ледовитом океане, недалеко от Северного полюса.'],
- [34.5,41.5,'Здесь лёд не стоит на месте: ветер и течения всё время его двигают.'],
- [42.2,48.8,'Льдина под тобой проплывает в среднем несколько километров в день.'],
- [48.8,55.4,'Ты даже этого не чувствуешь — но ты уже в пути.'],
-];
-// stars
-(function(){let s='',r=7;const rnd=()=>(r=(r*9301+49297)%233280)/233280;
- for(let i=0;i<120;i++){const x=-300+rnd()*2500,y=-250+rnd()*850,R=2+rnd()*4;s+=`<circle class="st" cx="${x}" cy="${y}" r="${R}" fill="#fff" data-p="${rnd()*6.28}"/>`}
- $('stars').innerHTML=s})();
-const stars=[...document.querySelectorAll('.st')];
-const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
-function wave(base,amp,len,spd,t,ph){let d=`M-400 1500 L-400 ${base}`;for(let x=-400;x<=2320;x+=40){d+=` L${x} ${base+Math.sin(x/len+t*spd+ph)*amp+Math.sin(x/(len*.43)+t*spd*1.7)*amp*.35}`}return d+' L2320 1500Z'}
-function blinkAt(t){const c=[1.6,4.9,8.3,11.2,15.8,19.4,23.1,26.7];for(const b of c){const d=t-b;if(d>=0&&d<.16)return 1-Math.sin(d/.16*Math.PI)*.92}return 1}
+const lin=(x)=>clamp(x,0,1);
+const ease=x=>{x=lin(x);return x*x*(3-2*x)};
+const eOut=x=>{x=lin(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=lin(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let seed=11;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+
+/* ---------- SHOT LIST (each <= 5 s) ---------- */
+const SHOTS=[
+ ['hook',   0,   3.6],
+ ['wide',   3.6, 7.4],
+ ['title',  7.4, 11.0],
+ ['wake',  11.0, 15.4],
+ ['pan',   15.4, 20.0],
+ ['worry', 20.0, 24.4],
+ ['mapIn', 24.4, 29.0],
+ ['mapPole',29.0,33.4],
+ ['mapFlow',33.4,38.4],
+ ['speed', 38.4, 43.0],
+ ['mapGo', 43.0, 48.6],
+];
+const TOTAL=49.4; window.TOTAL=TOTAL;
+/* ---------- SUBTITLES: [start,end,style,text]  (*word* = highlight) ---------- */
+const SUBS=[
+ [0.15,1.7,'norm','Ты один посреди *океана*…'],
+ [1.7,3.6,'shock','И ЛЁД ТРЕСКАЕТСЯ!'],
+ [3.75,7.3,'big','10 лет. Одна льдина. *Никого* вокруг.'],
+ [11.2,15.3,'norm','Представь: ты просыпаешься — а вокруг только *лёд* и тёмная вода.'],
+ [15.6,19.9,'whisper','Ни берега. Ни корабля. Ни *звука*.'],
+ [20.1,24.3,'norm','Сможешь ли ты *выжить*? И куда тебя *унесёт*?'],
+ [24.6,28.9,'norm','Ты — в *Северном Ледовитом* океане…'],
+ [29.1,33.3,'norm','…недалеко от *Северного полюса*.'],
+ [33.5,38.3,'norm','Лёд не стоит на месте: его гонят *ветер* и *течения*.'],
+ [38.6,42.9,'big','Около *5 километров* в день.'],
+ [43.2,48.5,'whisper','Ты этого не чувствуешь… но ты уже *в пути*.'],
+];
+
+/* ---------- static content ---------- */
+(function(){
+ let s='';for(let i=0;i<160;i++){const x=-1800+rnd()*5600,y=-1400+rnd()*2050,R=1.5+rnd()*4;s+=`<circle class="st" cx="${x}" cy="${y}" r="${R}" fill="#fff" data-p="${rnd()*6.28}"/>`}$('stars').innerHTML=s;
+ const mk=(id,n,big)=>{let h='';for(let i=0;i<n;i++)h+=`<circle class="sf" r="${(big?3:1.5)+rnd()*(big?6:3)}" data-x="${rnd()*1920}" data-y="${rnd()*1080}" data-s="${.5+rnd()}" opacity="${.5+rnd()*.5}"/>`;$(id).innerHTML=h};
+ mk('snow',70,true);mk('snow2',60,true);mk('snow3',80,false);
+ let r='';for(let i=0;i<18;i++){const a=i/18*Math.PI*2,b=a+Math.PI/36;r+=`<path d="M960 560 L${960+Math.cos(a)*1600} ${560+Math.sin(a)*1600} L${960+Math.cos(b)*1600} ${560+Math.sin(b)*1600}Z"/>`}$('rays').innerHTML=r;
+ let c='';for(let i=0;i<10;i++)c+=`<path class="chip" d="M0 0 l12 -6 l6 10 l-12 6z" data-a="${rnd()*Math.PI-Math.PI}" data-v="${200+rnd()*300}"/>`;$('chips').innerHTML=c;
+ let sl='';for(let i=0;i<14;i++)sl+=`<line class="sl" y1="${760+rnd()*240}" y2="0" data-x="${rnd()*2400}" data-l="${80+rnd()*160}"/>`;$('speedLines').innerHTML=sl;
+ let g='';for(let i=0;i<40;i++)g+=`<ellipse class="gl" cx="${-1500+rnd()*5000}" cy="${760+rnd()*300}" rx="${20+rnd()*40}" ry="4" fill="#8fb4ff" data-p="${rnd()*6}"/>`;$('glints').innerHTML=g;
+ // map
+ const M=window.MAP;$('gLand').setAttribute('d',M.land);$('gLandSh').setAttribute('d',M.land);$('gBord').setAttribute('d',M.borders);$('gGrat').setAttribute('d',M.grat);$('gC66').setAttribute('d',M.circle66);
+ const P=M.pts;$('pole').setAttribute('transform',`translate(${P.pole})`);$('iceCapC').setAttribute('cx',P.pole[0]);$('iceCapC').setAttribute('cy',P.pole[1]);
+ const L=[['ГРЕНЛАНДИЯ',P.greenland,52],['РОССИЯ',[1560,560],56],['КАНАДА',[330,150],50],['Шпицберген',[P.svalbard[0]+20,P.svalbard[1]+90],36],['Земля Франца-Иосифа',[P.franzjosef[0]+150,P.franzjosef[1]+70],32],['Северный полюс',[P.pole[0],P.pole[1]-56],38],['пролив Фрама',[P.fram[0]-180,P.fram[1]+10],36],['Новосибирские о-ва',[P.nsib[0]-40,P.nsib[1]+70],32]];
+ $('labels').innerHTML=L.map(([t,[x,y],f])=>`<text x="${x}" y="${y}" font-size="${f}" ${t==='Северный полюс'||t==='пролив Фрама'?'fill="#fff" stroke="#111" stroke-width="5" paint-order="stroke"':''}>${t}</text>`).join('');
+ $('framQ').setAttribute('transform',`translate(${P.fram[0]-30} ${P.fram[1]+120})`);
+ // smooth drift curve (Catmull-Rom)
+ const d=M.drift;let dp=`M${d[0]}`;for(let i=0;i<d.length-1;i++){const p0=d[Math.max(0,i-1)],p1=d[i],p2=d[i+1],p3=d[Math.min(d.length-1,i+2)];
+  dp+=` C${p1[0]+(p2[0]-p0[0])/6} ${p1[1]+(p2[1]-p0[1])/6} ${p2[0]-(p3[0]-p1[0])/6} ${p2[1]-(p3[1]-p1[1])/6} ${p2[0]} ${p2[1]}`}
+ $('driftP').setAttribute('d',dp);$('driftTrail').setAttribute('d',dp);
+ const b=M.beaufort;$('gyre').innerHTML=`<path d="M${b[0]} Q${b[1]} ${b[2]} T${b[3]} T${b[4]}"/><path d="M1420 200 q120 60 60 180" />`;
+})();
+const stars=[...document.querySelectorAll('.st')], flakes=[...document.querySelectorAll('.sf')], chips=[...document.querySelectorAll('.chip')], slines=[...document.querySelectorAll('.sl')], glints=[...document.querySelectorAll('.gl')];
+const driftLen=()=>$('driftP').getTotalLength();
+
+/* ---------- character rig ---------- */
+const MOUTH={smile:'M160 215 q20 18 40 0',worry:'M162 224 q18 -12 36 0',shock:'M166 214 q14 -14 28 0 q4 22 -14 24 q-18 -2 -14 -24z',flat:'M164 220 h32',yawn:'M164 210 q16 -10 32 0 q6 28 -16 30 q-22 -2 -16 -30z'};
+const BROW={calm:['M134 158 q14-8 28 -2','M198 156 q14-6 28 2'],worry:['M134 150 q16 2 28 12','M198 162 q12-10 28-12'],shock:['M132 140 q16-12 30 -4','M198 136 q14-8 30 4']};
+function rig(o){
+ const bl=o.blink??1, closed=o.closed??0;
+ const k=Math.max(0.06,bl*(1-closed));
+ $('eyes').setAttribute('transform',`translate(0 ${180*(1-k)}) scale(1 ${k})`);
+ $('lidL').setAttribute('opacity',k<.2?1:0);$('lidR').setAttribute('opacity',k<.2?1:0);
+ $('pupils').setAttribute('transform',`translate(${o.look||0} ${o.lookY||0})`);
+ $('head').setAttribute('transform',`rotate(${o.tilt||0} 180 240)`);
+ $('mouth').setAttribute('d',MOUTH[o.mouth||'smile']);
+ const br=BROW[o.brow||'calm'];$('browL').setAttribute('d',br[0]);$('browR').setAttribute('d',br[1]);
+ $('pom').setAttribute('transform',`rotate(${o.pom||0} 180 70)`);
+ $('armL').setAttribute('transform',`rotate(${o.armL||0} 112 255)`);$('armR').setAttribute('transform',`rotate(${o.armR||0} 248 255)`);
+ const sq=o.squash||0;$('torso').setAttribute('transform',`translate(180 450) scale(${1+sq*.5} ${1-sq}) translate(-180 -450)`);
+}
+function blink(t,list){for(const b of list){const d=t-b;if(d>=0&&d<.16)return 1-Math.sin(d/.16*Math.PI)}return 1}
+function wave(base,amp,len,spd,t,ph,x0=-2000,x1=4000){let d=`M${x0} 2200 L${x0} ${base}`;for(let x=x0;x<=x1;x+=40)d+=` L${x} ${(base+Math.sin(x/len+t*spd+ph)*amp+Math.sin(x/(len*.43)+t*spd*1.7)*amp*.35).toFixed(1)}`;return d+` L${x1} 2200Z`}
+function snowFx(arr,t,wind=60){arr.forEach(f=>{const s=+f.dataset.s;const x=((+f.dataset.x+t*wind*s)%2000+2000)%2000-40,y=((+f.dataset.y+t*90*s)%1160)-40;f.setAttribute('cx',x+Math.sin(t*2*s+ +f.dataset.x)*12);f.setAttribute('cy',y)})}
+function seaCommon(t,rockAmp){
+ stars.forEach(s=>s.setAttribute('opacity',(.4+.6*Math.abs(Math.sin(t*1.3+ +s.dataset.p))).toFixed(2)));
+ glints.forEach(g=>g.setAttribute('opacity',(.15+.35*Math.max(0,Math.sin(t*2+ +g.dataset.p))).toFixed(2)));
+ $('wave1').setAttribute('d',wave(735,10,90,1.2,t,0));$('wave2').setAttribute('d',wave(822,15,70,1.6,t,2));
+ $('aur1').setAttribute('d',`M-600 ${120+Math.sin(t*.6)*30} Q400 ${-60+Math.sin(t*.8)*50} 1000 ${140+Math.cos(t*.5)*40} T2600 ${60+Math.sin(t*.7)*40} L2600 260 Q1400 ${330+Math.sin(t)*30} -600 280Z`);
+ $('aur2').setAttribute('d',`M-600 ${200+Math.cos(t*.7)*30} Q600 ${40+Math.sin(t*.9)*40} 1300 ${220+Math.sin(t*.6)*40} T2600 ${160+Math.cos(t*.8)*40} L2600 300 Q1200 ${360+Math.cos(t)*20} -600 330Z`);
+ const bob=Math.sin(t*1.1)*8, ang=Math.sin(t*.9)*rockAmp;
+ $('floeG').setAttribute('transform',`translate(960 ${770+bob}) rotate(${ang})`);
+ snowFx(flakes,t);
+}
+function setCam(id,x,y,z,rot=0){$(id).setAttribute('transform',`translate(960 540) rotate(${rot}) scale(${z}) translate(${-x} ${-y})`)}
+const heroAt=(x,y,s)=>$('heroSea').setAttribute('transform',`translate(${x-180*s} ${y-472*s}) scale(${s})`);
+function show(name){for(const g of ['seaBG','faceShot','titleShot','mapShot'])$(g).setAttribute('opacity',g===name?1:0)}
+function label(txt,a){$('label').style.opacity=a;$('label').firstChild.textContent=txt}
+
+/* ---------- subtitles (word-by-word pop) ---------- */
+let lastSub='';
+function subs(t){
+ const s=SUBS.find(s=>t>=s[0]&&t<s[1]);const el=$('sub');
+ if(!s){el.innerHTML='';lastSub='';return}
+ const key=s[3];if(key!==lastSub){el.className=s[2];el.innerHTML=s[3].split(' ').map(w=>{const hi=/\*/.test(w);return `<span class="w${hi?' hi':''}">${w.replace(/\*/g,'')}</span>`}).join(' ');lastSub=key}
+ const words=[...el.querySelectorAll('.w')], n=words.length, dur=Math.min(s[1]-s[0]-.4, n*.28+.2);
+ words.forEach((w,i)=>{const st=s[0]+i*(dur/n), u=(t-st)/.18;
+  let sc=u<0?0:u<1?back(u):1, op=u<0?0:1, dx=0, dy=0, rot=0;
+  if(s[2]==='shock'){sc=u<0?0:u<1?1+1.2*(1-u):1;dx=Math.sin(t*61+i)*4;dy=Math.cos(t*53+i)*4;rot=Math.sin(t*37+i)*3}
+  if(s[2]==='whisper'){sc=1;op=lin(u*.6);dy=(1-lin(u))*8}
+  const end=(s[1]-t)/.2; if(end<1) op*=lin(end);
+  w.style.opacity=op;w.style.transform=`translate(${dx}px,${dy}px) scale(${sc}) rotate(${rot}deg)`;});
+}
+
+/* ---------- RENDER ---------- */
 function render(t){
- // fade between sea (0-28) and map (28-56)
- const toMap=ease((t-27.4)/1.2);
- $('fade').style.opacity=Math.max(0,1-t/0.8, Math.sin(clamp((t-27.2)/1.4,0,1)*Math.PI), ease((t-55.2)/0.8));
- $('seaScene').setAttribute('opacity',t<28?1:0); $('mapScene').setAttribute('opacity',t<28?0:1);
- if(t<28.1){
-  const z=1+0.18*ease(t/14)+0.06*ease((t-14)/14), cx=960, cy=640;
-  $('cam').setAttribute('transform',`translate(${cx} ${cy}) scale(${z}) translate(${-cx} ${-cy+ (t>14? -10*ease((t-14)/6):0)})`);
-  stars.forEach(s=>s.setAttribute('opacity',.45+.55*Math.abs(Math.sin(t*1.3+ +s.dataset.p))));
-  const rock = t<14 ? 1.2 : 1.2+2.4*ease((t-14)/4);
-  const bob=Math.sin(t*1.1)*8, ang=Math.sin(t*0.9)*rock;
-  $('floeGrp').setAttribute('transform',`translate(0 ${bob}) rotate(${ang} 960 770)`);
-  $('wave1').setAttribute('d',wave(735,10,90,1.2,t,0));
-  $('wave2').setAttribute('d',wave(820,14,70,1.5,t,2));
-  $('moonPath').innerHTML=[0,1,2,3,4,5].map(i=>`<ellipse cx="${1660+Math.sin(t*1.5+i)*25}" cy="${700+i*55}" rx="${70-i*6}" ry="6" opacity="${.35-i*.04}"/>`).join('');
-  // head look-around in scene 2
-  let look=0; if(t>14.5){const u=t-14.5; look = Math.sin(u*0.9)*14*ease(u/1)}
-  $('pupils').setAttribute('transform',`translate(${look} 0)`);
-  $('head').setAttribute('transform',`rotate(${look*0.35} 180 240)`);
-  const bl=blinkAt(t); $('eyes').setAttribute('transform',`translate(0 ${180*(1-bl)}) scale(1 ${bl})`);
-  const worried=t>14; $('mouth').setAttribute('d', worried?'M162 222 q18 -12 36 0':'M160 215 q20 18 40 0');
-  const breathe=Math.sin(t*2)*1.5; $('armL').setAttribute('transform',`rotate(${breathe} 112 255)`); $('armR').setAttribute('transform',`rotate(${-breathe} 248 255)`);
-  $('qmarks').setAttribute('opacity', ease((t-16)/0.6)*(0.75+0.25*Math.sin(t*4)));
-  $('qmarks').setAttribute('transform',`translate(0 ${Math.sin(t*2.5)*8})`);
-  $('title').style.opacity = clamp(Math.min((t-14.6)/0.6,(27-t)/0.6),0,1);
- } else {
-  $('title').style.opacity=0;
-  const u=t-28, z=1+0.05*ease(u/28);
-  $('mapCam').setAttribute('transform',`translate(960 540) scale(${z}) translate(-960 -540)`);
-  const ar=ease((u-6)/1.2); $('arrows').setAttribute('opacity',ar);
-  $('arrows').querySelectorAll('path').forEach(p=>p.setAttribute('stroke-dashoffset',-u*40));
-  const path=$('drift'), L=path.getTotalLength();
-  const prog = 0.32 + 0.28*ease((u-14)/12);
-  const p=path.getPointAtLength(L*prog), pop=ease(u/0.6);
-  $('dot').setAttribute('transform',`translate(${p.x} ${p.y+Math.sin(u*3)*3}) scale(${pop})`);
-  $('speed').setAttribute('opacity',ease((u-15)/0.6));
+ const sh=SHOTS.find(s=>t>=s[1]&&t<s[2])||SHOTS[SHOTS.length-1]; const u=t-sh[1], D=sh[2]-sh[1], p=u/D;
+ $('flash').style.opacity=0; $('fade').style.opacity=Math.max(0,1-t/.35, ease((t-48.6)/.7));
+ label('',0); $('title1').style.opacity=0;$('title2').style.opacity=0;
+ $('crack').setAttribute('opacity',0); $('chips').setAttribute('opacity',0); $('speedLines').setAttribute('opacity',0);
+ const br=Math.sin(t*2)*1.5;
+ switch(sh[0]){
+ case 'hook':{ show('seaBG'); seaCommon(t,1.5);
+  const hit=1.55, k=u-hit;
+  const shake=k>0?Math.exp(-k*3)*18:0;
+  setCam('cam',960+Math.sin(t*70)*shake,640+Math.cos(t*63)*shake,2.1+.25*ease(p),Math.sin(t*40)*shake*.05);
+  heroAt(-15,-2,.85);
+  $('crack').setAttribute('opacity',1);
+  const cp=$('crackP'),L=cp.getTotalLength(); cp.style.strokeDasharray=L; cp.style.strokeDashoffset=L*(1-eOut((u-.9)/.65));
+  $('crackB').setAttribute('opacity',k>0?1:0);
+  chips.forEach(c=>{const a=+c.dataset.a,v=+c.dataset.v,tt=Math.max(0,k);c.setAttribute('transform',`translate(${-20+Math.cos(a)*v*tt} ${Math.sin(a)*v*tt+500*tt*tt}) rotate(${tt*500})`)});
+  $('chips').setAttribute('opacity',k>0&&k<1.2?1:0);
+  $('flash').style.opacity=k>0?Math.max(0,.6-k*3):0;
+  rig({blink:blink(t,[.5]),look:k>0?0:Math.sin(u*2)*6,mouth:k>0?'shock':'flat',brow:k>0?'shock':'worry',squash:k>0&&k<.25?-.08*Math.sin(k/.25*Math.PI):0,pom:k>0?Math.sin(k*20)*20*Math.exp(-k*3):Math.sin(t*3)*4,armL:k>0?-55:br,armR:k>0?55:-br,tilt:0});
+  break;}
+ case 'wide':{ show('seaBG'); seaCommon(t,2);
+  const z=3.2-2.85*eOut(p*1.2); setCam('cam',960,720,z); heroAt(-15,-2,.85);
+  rig({blink:blink(t,[5.2]),mouth:'worry',brow:'worry',armL:br,armR:-br,pom:Math.sin(t*3)*4});
+  break;}
+ case 'title':{ show('titleShot'); snowFx(flakes.filter(f=>f.parentNode.id==='snow3'),t,40);
+  $('rays').setAttribute('transform',`rotate(${u*6} 960 560)`);
+  $('titleHero').setAttribute('transform',`translate(${1500-120} ${560+Math.sin(t*2)*6}) scale(1.05) rotate(${Math.sin(t*1.5)*3} 180 472)`);
+  rig({blink:blink(t,[8.6,10.2]),mouth:'smile',brow:'calm',armR:-40-20*Math.sin(u*6),armL:br,look:-10,pom:Math.sin(t*3)*8});
+  const a=back(u/.35);$('title1').style.opacity=lin(u/.15);$('title1').style.transform=`scale(${a}) rotate(${(1-lin(u/.35))*-8}deg)`;
+  $('title2').style.opacity=ease((u-.5)/.4);$('title2').style.transform=`translateY(${(1-eOut((u-.5)/.5))*30}px)`;
+  break;}
+ case 'wake':{ show('faceShot'); snowFx(flakes.filter(f=>f.parentNode.id==='snow2'),t,30);
+  const open=ease((u-1.0)/.5);
+  $('faceCam').setAttribute('transform',`translate(960 540) scale(${1.02+.04*p}) translate(-960 -540)`);
+  rig({closed:1-open,blink:blink(t,[13.4]),mouth:u<1?'flat':(u<1.9?'yawn':'worry'),brow:u<2?'calm':'worry',look:u>2.4?Math.sin((u-2.4)*2.6)*14:0,pom:Math.sin(t*2)*5,tilt:u<1?Math.sin(u*2)*2:0});
+  break;}
+ case 'pan':{ show('seaBG'); seaCommon(t,1);
+  setCam('cam',-500+2900*ease(p),560,1.15); heroAt(-15,-2,.85);
+  rig({blink:1,mouth:'flat',brow:'worry',armL:br,armR:-br});
+  break;}
+ case 'worry':{ show('seaBG'); seaCommon(t,2.6);
+  setCam('cam',960,600,1.55+.25*ease(p),Math.sin(t*.9)*1.2); heroAt(-15,-2,.85);
+  rig({blink:blink(t,[21.2,23.4]),mouth:'worry',brow:'worry',look:Math.sin(u*1.8)*14,tilt:Math.sin(u*1.8)*5,armL:br-10,armR:-br+10,pom:Math.sin(t*3)*6});
+  label('?',ease(u/.4));
+  break;}
+ case 'mapIn':{ show('mapShot'); const P=MAP.pts.pole; const z=.42+.6*eOut(p*1.1);
+  setCam('mapCam',P[0]+(960-P[0])*(1-p)*.3,P[1]+60,z,(1-eOut(p))*-25); mapState(t,{pin:0});
+  label('Северный Ледовитый океан',ease((u-1.2)/.4)); break;}
+ case 'mapPole':{ show('mapShot'); const P=MAP.pts.pole, S=MAP.pts.start;
+  setCam('mapCam',P[0]+(S[0]-P[0])*.4*ease(p),P[1]+(S[1]-P[1])*.4*ease(p),1.02+.5*ease(p)); mapState(t,{pin:1,pinT:u,prog:0.18});
+  label('Ты здесь',ease((u-.9)/.3)); break;}
+ case 'mapFlow':{ show('mapShot'); const P=MAP.pts.pole;
+  setCam('mapCam',P[0]-60,P[1]+80,.95+.08*ease(p)); mapState(t,{pin:1,prog:.18,flow:ease(u/.6)});
+  label('Трансарктический дрейф льда',ease((u-.6)/.3)); break;}
+ case 'speed':{ show('seaBG'); seaCommon(t,1);
+  setCam('cam',960,640,1.35); heroAt(-15,-2,.85);
+  $('speedLines').setAttribute('opacity',ease(u/.4)*.8);
+  slines.forEach(l=>{const x=((+l.dataset.x-u*900)%2400+2400)%2400-200;l.setAttribute('x1',x);l.setAttribute('x2',x+ +l.dataset.l);l.setAttribute('y2',l.getAttribute('y1'))});
+  $('mapShot').setAttribute('opacity',1); ['mapCam'].forEach(id=>$(id).setAttribute('opacity',0)); $('mapShot').querySelector('rect').setAttribute('opacity',0);
+  $('odo').setAttribute('opacity',ease(u/.3)); $('odoT').textContent=Math.round(5*eOut((u-.3)/2.4))+' км';
+  rig({blink:blink(t,[40.1]),mouth:'flat',brow:'calm',look:-12,armL:br,armR:-br,pom:Math.sin(t*3)*8+10});
+  break;}
+ case 'mapGo':{ show('mapShot'); const F=MAP.pts.fram, P=MAP.pts.pole;
+  const prog=.18+.52*ease((u-.4)/4.2);
+  const pt=$('driftP').getPointAtLength(driftLen()*prog);
+  setCam('mapCam',pt.x*.6+(P[0]-60)*.4,pt.y*.6+(P[1]+120)*.4,1.15+.15*ease(p)); mapState(t,{pin:1,prog,flow:1,trail:1,q:ease((u-3.6)/.4)});
+  label('Куда тебя несёт?',ease((u-3.8)/.3)); break;}
  }
- const s=SUBS.find(s=>t>=s[0]&&t<s[1]); $('sub').textContent=s?s[2]:'';
+ if(sh[0]!=='speed'){$('odo').setAttribute('opacity',0);$('mapCam').setAttribute('opacity',1);$('mapShot').querySelector('rect').setAttribute('opacity',1)}
+ subs(t);
+}
+function mapState(t,o){
+ const L=driftLen(), prog=o.prog??.18, pt=$('driftP').getPointAtLength(L*prog);
+ const drop=o.pinT!==undefined?eOut((o.pinT-.4)/.45):1, bounce=o.pinT!==undefined?Math.max(0,Math.sin(lin((o.pinT-.85)/.35)*Math.PI))*-12:0;
+ $('pin').setAttribute('opacity',o.pin?1:0);
+ $('pin').setAttribute('transform',`translate(${pt.x} ${pt.y-(1-drop)*400+bounce}) scale(${.9+.06*Math.sin(t*4)})`);
+ $('pole').setAttribute('transform',`translate(${MAP.pts.pole}) scale(${1+.12*Math.sin(t*4)})`);
+ $('driftP').setAttribute('opacity',(o.flow||0)*.95);$('driftP').style.strokeDashoffset=-t*60;
+ $('gyre').setAttribute('opacity',(o.flow||0)*.7);$('gyre').style.strokeDashoffset=-t*50;
+ $('driftTrail').setAttribute('opacity',o.trail?1:0);$('driftTrail').style.strokeDasharray=`${L*prog} ${L}`;
+ $('framQ').setAttribute('opacity',o.q||0);
+ $('iceCap').setAttribute('opacity',.25);
 }
 window.renderAt=render;
 if(!location.search.includes('capture')){const t0=performance.now();(function loop(){render(((performance.now()-t0)/1000)%TOTAL);requestAnimationFrame(loop)})()}
