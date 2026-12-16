@@ -1,0 +1,162 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Серия 1 — пилот</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{width:960px;height:540px;position:relative;overflow:hidden;font-family:Nunito,Arial,sans-serif}
+svg{position:absolute;inset:0;width:960px;height:540px}
+#sub{position:absolute;left:60px;right:60px;bottom:22px;text-align:center;color:#fff;font-size:24px;font-weight:900;line-height:1.25;
+ text-shadow:0 0 6px #000,0 2px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
+#title{position:absolute;left:0;right:0;top:40px;text-align:center;color:#fff;font-weight:900;font-size:40px;text-shadow:0 3px 0 #000,0 0 12px #000;opacity:0}
+#fade{position:absolute;inset:0;background:#000;opacity:0}
+</style></head><body><div id="stage">
+<svg viewBox="0 0 1920 1080" id="sv">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b22"/><stop offset="1" stop-color="#1b2d5c"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f45"/><stop offset="1" stop-color="#050a1c"/></linearGradient>
+ <radialGradient id="moonGlow"><stop offset="0" stop-color="#fff7d6" stop-opacity=".55"/><stop offset="1" stop-color="#fff7d6" stop-opacity="0"/></radialGradient>
+ <g id="timur" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="140" y="360" width="34" height="95" rx="14" fill="#2b2f45"/><rect x="186" y="360" width="34" height="95" rx="14" fill="#2b2f45"/>
+  <path d="M128 450 h50 v22 h-58 q0-22 8-22z" fill="#7a4a2a"/><path d="M182 450 h50 q8 0 8 22 h-58z" fill="#7a4a2a"/>
+  <path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="#2f7de1"/><line x1="180" y1="232" x2="180" y2="370" stroke-width="5"/>
+  <g id="armL"><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="30"/><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="18" stroke="#2f7de1"/><circle cx="90" cy="372" r="14" fill="#f6c49a"/></g>
+  <g id="armR"><path d="M248 255 q30 50 22 110" fill="none" stroke-width="30"/><path d="M248 255 q30 50 22 110" fill="none" stroke-width="18" stroke="#2f7de1"/><circle cx="270" cy="372" r="14" fill="#f6c49a"/></g>
+  <g id="head">
+   <circle cx="180" cy="160" r="88" fill="#f6c49a"/>
+   <path d="M92 140 q88-110 176 0 z" fill="#ff7a1a"/><rect x="88" y="128" width="184" height="26" rx="13" fill="#e0600a"/><circle cx="180" cy="52" r="20" fill="#ffd23f"/>
+   <g id="eyes"><g id="pupils">
+    <ellipse cx="148" cy="180" rx="11" ry="15" fill="#111" stroke="none"/><ellipse cx="212" cy="180" rx="11" ry="15" fill="#111" stroke="none"/>
+    <circle cx="152" cy="175" r="4" fill="#fff" stroke="none"/><circle cx="216" cy="175" r="4" fill="#fff" stroke="none"/></g></g>
+   <circle cx="125" cy="208" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/><circle cx="235" cy="208" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/>
+   <path id="mouth" d="M160 215 q20 18 40 0" fill="none"/>
+  </g>
+ </g>
+</defs>
+
+<!-- ============ SEA SCENE ============ -->
+<g id="seaScene">
+ <g id="cam">
+  <rect x="-400" y="-300" width="2720" height="1680" fill="url(#sky)"/>
+  <g id="stars"></g>
+  <circle cx="1660" cy="250" r="220" fill="url(#moonGlow)"/>
+  <circle cx="1660" cy="250" r="80" fill="#fff4c2" stroke="#111" stroke-width="6"/>
+  <circle cx="1630" cy="230" r="14" fill="#efe2a8"/><circle cx="1685" cy="275" r="10" fill="#efe2a8"/>
+  <rect x="-400" y="700" width="2720" height="1000" fill="url(#sea)"/>
+  <g id="moonPath" fill="#fff4c2"></g>
+  <path id="wave1" fill="#13295a" stroke="#0a1636" stroke-width="4"/>
+  <g id="floeGrp">
+   <path d="M650 770 q60-40 310-38 q250-2 330 40 l-30 50 q-300 30-590 0z" fill="#9fc3e6" stroke="#111" stroke-width="6"/>
+   <path d="M650 770 q60-40 310-38 q250-2 330 40 q-320 34-640 -2z" fill="#f3f8ff" stroke="#111" stroke-width="6"/>
+   <path d="M760 760 q40-8 70 0 M1080 756 q40-6 80 2" stroke="#cfe0f3" stroke-width="5" fill="none"/>
+   <g id="hero" transform="translate(807 345) scale(.85)"><use href="#timur"/></g>
+   <g id="qmarks" opacity="0" font-family="Nunito" font-weight="900" font-size="70" fill="#ffd23f" stroke="#111" stroke-width="4">
+    <text x="830" y="420">?</text><text x="1080" y="400">?</text>
+   </g>
+  </g>
+  <path id="wave2" fill="#0f2350" stroke="#0a1636" stroke-width="4"/>
+ </g>
+</g>
+
+<!-- ============ MAP SCENE ============ -->
+<g id="mapScene" opacity="0">
+ <rect width="1920" height="1080" fill="#d9c9a3"/>
+ <g id="mapCam">
+  <circle cx="960" cy="540" r="470" fill="#1d4f8c" stroke="#111" stroke-width="8"/>
+  <!-- land masses -->
+  <g fill="#f1e6c8" stroke="#111" stroke-width="7" stroke-linejoin="round">
+   <path d="M520 820 q-60-120 20-250 q60-60 140-20 q70 60 40 170 q-40 110-110 150 q-60 10-90-50z"/> <!-- Greenland -->
+   <path d="M300 250 q150-60 260 20 q40 80-60 110 q-120 0-200 80 q-80-60-0-210z"/> <!-- Canada -->
+   <path d="M1180 120 q300 40 470 260 q40 120-40 170 q-90-30-200-110 q-120-60-260-100 q-60-120 30-220z"/> <!-- Russia -->
+   <path d="M1100 860 q60-60 160-50 q60 40 40 120 q-120 70-210 30z"/> <!-- Scandinavia -->
+   <path d="M990 760 q40-30 80-10 q10 40-30 60 q-40 0-50-50z"/> <!-- Svalbard -->
+  </g>
+  <g font-family="Nunito" font-weight="900" font-size="34" fill="#3b2a12" text-anchor="middle">
+   <text x="600" y="680">Гренландия</text><text x="1440" y="300">Россия</text><text x="420" y="320">Канада</text>
+   <text x="1035" y="855" font-size="26">Шпицберген</text>
+  </g>
+  <text x="960" y="62" font-family="Nunito" font-weight="900" font-size="40" fill="#3b2a12" text-anchor="middle">Северный Ледовитый океан</text>
+  <!-- pole -->
+  <g transform="translate(960 520)"><path d="M0 -26 L7 -8 L26 -8 L11 4 L16 24 L0 12 L-16 24 L-11 4 L-26 -8 L-7 -8z" fill="#fff" stroke="#111" stroke-width="4"/></g>
+  <text x="960" y="490" font-family="Nunito" font-weight="900" font-size="28" fill="#fff" text-anchor="middle" stroke="#111" stroke-width="2" paint-order="stroke">Северный полюс</text>
+  <!-- drift arrows -->
+  <g id="arrows" opacity="0" fill="none" stroke="#9ee7ff" stroke-width="10" stroke-linecap="round" stroke-dasharray="30 26">
+   <path id="drift" d="M1300 330 Q1120 430 1010 560 Q960 640 940 760"/>
+   <path d="M1450 420 Q1250 520 1110 620"/>
+   <path d="M700 380 Q620 470 640 560" stroke="#7fc8ff"/>
+  </g>
+  <g id="dot"><circle r="34" fill="#ff7a1a" stroke="#111" stroke-width="6"/><circle r="12" fill="#ffd23f" stroke="#111" stroke-width="4" cy="-38"/></g>
+  <g id="speed" opacity="0">
+   <rect x="1350" y="760" width="400" height="110" rx="24" fill="#fff" stroke="#111" stroke-width="6"/>
+   <text x="1550" y="832" font-family="Nunito" font-weight="900" font-size="46" text-anchor="middle" fill="#111">≈ 5 км в день</text>
+  </g>
+ </g>
+</g>
+</svg>
+<div id="title">Что если ты 10 лет живёшь на льдине?</div>
+<div id="sub"></div><div id="fade"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const TOTAL=56; window.TOTAL=TOTAL;
+const SUBS=[
+ [0.8,5.8,'Представь: ты просыпаешься, а вокруг — только лёд и тёмная вода.'],
+ [5.8,9.8,'Ни берега, ни корабля, ни звука.'],
+ [9.8,13.6,'Только ты и льдина.'],
+ [14.2,20.5,'Сегодня мы узнаем, что будет, если прожить на дрейфующей льдине целых десять лет.'],
+ [20.5,27.5,'Сможешь ли ты выжить? И куда тебя унесёт?'],
+ [28.4,34.5,'Ты в Северном Ледовитом океане, недалеко от Северного полюса.'],
+ [34.5,41.5,'Здесь лёд не стоит на месте: ветер и течения всё время его двигают.'],
+ [42.2,48.8,'Льдина под тобой проплывает в среднем несколько километров в день.'],
+ [48.8,55.4,'Ты даже этого не чувствуешь — но ты уже в пути.'],
+];
+// stars
+(function(){let s='',r=7;const rnd=()=>(r=(r*9301+49297)%233280)/233280;
+ for(let i=0;i<120;i++){const x=-300+rnd()*2500,y=-250+rnd()*850,R=2+rnd()*4;s+=`<circle class="st" cx="${x}" cy="${y}" r="${R}" fill="#fff" data-p="${rnd()*6.28}"/>`}
+ $('stars').innerHTML=s})();
+const stars=[...document.querySelectorAll('.st')];
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+function wave(base,amp,len,spd,t,ph){let d=`M-400 1500 L-400 ${base}`;for(let x=-400;x<=2320;x+=40){d+=` L${x} ${base+Math.sin(x/len+t*spd+ph)*amp+Math.sin(x/(len*.43)+t*spd*1.7)*amp*.35}`}return d+' L2320 1500Z'}
+function blinkAt(t){const c=[1.6,4.9,8.3,11.2,15.8,19.4,23.1,26.7];for(const b of c){const d=t-b;if(d>=0&&d<.16)return 1-Math.sin(d/.16*Math.PI)*.92}return 1}
+function render(t){
+ // fade between sea (0-28) and map (28-56)
+ const toMap=ease((t-27.4)/1.2);
+ $('fade').style.opacity=Math.max(0,1-t/0.8, Math.sin(clamp((t-27.2)/1.4,0,1)*Math.PI), ease((t-55.2)/0.8));
+ $('seaScene').setAttribute('opacity',t<28?1:0); $('mapScene').setAttribute('opacity',t<28?0:1);
+ if(t<28.1){
+  const z=1+0.18*ease(t/14)+0.06*ease((t-14)/14), cx=960, cy=640;
+  $('cam').setAttribute('transform',`translate(${cx} ${cy}) scale(${z}) translate(${-cx} ${-cy+ (t>14? -10*ease((t-14)/6):0)})`);
+  stars.forEach(s=>s.setAttribute('opacity',.45+.55*Math.abs(Math.sin(t*1.3+ +s.dataset.p))));
+  const rock = t<14 ? 1.2 : 1.2+2.4*ease((t-14)/4);
+  const bob=Math.sin(t*1.1)*8, ang=Math.sin(t*0.9)*rock;
+  $('floeGrp').setAttribute('transform',`translate(0 ${bob}) rotate(${ang} 960 770)`);
+  $('wave1').setAttribute('d',wave(735,10,90,1.2,t,0));
+  $('wave2').setAttribute('d',wave(820,14,70,1.5,t,2));
+  $('moonPath').innerHTML=[0,1,2,3,4,5].map(i=>`<ellipse cx="${1660+Math.sin(t*1.5+i)*25}" cy="${700+i*55}" rx="${70-i*6}" ry="6" opacity="${.35-i*.04}"/>`).join('');
+  // head look-around in scene 2
+  let look=0; if(t>14.5){const u=t-14.5; look = Math.sin(u*0.9)*14*ease(u/1)}
+  $('pupils').setAttribute('transform',`translate(${look} 0)`);
+  $('head').setAttribute('transform',`rotate(${look*0.35} 180 240)`);
+  const bl=blinkAt(t); $('eyes').setAttribute('transform',`translate(0 ${180*(1-bl)}) scale(1 ${bl})`);
+  const worried=t>14; $('mouth').setAttribute('d', worried?'M162 222 q18 -12 36 0':'M160 215 q20 18 40 0');
+  const breathe=Math.sin(t*2)*1.5; $('armL').setAttribute('transform',`rotate(${breathe} 112 255)`); $('armR').setAttribute('transform',`rotate(${-breathe} 248 255)`);
+  $('qmarks').setAttribute('opacity', ease((t-16)/0.6)*(0.75+0.25*Math.sin(t*4)));
+  $('qmarks').setAttribute('transform',`translate(0 ${Math.sin(t*2.5)*8})`);
+  $('title').style.opacity = clamp(Math.min((t-14.6)/0.6,(27-t)/0.6),0,1);
+ } else {
+  $('title').style.opacity=0;
+  const u=t-28, z=1+0.05*ease(u/28);
+  $('mapCam').setAttribute('transform',`translate(960 540) scale(${z}) translate(-960 -540)`);
+  const ar=ease((u-6)/1.2); $('arrows').setAttribute('opacity',ar);
+  $('arrows').querySelectorAll('path').forEach(p=>p.setAttribute('stroke-dashoffset',-u*40));
+  const path=$('drift'), L=path.getTotalLength();
+  const prog = 0.32 + 0.28*ease((u-14)/12);
+  const p=path.getPointAtLength(L*prog), pop=ease(u/0.6);
+  $('dot').setAttribute('transform',`translate(${p.x} ${p.y+Math.sin(u*3)*3}) scale(${pop})`);
+  $('speed').setAttribute('opacity',ease((u-15)/0.6));
+ }
+ const s=SUBS.find(s=>t>=s[0]&&t<s[1]); $('sub').textContent=s?s[2]:'';
+}
+window.renderAt=render;
+if(!location.search.includes('capture')){const t0=performance.now();(function loop(){render(((performance.now()-t0)/1000)%TOTAL);requestAnimationFrame(loop)})()}
+else render(0);
+</script></body></html>
