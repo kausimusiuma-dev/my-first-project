@@ -1,0 +1,292 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Серия 1: льдина</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,700;0,900;1,800&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{width:960px;height:540px;position:relative;overflow:hidden;font-family:Nunito,Arial,sans-serif}
+svg#sv{position:absolute;inset:0;width:960px;height:540px}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.5) 100%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#fade{position:absolute;inset:0;background:#000;opacity:0}
+#sub{position:absolute;left:40px;right:40px;bottom:30px;text-align:center;line-height:1.15}
+#sub .w{display:inline-block;margin:0 .14em;transform-origin:50% 80%}
+.norm{color:#fff;font-size:30px;font-weight:900;text-shadow:0 3px 0 #000,0 0 3px #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
+.norm .hi{color:#ffd23f}
+.shock{color:#ff3b30;font-size:46px;font-family:'Rubik Mono One',Nunito;letter-spacing:1px;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000,0 0 18px rgba(255,59,48,.7)}
+.shock .hi{color:#ffd23f}
+.whisper{color:#bcd3ff;font-size:28px;font-style:italic;font-weight:800;text-shadow:0 2px 0 #000,0 0 10px #000;letter-spacing:.5px}
+.whisper .hi{color:#ff5a4e}
+.big{color:#fff;font-size:42px;font-weight:900;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000}
+.big .hi{color:#5fd3ff}
+.happy{color:#7dff9a;font-size:40px;font-weight:900;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000}
+.happy .hi{color:#ffd23f}
+#title1,#title2{position:absolute;left:0;right:0;text-align:center;opacity:0}
+#title1{top:150px;font-family:'Rubik Mono One',Nunito;font-size:78px;color:#ffd23f;text-shadow:0 6px 0 #000,4px 0 0 #000,-4px 0 0 #000,0 -4px 0 #000}
+#title2{top:270px;font-size:40px;font-weight:900;color:#fff;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000}
+#label{position:absolute;left:0;right:0;top:26px;text-align:center;opacity:0}
+#label span{background:#fff;border:4px solid #111;border-radius:16px;padding:6px 18px;font-weight:900;font-size:24px;color:#111;box-shadow:0 4px 0 #111}
+#cardT{position:absolute;left:60px;right:60px;top:40px;text-align:center;font-family:'Rubik Mono One',Nunito;font-size:40px;color:#ffd23f;opacity:0;
+ text-shadow:0 5px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000;line-height:1.15}
+#listH{position:absolute;left:110px;top:70px;opacity:0}
+#listH div{font-size:36px;font-weight:900;color:#fff;margin:14px 0;text-shadow:0 3px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000;display:flex;align-items:center;gap:18px}
+#listH b{display:inline-flex;width:46px;height:46px;border:4px solid #111;border-radius:12px;background:#fff;align-items:center;justify-content:center;color:#1faa4b;font-size:38px;box-shadow:0 3px 0 #111}
+</style></head><body><div id="stage">
+<svg viewBox="0 0 1920 1080" id="sv">
+<defs>
+ <linearGradient id="skyNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05081c"/><stop offset=".7" stop-color="#16295a"/><stop offset="1" stop-color="#2a4a86"/></linearGradient>
+ <linearGradient id="skyDusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1b4f"/><stop offset=".6" stop-color="#b5577a"/><stop offset="1" stop-color="#ffb36b"/></linearGradient>
+ <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fa3e8"/><stop offset=".8" stop-color="#bfe3ff"/><stop offset="1" stop-color="#e8f6ff"/></linearGradient>
+ <linearGradient id="skyPolar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#010310"/><stop offset="1" stop-color="#0b1838"/></linearGradient>
+ <linearGradient id="seaNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10275a"/><stop offset="1" stop-color="#030716"/></linearGradient>
+ <linearGradient id="seaDusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3a72"/><stop offset="1" stop-color="#140c2c"/></linearGradient>
+ <linearGradient id="seaDay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7fc4"/><stop offset="1" stop-color="#0b3a6e"/></linearGradient>
+ <linearGradient id="seaWarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2aa0b8"/><stop offset="1" stop-color="#0b4a6e"/></linearGradient>
+ <linearGradient id="iceTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8e8fa"/></linearGradient>
+ <linearGradient id="iceSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb9e6"/><stop offset="1" stop-color="#3f6fa8"/></linearGradient>
+ <linearGradient id="oldIce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fe0ff"/><stop offset="1" stop-color="#3a8fd0"/></linearGradient>
+ <linearGradient id="under" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5b94"/><stop offset="1" stop-color="#04122a"/></linearGradient>
+ <radialGradient id="moonGlow"><stop offset="0" stop-color="#fff7d6" stop-opacity=".6"/><stop offset="1" stop-color="#fff7d6" stop-opacity="0"/></radialGradient>
+ <radialGradient id="warm"><stop offset="0" stop-color="#ffcf6b" stop-opacity=".75"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ocean" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#2a6db3"/><stop offset="1" stop-color="#123a6e"/></radialGradient>
+ <radialGradient id="faceShade" cx=".38" cy=".35" r=".75"><stop offset=".6" stop-color="#f6c49a" stop-opacity="0"/><stop offset="1" stop-color="#d9946a" stop-opacity=".8"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+ <filter id="sepia"><feColorMatrix type="matrix" values=".5 .6 .2 0 0  .4 .55 .18 0 0  .3 .4 .14 0 0  0 0 0 1 0"/></filter>
+ <clipPath id="iglooClip"><rect id="iglooClipR" x="-200" y="-220" width="400" height="240"/></clipPath>
+
+ <!-- ===== TIMUR ===== -->
+ <g id="timur" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="180" cy="474" rx="90" ry="12" fill="#000" opacity=".25" stroke="none"/>
+  <g id="legs">
+   <rect x="140" y="360" width="34" height="95" rx="14" fill="#2b2f45"/><rect x="186" y="360" width="34" height="95" rx="14" fill="#2b2f45"/>
+   <rect x="200" y="365" width="14" height="85" fill="#1c1f30" stroke="none"/>
+   <path d="M128 450 h50 v22 h-58 q0-22 8-22z" fill="#7a4a2a"/><path d="M182 450 h50 q8 0 8 22 h-58z" fill="#7a4a2a"/>
+  </g>
+  <g id="legsSit" opacity="0">
+   <path d="M120 440 h70 q14 0 14 -16 v-6 h-84z" fill="#2b2f45"/><path d="M186 440 h70 q14 0 14 -16 v-6 h-84z" fill="#2b2f45"/>
+   <path d="M196 436 h22 v36 h-30z" fill="#7a4a2a"/><path d="M262 436 h22 v36 h-30z" fill="#7a4a2a"/>
+  </g>
+  <g id="torso">
+   <path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="#2f7de1"/>
+   <path d="M196 236 q34 4 52 14 l10 125 q-30 9-62 11z" fill="#2160b8" stroke="none"/>
+   <path d="M124 262 q20-12 40-16 l-6 40 q-18 4-30 12z" fill="#6aaaf5" stroke="none" opacity=".7"/>
+   <path d="M112 250 q68-40 136 0 l10 125 q-78 22-156 0z" fill="none"/>
+   <line x1="180" y1="232" x2="180" y2="370" stroke-width="5"/>
+   <g id="plaid" opacity="0"><path d="M100 240 q80-40 160 0 l14 140 q-94 26-188 0z" fill="#c0392b"/><path d="M110 280 h150 M106 320 h158 M150 236 v150 M210 236 v150" stroke="#f1c40f" stroke-width="5"/></g>
+   <g id="armL"><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="30"/><path d="M112 255 q-30 50-22 110" fill="none" stroke-width="18" stroke="#2f7de1"/><circle cx="90" cy="372" r="14" fill="#f6c49a"/></g>
+   <g id="armR"><path d="M248 255 q30 50 22 110" fill="none" stroke-width="30"/><path d="M248 255 q30 50 22 110" fill="none" stroke-width="18" stroke="#2160b8"/><circle cx="270" cy="372" r="14" fill="#f6c49a"/>
+    <g id="handProp"></g></g>
+   <g id="head">
+    <circle cx="180" cy="160" r="88" fill="#f6c49a"/>
+    <circle cx="180" cy="160" r="85" fill="url(#faceShade)" stroke="none"/>
+    <circle cx="180" cy="160" r="88" fill="none"/>
+    <path d="M92 140 q88-110 176 0 z" fill="#ff7a1a"/>
+    <path d="M200 66 q50 20 68 74 h-50 q-4-40-18-74z" fill="#e0600a" stroke="none"/>
+    <path d="M120 112 q20-30 50-40" stroke="#ffb37a" stroke-width="8" fill="none"/>
+    <path d="M92 140 q88-110 176 0 z" fill="none"/>
+    <rect x="88" y="128" width="184" height="26" rx="13" fill="#e0600a"/>
+    <g id="pom"><circle cx="180" cy="52" r="20" fill="#ffd23f"/><circle cx="173" cy="45" r="6" fill="#fff6c0" stroke="none"/></g>
+    <g id="eyes"><g id="pupils">
+     <ellipse cx="148" cy="180" rx="11" ry="15" fill="#111" stroke="none"/><ellipse cx="212" cy="180" rx="11" ry="15" fill="#111" stroke="none"/>
+     <circle cx="152" cy="175" r="4" fill="#fff" stroke="none"/><circle cx="216" cy="175" r="4" fill="#fff" stroke="none"/></g></g>
+    <path id="lidL" d="M134 180 q14 6 28 0" fill="none" opacity="0"/><path id="lidR" d="M198 180 q14 6 28 0" fill="none" opacity="0"/>
+    <path id="browL" d="M134 158 q14-8 28 -2" fill="none" stroke-width="5"/><path id="browR" d="M198 156 q14-6 28 2" fill="none" stroke-width="5"/>
+    <circle cx="125" cy="208" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/><circle cx="235" cy="208" r="12" fill="#ff9c9c" stroke="none" opacity=".7"/>
+    <path id="mouth" d="M160 215 q20 18 40 0" fill="none"/>
+    <g id="sweat" opacity="0"><path d="M262 120 q10 18 0 26 q-10-8 0-26z" fill="#8fd3ff"/></g>
+    <g id="frost" opacity="0" fill="#e8f6ff" stroke="none"><circle cx="120" cy="150" r="6"/><circle cx="246" cy="146" r="5"/><circle cx="104" cy="186" r="4"/></g>
+   </g>
+  </g>
+ </g>
+ <!-- props -->
+ <g id="floe">
+  <path d="M-330 0 q60-40 310-38 q250-2 330 40 l-30 56 q-300 34-590 0z" fill="url(#iceSide)" stroke="#111" stroke-width="6"/>
+  <path d="M-330 0 q60-40 310-38 q250-2 330 40 q-320 34-640 -2z" fill="url(#iceTop)" stroke="#111" stroke-width="6"/>
+  <path d="M-230 -14 q40-8 70 0 M100 -18 q40-6 80 2 M-60 8 q30 4 60 0" stroke="#c4d9f0" stroke-width="5" fill="none"/>
+ </g>
+ <g id="igloo" stroke="#111" stroke-width="6" stroke-linejoin="round">
+  <path d="M-150 0 a150 140 0 0 1 300 0z" fill="#f4f9ff"/>
+  <path d="M-150 0 a150 140 0 0 1 300 0z" fill="#c9ddf2" stroke="none" clip-path="inset(0 0 0 50%)"/>
+  <path d="M-138 -50 h276 M-110 -95 h220 M-60 -128 h120 M-80 0 v-50 M0 0 v-50 M80 0 v-50 M-40 -50 v-45 M40 -50 v-45 M-100 -50 v-45 M100 -50 v-45 M0 -95 v-33" stroke="#9fbbd8" stroke-width="4" fill="none"/>
+  <path d="M-150 0 a150 140 0 0 1 300 0z" fill="none"/>
+  <path d="M90 0 v-50 a45 45 0 0 1 90 0 v50z" fill="#f4f9ff"/><path d="M112 0 v-36 a23 23 0 0 1 46 0 v36z" fill="#1a2547"/>
+ </g>
+ <g id="block" stroke="#111" stroke-width="5"><path d="M-40 0 v-34 l14 -10 h66 v34 l-14 10z" fill="#f4f9ff"/><path d="M26 -44 v34 l14 -10 v-34z" fill="#c9ddf2"/></g>
+ <g id="bear" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <g id="bLegB"><rect x="-120" y="-40" width="42" height="80" rx="16" fill="#e9e4d4"/><rect x="60" y="-40" width="42" height="80" rx="16" fill="#e9e4d4"/></g>
+  <path d="M-170 -60 q10-90 140-96 q140-6 190 60 q20 60-30 80 q-150 30-270 0 q-40-10-30-44z" fill="#f7f3e6"/>
+  <path d="M120 -120 q60-30 110 0 q40 30 20 70 q-20 20-60 16 q-50-6-70-30z" fill="#f7f3e6"/>
+  <circle cx="140" cy="-128" r="16" fill="#f7f3e6"/><circle cx="246" cy="-64" r="9" fill="#111"/><circle cx="196" cy="-92" r="6" fill="#111" stroke="none"/>
+  <g id="bLegF"><rect x="-90" y="-30" width="44" height="74" rx="16" fill="#f7f3e6"/><rect x="90" y="-30" width="44" height="74" rx="16" fill="#f7f3e6"/></g>
+ </g>
+ <g id="seal" stroke="#111" stroke-width="6" stroke-linejoin="round">
+  <path d="M-60 40 q-10-90 60-110 q70 10 64 110z" fill="#7f8b99"/>
+  <circle cx="-14" cy="-40" r="7" fill="#111"/><circle cx="20" cy="-40" r="7" fill="#111"/><ellipse cx="3" cy="-22" rx="10" ry="7" fill="#333"/>
+  <path d="M-12 -18 l-30 -4 M-12 -14 l-30 6 M18 -18 l30 -4 M18 -14 l30 6" stroke-width="3"/>
+  <path d="M-40 -10 q-10 10 -4 30 M-30 -50 q6 -6 14 -4" stroke="#a9b4c1" stroke-width="5" fill="none"/>
+ </g>
+ <g id="fish" stroke="#111" stroke-width="5" stroke-linejoin="round"><path d="M-50 0 q40-34 90 0 q-50 34-90 0z" fill="#9fb6c8"/><path d="M38 0 l28-20 v40z" fill="#7f97ab"/><circle cx="-28" cy="-4" r="5" fill="#111"/><path d="M-10 -10 q10 10 0 20" fill="none" stroke-width="3"/></g>
+ <g id="ship" stroke="#111" stroke-width="6" stroke-linejoin="round">
+  <path d="M-260 0 h520 l-50 80 h-420z" fill="#c62828"/><rect x="-260" y="40" width="520" height="14" fill="#fff" stroke="none"/>
+  <rect x="-120" y="-90" width="220" height="90" fill="#f5f5f5"/><rect x="-80" y="-160" width="130" height="70" fill="#f5f5f5"/>
+  <rect x="-20" y="-230" width="34" height="70" fill="#ffb300"/>
+  <g fill="#ffe27a"><rect x="-100" y="-66" width="30" height="24"/><rect x="-55" y="-66" width="30" height="24"/><rect x="-10" y="-66" width="30" height="24"/><rect x="35" y="-66" width="30" height="24"/><rect x="-60" y="-140" width="90" height="24"/></g>
+  <circle id="beacon" cx="-3" cy="-240" r="12" fill="#ff3b30"/>
+ </g>
+ <g id="tent" stroke="#111" stroke-width="5" stroke-linejoin="round"><path d="M-90 0 q0-90 90-96 q90 6 90 96z" fill="#2e5e3a"/><path d="M-20 0 v-40 a20 20 0 0 1 40 0 v40z" fill="#16261a"/><path d="M-60 -50 q60-30 120 0" fill="none" stroke="#1e4027" stroke-width="4"/></g>
+ <g id="mini" stroke="#111" stroke-width="5" stroke-linejoin="round"><rect x="-16" y="-40" width="12" height="40" fill="#333"/><rect x="4" y="-40" width="12" height="40" fill="#333"/><path d="M-26 -40 v-50 q26-14 52 0 v50z" fill="#5d4a2e"/><circle cy="-112" r="24" fill="#f0c19a"/><path d="M-26 -118 q26-34 52 0z" fill="#3b2a1a"/></g>
+ <g id="lamp" stroke="#111" stroke-width="5"><path d="M-40 0 q40 24 80 0 l-10 -16 h-60z" fill="#8d6e3f"/><path d="M0 -16 q-10-16 0-34 q10 18 0 34z" fill="#ffb300"/></g>
+ <g id="pot" stroke="#111" stroke-width="5"><path d="M-50 -60 h100 l-8 60 h-84z" fill="#666"/><path d="M-30 -60 q30 -40 60 0" fill="#9fe0ff"/></g>
+</defs>
+
+<g id="world">
+<!-- ===== SEA SET ===== -->
+<g id="seaBG">
+ <g id="cam">
+  <rect id="skyR" x="-2000" y="-1500" width="6000" height="2300" fill="url(#skyNight)"/>
+  <g id="stars"></g>
+  <g id="aurora" opacity=".35"><path id="aur1" fill="#33ffb0" filter="url(#soft)"/><path id="aur2" fill="#36c8ff" filter="url(#soft)" opacity=".7"/><path id="aur3" fill="#b06bff" filter="url(#soft)" opacity=".5"/></g>
+  <g id="moon"><circle cx="1650" cy="230" r="230" fill="url(#moonGlow)"/><circle cx="1650" cy="230" r="80" fill="#fff4c2" stroke="#111" stroke-width="6"/>
+   <circle cx="1622" cy="210" r="14" fill="#efe2a8"/><circle cx="1676" cy="256" r="10" fill="#efe2a8"/></g>
+  <g id="sun" opacity="0"><circle r="260" fill="url(#warm)"/><circle r="90" fill="#ffd66b" stroke="#111" stroke-width="6"/></g>
+  <g id="bergs" fill="#a9c4e6" stroke="#111" stroke-width="5" opacity=".9">
+   <path d="M-900 715 l70-90 l40 30 l50-70 l80 130z"/><path d="M2500 715 l60-60 l50 20 l60-50 l70 90z"/><path d="M3100 715 l90-120 l90 120z"/>
+  </g>
+  <g id="farBear" opacity="0"><use href="#bear"/></g>
+  <g id="farShip" opacity="0"><use href="#ship"/></g>
+  <rect id="seaR" x="-2000" y="700" width="6000" height="1400" fill="url(#seaNight)"/>
+  <g id="glints"></g>
+  <path id="wave1" fill="#14306a" stroke="#0a1636" stroke-width="4"/>
+  <g id="floeG">
+   <g id="ridges" opacity="0" fill="url(#oldIce)" stroke="#111" stroke-width="6" stroke-linejoin="round">
+    <path id="ridge1" d="M150 -10 l40 -120 l30 50 l40 -90 l50 160z"/><path id="ridge2" d="M-320 -6 l30 -80 l40 40 l30 -60 l40 100z"/>
+   </g>
+   <g id="floeScale"><use href="#floe"/></g>
+   <g id="crack" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path id="crackP" d="M-300 4 L-220 -6 L-170 10 L-110 -4 L-60 12 L-10 -2" stroke="#111" stroke-width="7"/>
+    <path id="crackB" d="M-170 10 L-150 30 M-110 -4 L-90 -22" stroke="#111" stroke-width="5"/></g>
+   <g id="crack2" opacity="0" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path id="crack2P" d="M320 6 L250 -8 L200 10 L140 -6 L80 14 L20 0 L-40 12 L-110 -4"/></g>
+   <g id="iglooG" opacity="0" transform="translate(-170 -8)"><g clip-path="url(#iglooClip)"><use href="#igloo"/></g></g>
+   <g id="blocksG" opacity="0"></g>
+   <g id="holeG" opacity="0"><ellipse cx="120" cy="2" rx="60" ry="14" fill="#0b1f45" stroke="#111" stroke-width="5"/></g>
+   <g id="oldIceG" opacity="0"><path d="M170 -6 l30 -90 l40 30 l30 -70 l60 130z" fill="url(#oldIce)" stroke="#111" stroke-width="6" stroke-linejoin="round"/></g>
+   <g id="potG" opacity="0" transform="translate(160 -4)"><use href="#lamp"/><g transform="translate(0 -40)"><use href="#pot"/></g><g id="steam" fill="none" stroke="#fff" stroke-width="5" opacity=".7"></g></g>
+   <g id="sealG" opacity="0"><use href="#seal"/></g>
+   <g id="heroSea"><use href="#timur"/></g>
+   <g id="nearBear" opacity="0"><use href="#bear"/></g>
+   <g id="chips" fill="#fff" stroke="#111" stroke-width="3"></g>
+   <g id="drips" fill="#8fd3ff"></g>
+   <g id="jumpFish" opacity="0"><use href="#fish"/></g>
+  </g>
+  <path id="wave2" fill="#0f2350" stroke="#0a1636" stroke-width="4"/>
+  <g id="nearShip" opacity="0"><use href="#ship"/></g>
+  <g id="speedLines" stroke="#5f86c9" stroke-width="5" stroke-linecap="round" opacity="0"></g>
+ </g>
+ <g id="wind" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0"></g>
+ <g id="snow" fill="#fff"></g>
+ <rect id="tint" width="1920" height="1080" fill="#000" opacity="0"/>
+</g>
+
+<!-- ===== CLOSE-UP FACE ===== -->
+<g id="faceShot" opacity="0">
+ <rect id="faceSky" width="1920" height="1080" fill="url(#skyNight)"/>
+ <g id="faceCam"><g transform="translate(960 600) scale(3.4) translate(-180 -170)"><use href="#timur"/></g></g>
+ <g id="snow2" fill="#fff"></g>
+</g>
+
+<!-- ===== INSIDE IGLOO ===== -->
+<g id="insideShot" opacity="0">
+ <rect width="1920" height="1080" fill="#0d1838"/>
+ <path d="M-100 1000 Q960 -300 2020 1000z" fill="#6f8fb8" stroke="#111" stroke-width="8"/>
+ <g stroke="#4f6f98" stroke-width="5" fill="none"><path d="M120 820 Q960 0 1800 820"/><path d="M300 620 Q960 100 1620 620"/><path d="M520 420 Q960 160 1400 420"/></g>
+ <rect x="0" y="900" width="1920" height="180" fill="#dfe9f5" stroke="#111" stroke-width="6"/>
+ <circle id="insideGlow" cx="1250" cy="820" r="520" fill="url(#warm)"/>
+ <g transform="translate(1250 905) scale(1.6)"><use href="#lamp"/></g>
+ <g id="insideHero" transform="translate(620 505) scale(.95)"><use href="#timur"/></g>
+</g>
+
+<!-- ===== UNDERWATER ===== -->
+<g id="underShot" opacity="0">
+ <rect width="1920" height="1080" fill="url(#under)"/>
+ <path d="M0 0 h1920 v170 q-200 40-420 10 q-160 30-300 0 h-120 q-200 40-480 10 q-300 30-600 0z" fill="#dcebfa" stroke="#111" stroke-width="7"/>
+ <rect x="1060" y="0" width="120" height="200" fill="#4f8fd0"/>
+ <path id="line" d="M1120 0 V600" stroke="#ddd" stroke-width="4"/>
+ <path id="hook" d="M1120 600 q0 30 -20 30 q-16 0 -16 -16" fill="none" stroke="#999" stroke-width="5"/>
+ <g id="fishes"></g>
+ <g id="bubbles" fill="none" stroke="#bfe6ff" stroke-width="3"></g>
+ <g fill="#ffffff" opacity=".07"><path d="M200 170 l200 910 h120 l-120-910z"/><path d="M900 170 l260 910 h100 l-200-910z"/><path d="M1500 170 l200 910 h80 l-140-910z"/></g>
+</g>
+
+<!-- ===== SP-1 HISTORICAL ===== -->
+<g id="spShot" opacity="0">
+ <g id="spInner" filter="url(#sepia)">
+  <rect width="1920" height="1080" fill="#e8dcc0"/>
+  <rect y="640" width="1920" height="440" fill="#9fb0b8"/>
+  <path id="spFloe" d="M200 700 q200-60 760-50 q560-10 760 50 l-40 80 q-700 40-1440 0z" fill="#fbfaf5" stroke="#111" stroke-width="6"/>
+  <g transform="translate(560 700)"><use href="#tent"/></g><g transform="translate(820 690)"><use href="#tent"/></g>
+  <line x1="1060" y1="700" x2="1060" y2="420" stroke="#111" stroke-width="8"/>
+  <path id="spFlag" d="M1064 424 h160 l-20 40 l20 40 h-160z" fill="#c62828" stroke="#111" stroke-width="5"/>
+  <line x1="1300" y1="700" x2="1300" y2="520" stroke="#111" stroke-width="6"/><g id="vane"><path d="M1300 520 l-60 0 M1300 520 l60 0 M1300 520 l0 -60 M1300 520 l0 60" stroke="#111" stroke-width="5"/><circle cx="1300" cy="520" r="8" fill="#111"/></g>
+  <g id="minis"><g transform="translate(700 700)"><use href="#mini"/></g><g transform="translate(980 700)"><use href="#mini"/></g><g transform="translate(1180 700)"><use href="#mini"/></g><g transform="translate(1420 700)"><use href="#mini"/></g></g>
+  <g id="spShip" opacity="0" transform="translate(1700 760) scale(.6)"><use href="#ship"/></g>
+ </g>
+ <rect x="0" y="0" width="1920" height="1080" fill="none" stroke="#3b2a12" stroke-width="30"/>
+ <g id="spYear" opacity="0"><rect x="70" y="60" width="300" height="110" rx="20" fill="#fff" stroke="#111" stroke-width="6"/><text x="220" y="140" font-family="Rubik Mono One" font-size="60" text-anchor="middle">1937</text></g>
+</g>
+
+<!-- ===== DECK ===== -->
+<g id="deckShot" opacity="0">
+ <rect width="1920" height="1080" fill="url(#skyDusk)"/>
+ <rect y="560" width="1920" height="520" fill="url(#seaDusk)"/>
+ <rect y="720" width="1920" height="360" fill="#7a3a2a" stroke="#111" stroke-width="6"/>
+ <g stroke="#111" stroke-width="10"><line x1="0" y1="700" x2="1920" y2="700"/><line x1="0" y1="620" x2="1920" y2="620" stroke="#ddd" stroke-width="14"/></g>
+ <g stroke="#ddd" stroke-width="10"><line x1="200" y1="620" x2="200" y2="720"/><line x1="600" y1="620" x2="600" y2="720"/><line x1="1000" y1="620" x2="1000" y2="720"/><line x1="1400" y1="620" x2="1400" y2="720"/><line x1="1800" y1="620" x2="1800" y2="720"/></g>
+ <g id="deckHero" transform="translate(800 470) scale(1.05)"><use href="#timur"/></g>
+ <g id="mug" transform="translate(1120 830)" stroke="#111" stroke-width="6"><rect x="-40" y="-70" width="80" height="80" rx="10" fill="#fff"/><path d="M40 -50 q30 0 30 25 q0 25-30 25" fill="none"/><g id="mugSteam" fill="none" stroke="#fff" stroke-width="5" opacity=".8"></g></g>
+</g>
+
+<!-- ===== CARD ===== -->
+<g id="cardShot" opacity="0">
+ <rect id="cardBg" width="1920" height="1080" fill="#0b1433"/>
+ <g id="cardRays" opacity=".16" fill="#3a66c4"></g>
+ <g id="cardArt"></g>
+ <g id="snow3" fill="#fff"></g>
+</g>
+
+<!-- ===== MAP ===== -->
+<g id="mapShot" opacity="0">
+ <rect width="1920" height="1080" fill="#0e2d57"/>
+ <g id="mapCam">
+  <rect x="-3000" y="-3000" width="8000" height="8000" fill="url(#ocean)"/>
+  <path id="gGrat" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+  <path id="gC66" fill="none" stroke="#9ee7ff" stroke-opacity=".35" stroke-width="3" stroke-dasharray="12 12"/>
+  <path id="gLandSh" fill="#000" opacity=".25" transform="translate(6 8)"/>
+  <path id="gLand" fill="#efe4c6" stroke="#1b1b1b" stroke-width="2.5" stroke-linejoin="round"/>
+  <path id="gBord" fill="none" stroke="#b39d73" stroke-width="2" stroke-dasharray="6 6"/>
+  <g id="iceCap"><circle id="iceCapC" r="430" fill="#eaf4ff" opacity=".35" filter="url(#soft)"/></g>
+  <g id="gyre" fill="none" stroke="#9ee7ff" stroke-width="9" stroke-linecap="round" stroke-dasharray="26 22" opacity="0"></g>
+  <path id="driftP" fill="none" stroke="#5fd3ff" stroke-width="12" stroke-linecap="round" stroke-dasharray="34 26" opacity="0"/>
+  <path id="driftTrail" fill="none" stroke="#ff7a1a" stroke-width="10" stroke-linecap="round" opacity="0"/>
+  <path id="sp1P" fill="none" stroke="#c62828" stroke-width="9" stroke-linecap="round" opacity="0"/>
+  <g id="shipsG" opacity="0"></g>
+  <g id="labels" font-family="Nunito" font-weight="900" text-anchor="middle" fill="#3b2a12" font-size="34"></g>
+  <g id="pole"><circle r="34" fill="#fff" opacity=".25"/><path d="M0 -26 L7 -8 L26 -8 L11 4 L16 24 L0 12 L-16 24 L-11 4 L-26 -8 L-7 -8z" fill="#fff" stroke="#111" stroke-width="4"/></g>
+  <g id="framQ" opacity="0" font-family="Nunito" font-weight="900" font-size="90" text-anchor="middle" fill="#ffd23f" stroke="#111" stroke-width="5" paint-order="stroke"><text>?</text></g>
+  <g id="pin"><path d="M0 0 q-34-40-34-62 a34 34 0 0 1 68 0 q0 22-34 62z" fill="#ff7a1a" stroke="#111" stroke-width="6"/><circle cy="-62" r="16" fill="#ffd23f" stroke="#111" stroke-width="5"/></g>
+ </g>
+ <g id="odo" opacity="0">
+  <rect x="1380" y="90" width="460" height="140" rx="28" fill="#fff" stroke="#111" stroke-width="7"/>
+  <text id="odoT" x="1610" y="182" font-family="Rubik Mono One" font-size="52" text-anchor="middle" fill="#111">0 км</text>
+ </g>
+</g>
+</g>
+</svg>
+<div id="title1">ЧТО ЕСЛИ…</div>
+<div id="title2">ты 10 лет живёшь на дрейфующей льдине?</div>
+<div id="cardT"></div><div id="listH"></div>
+<div id="label"><span></span></div>
+<div id="vig"></div><div id="sub"></div><div id="flash"></div><div id="fade"></div>
+</div>
+<script src="../pilot/map-data.js"></script>
+<script src="engine.js"></script>
+<script src="shots.js"></script>
+<script src="boot.js"></script>
+</body></html>
