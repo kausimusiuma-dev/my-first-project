@@ -1,0 +1,307 @@
+# Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)
+
+- **Статус:** сценарий, ждёт утверждения (ничего ещё не озвучено и не собрано)
+- **Канал:** Laisse une trace — «Оставь след»
+- **Тема:** 7 дел, награда за которые достигает человека после смерти, + бонус (посадить дерево)
+- **Основной хадис:** Ибн Маджа № 242 (хасан). Все источники — в конце файла
+- **Стиль:** продолжение серии 1: тёмно-синий фон, золото, телефон и «уведомления». Без музыки. Пророков и людей не изображаем
+- **Длительность длинного видео (оценка):** ~9:29 (озвучка ~9:14 + 15 с конечной заставки), формат 1920×1080
+
+---
+
+## Состав пакета
+
+| Что | Сколько | Формат |
+|---|---|---|
+| Длинное видео YouTube с главами | 1 | 16:9, 1920×1080, ~9:29 |
+| YouTube Shorts (по одной главе) | 8 | 9:16, 20–30 с, у каждого ссылка «Похожее видео» на длинное |
+| TikTok (по одной главе, «Partie N/8») | 8 | 9:16, 61–64 с (больше минуты) |
+| Превью для длинного видео | 1 | 1280×720 |
+| Обложки для Shorts/TikTok | 8 | 1080×1920 |
+| Тексты: названия, описания, хэштеги, закреплённые комментарии | на все 17 роликов | FR + перевод RU |
+
+---
+
+## План (по дням)
+
+| Когда | Что |
+|---|---|
+| Шаг 1 | Вы утверждаете сценарий (можно править любые строки) |
+| Шаг 2 — в тот же день | Озвучка голосом Khalid, сборка длинного видео, 8 Shorts, 8 TikTok, превью |
+| Пятница, 18:00 (Париж) | Публикация длинного видео на YouTube (пятница — джума, люди чаще смотрят религиозное) |
+| Следующие 8 дней, 18:00 | По одному ролику в день: Shorts на YouTube + та же глава в TikTok |
+| Через 7 дней после старта | Разбор цифр: просмотры, средний % досмотра, подписки с каждого ролика → правим следующую серию |
+
+**Что делаем для подписок:**
+1. Каждый Shorts ссылается на длинное видео (функция YouTube «Похожее видео» при загрузке Shorts).
+2. Серийность: «Notification 3/7», «Partie 3/8» — зритель подписывается, чтобы получить остальное.
+3. Шкала из 7 замков на экране весь ролик — видно, сколько ещё осталось, это держит до конца.
+4. Призыв подписаться звучит после пользы (после 3-го уведомления и в конце), а не в начале.
+5. Закреплённый комментарий + ответы на все комментарии в первый час.
+6. Плейлист «Sadaqa jariya — 7 notifications»; длинное видео — трейлер канала для новых зрителей.
+7. Главы в описании (тайм-коды) — YouTube лучше показывает такие видео в поиске.
+
+Честно о прогнозе: 8 подписчиков с одного Shorts — хороший результат для маленького канала. Гарантировать рост нельзя. Shorts приводят новых людей, а длинное видео и серия дают им причину подписаться.
+
+---
+
+## Расходы
+
+| Статья | Чем | Расход |
+|---|---|---|
+| Озвучка длинного видео (~7 111 знаков) | Lumean | ~7 100 токенов |
+| Озвучка 8 Shorts для YouTube + крючки и концовки для 8 TikTok | Lumean | ~3 600 токенов |
+| Запас на перезаписи (+50%) | Lumean | ~5 300 токенов |
+| **Итого озвучка** | Lumean | **~16 000 токенов ≈ 1,6 % остатка (~980 тыс.)** — входит в подписку Creator до 13.01, доплат нет |
+| Анимация, субтитры, звуки, рендер, превью, обложки | собираю здесь | 0 |
+| Деньги | — | **0** |
+| По желанию: проверка спроса на ключевые слова | vidIQ | ~5 кредитов за запрос (осталось ~52) |
+| Не рекомендую сейчас: AI-видеофоны | vidIQ / Lumean | от ~120 кредитов vidIQ за клип или пополнение LUMC (сейчас 0) |
+
+---
+
+## Длинное видео — сценарий
+
+Тайм-коды — оценка; точные будут после озвучки. Где написано ﷺ, голос читает «paix et salut sur lui» («мир ему и благословение»).
+
+### 0:00 — Крючок
+*На экране:* Телефон с уведомлениями гаснет; на чёрном экране по одному загораются 7 золотых замков 🔒 — «7 уведомлений» остаются на экране до конца как шкала прогресса.
+
+- 🇫🇷 Dans ta tombe, tu ne pourras plus prier. Plus jeûner. Plus donner un seul centime. Ton téléphone sera éteint pour toujours. Et pourtant… certaines notifications continueront d'arriver. Le Prophète ﷺ en a cité sept. Sept actions qui travaillent pour toi pendant que tu reposes sous la terre. Reste jusqu'au bout : à la fin, je te donne un bonus que presque personne ne connaît.
+- 🇷🇺 В могиле ты уже не сможешь молиться. Не сможешь поститься. Не сможешь отдать ни одного сантима. Твой телефон будет выключен навсегда. И всё же… некоторые уведомления будут продолжать приходить. Пророк ﷺ назвал семь. Семь дел, которые работают на тебя, пока ты покоишься под землёй. Досмотри до конца: в конце будет бонус, о котором почти никто не знает.
+
+### 0:30 — Хадис о семи делах
+*На экране:* Кремовая карточка хадиса с подсветкой слов; на каждом из 7 дел загорается его иконка: 📚 🤲 📖 🕌 🏠 💧 🪙. Штамп «Ibn Mâja · n°242».
+
+- 🇫🇷 Abou Hourayra rapporte que le Messager d'Allah ﷺ a dit : « Parmi les œuvres et les bonnes actions qui rejoignent le croyant après sa mort : une science qu'il a enseignée et répandue, un enfant vertueux qu'il a laissé, un Coran qu'il a laissé en héritage, une mosquée qu'il a construite, une maison qu'il a construite pour le voyageur, un cours d'eau qu'il a fait couler, ou une aumône qu'il a donnée de ses biens, en bonne santé et de son vivant. Cela le rejoint après sa mort. » Rapporté par Ibn Mâja, hadith jugé bon. Sept notifications. Ouvrons-les… une par une.
+- 🇷🇺 Абу Хурайра передаёт, что Посланник Аллаха ﷺ сказал: «Из дел и благих поступков, которые достигают верующего после его смерти: знание, которому он обучил и которое распространил; праведный ребёнок, которого он оставил; Коран, который он оставил в наследство; мечеть, которую он построил; дом, который он построил для путника; источник воды, который он провёл; или милостыня, которую он дал из своего имущества, будучи здоровым и при жизни. Всё это достигает его после смерти». Передал Ибн Маджа, хадис признан хорошим (хасан). Семь уведомлений. Давай откроем их… одно за другим.
+
+### 1:16 — Уведомление 1/7 — знание 📚
+*На экране:* Замок 1 открывается. Ребёнок не показан: только тарелка и надпись «Bismillah», от неё к телефону летят «+1». Штамп «Muslim · n°2674».
+
+- 🇫🇷 Notification numéro un : une science que tu as enseignée et répandue. Pas besoin d'être un savant. Le Prophète ﷺ a dit : « Celui qui appelle à une bonne guidance aura la même récompense que ceux qui le suivent, sans que leur récompense ne diminue en rien. » Rapporté par Muslim. Imagine : tu apprends à ton petit neveu à dire « Bismillah » avant de manger. Il le dira toute sa vie. Puis il l'apprendra à ses propres enfants. Et chaque « Bismillah »… arrive jusqu'à toi. Aujourd'hui, apprends à quelqu'un une seule chose : une invocation, une sourate, un geste de la prière. Ou partage une vidéo utile. Une seule suffit pour commencer.
+- 🇷🇺 Уведомление номер один: знание, которому ты обучил(а) и которое распространил(а). Не нужно быть учёным. Пророк ﷺ сказал: «Тот, кто призывает к верному руководству, получит такую же награду, как те, кто последовал за ним, и их награда нисколько не уменьшится». Передал Муслим. Представь: ты учишь маленького племянника говорить «Бисмиллях» перед едой. Он будет говорить это всю жизнь. Потом научит своих детей. И каждое «Бисмиллях»… доходит до тебя. Сегодня научи кого-нибудь хотя бы одному: дуа, суре, движению в намазе. Или поделись полезным видео. Одного достаточно, чтобы начать.
+
+### 2:07 — Уведомление 2/7 — праведный ребёнок 🤲
+*На экране:* Замок 2. Ступени Рая поднимаются вверх; вопрос «D'où me vient ceci ?». Руки в дуа 🤲, затем дуа арабской вязью и транслитерацией. Штамп «Ibn Mâja · n°3660», «Coran 17:24».
+
+- 🇫🇷 Notification numéro deux : un enfant vertueux. Le Prophète ﷺ a dit qu'un homme verra son rang s'élever au Paradis. Il demandera : « D'où me vient ceci ? » On lui répondra : « De la demande de pardon de ton enfant pour toi. » Rapporté par Ibn Mâja. Ton enfant ne sait même pas qu'il te fait monter. Il lève simplement les mains. Et si tu n'as pas encore d'enfants ? Souviens-toi : toi aussi, tu es l'enfant de quelqu'un. Ce soir, dis pour tes parents : « Rabbi rhamhouma kamâ rabbayânî saghîrâ. » « Seigneur, fais-leur miséricorde, comme ils m'ont élevé tout petit. » Sourate Al-Isra, verset vingt-quatre. Et écris « Rabbi rhamhouma » en commentaire, pour tes parents.
+- 🇷🇺 Уведомление номер два: праведный ребёнок. Пророк ﷺ сказал, что степень человека в Раю будет возвышена. Он спросит: «Откуда мне это?» Ему ответят: «От того, что твой ребёнок просил для тебя прощения». Передал Ибн Маджа. Твой ребёнок даже не знает, что поднимает тебя. Он просто поднимает руки. А если у тебя пока нет детей? Помни: ты тоже чей-то ребёнок. Сегодня вечером скажи за родителей: «Рабби рхамхума кама раббаяни сагыра» — «Господи, помилуй их, как они растили меня маленьким». Сура Аль-Исра, аят 24. И напиши в комментариях «Рабби рхамхума» — за своих родителей.
+
+### 3:01 — Уведомление 3/7 — Коран в наследство 📖
+*На экране:* Замок 3. Открытый мусхаф, над страницами вспыхивают буквы «×10»; полка мечети с Кораном, счётчик прочитанных букв растёт. Штампы «At-Tirmidhi · n°2910», «Muslim · n°1893».
+
+- 🇫🇷 Notification numéro trois : un Coran laissé en héritage. Le Prophète ﷺ a dit : « Celui qui lit une lettre du Livre d'Allah obtient une bonne action, et la bonne action est multipliée par dix. » Rapporté par At-Tirmidhi. Maintenant, imagine un Coran que tu as offert à une mosquée. Des centaines de mains vont l'ouvrir. Des milliers de lettres vont être lues. Et le Prophète ﷺ a aussi dit : « Celui qui indique un bien a la même récompense que celui qui le fait. » Rapporté par Muslim. Un seul Coran offert peut, inchallah, continuer à parler pour toi pendant des années. Concrètement : offre un Coran à la mosquée de ton quartier, ou à quelqu'un qui commence à apprendre à lire.
+- 🇷🇺 Уведомление номер три: Коран, оставленный в наследство. Пророк ﷺ сказал: «Кто прочтёт одну букву из Книги Аллаха, получит одно благое дело, а благое дело умножается в десять раз». Передал ат-Тирмизи. А теперь представь Коран, который ты подарил(а) мечети. Его откроют сотни рук. Прочтут тысячи букв. И Пророк ﷺ также сказал: «Тот, кто указал на благое, получит такую же награду, как тот, кто его совершил». Передал Муслим. Один подаренный Коран, ин шаа Аллах, может говорить за тебя годами. На деле: подари Коран мечети своего района или человеку, который только начинает учиться читать.
+
+### 3:58 — Короткий призыв подписаться
+*На экране:* Кнопка «S'abonner 🔔» с нажатием; на шкале видно: открыто 3 из 7.
+
+- 🇫🇷 Si cette vidéo te fait du bien, abonne-toi maintenant : il reste quatre notifications, et la suite arrive.
+- 🇷🇺 Если это видео приносит тебе пользу, подпишись прямо сейчас: осталось ещё четыре уведомления, и продолжение уже идёт.
+
+### 4:06 — Уведомление 4/7 — мечеть 🕌
+*На экране:* Замок 4. Силуэт мечети собирается из маленьких кирпичиков; птичье гнездо; «Une brique. Un tapis. Une lampe.» по словам. Штамп «Ibn Mâja · n°738».
+
+- 🇫🇷 Notification numéro quatre : une mosquée. Tu te dis peut-être : « Construire une mosquée ? Je n'ai pas les moyens. » Écoute ce hadith : « Celui qui construit pour Allah une mosquée, même de la taille d'un nid d'oiseau, ou plus petite encore, Allah lui construit une maison au Paradis. » Rapporté par Ibn Mâja. Un nid d'oiseau. Les savants expliquent que cela comprend aussi ta part quand tu participes avec d'autres. Une brique. Un tapis. Une lampe. Et chaque prière faite dans cette mosquée… c'est une notification de plus. Concrètement : renseigne-toi auprès de la mosquée de ton quartier. Il y a souvent une rénovation, un tapis à changer, une collecte en cours. Même un petit montant compte. Et tu peux le faire au nom de tes parents.
+- 🇷🇺 Уведомление номер четыре: мечеть. Возможно, ты думаешь: «Построить мечеть? У меня нет таких денег». Послушай хадис: «Кто построит ради Аллаха мечеть, пусть даже размером с птичье гнездо или ещё меньше, тому Аллах построит дом в Раю». Передал Ибн Маджа. Птичье гнездо. Учёные объясняют, что сюда входит и твоя доля, когда ты участвуешь вместе с другими. Кирпич. Ковёр. Лампа. И каждый намаз в этой мечети… это ещё одно уведомление. На деле: спроси в мечети своего района. Там часто идёт ремонт, нужно заменить ковёр, собирают пожертвования. Даже небольшая сумма важна. И можно сделать это от имени своих родителей.
+
+### 5:03 — Уведомление 5/7 — дом для путника 🏠
+*На экране:* Замок 5. Ночная дорога, одинокий фонарь, затем окно дома загорается тёплым светом. Подписи: «l'étudiant», «la personne dehors», «le nouvel arrivant». Людей не рисуем — только силуэты вещей (чемодан, рюкзак, одеяло).
+
+- 🇫🇷 Notification numéro cinq : une maison pour le voyageur. À l'époque, le voyageur était seul, loin des siens, sans toit. Aujourd'hui, il a d'autres visages : l'étudiant loin de sa famille, la personne qui dort dehors, celui qui arrive dans un pays qu'il ne connaît pas. Un toit. Un repas chaud. Une nuit à l'abri. Tant que quelqu'un s'abrite grâce à ce que tu as donné, la récompense continue, inchallah. Concrètement : soutiens une association qui héberge des personnes à la rue, invite un étudiant à manger le vendredi, aide quelqu'un qui vient d'arriver à trouver un logement. Le Prophète ﷺ a dit : « Celui qui soulage un croyant d'une difficulté de ce monde, Allah le soulagera d'une difficulté du Jour de la Résurrection. » Rapporté par Muslim.
+- 🇷🇺 Уведомление номер пять: дом для путника. В те времена путник был один, вдали от родных, без крыши над головой. Сегодня у него другие лица: студент вдали от семьи, человек, который ночует на улице, тот, кто приехал в незнакомую страну. Крыша. Горячая еда. Ночь в тепле. Пока кто-то находит приют благодаря тому, что ты дал(а), награда продолжается, ин шаа Аллах. На деле: поддержи организацию, которая даёт приют людям с улицы, пригласи студента поесть в пятницу, помоги новоприбывшему найти жильё. Пророк ﷺ сказал: «Кто избавит верующего от одной из трудностей этого мира, того Аллах избавит от одной из трудностей Дня воскресения». Передал Муслим.
+
+### 6:00 — Уведомление 6/7 — вода 💧
+*На экране:* Замок 6. Пустыня, затем колодец; надпись «Pour la mère de Sa'd». Капли воды → «+1». Штампы «Abou Dâwoud · n°1681», «Al-Boukhari 2363 · Muslim 2244».
+
+- 🇫🇷 Notification numéro six : l'eau. Sa'd ibn 'Ubâda vient voir le Prophète ﷺ et lui dit : « Ma mère est morte. Quelle est la meilleure aumône ? » Il répond : « L'eau. » Alors Sa'd creuse un puits et dit : « Ceci est pour la mère de Sa'd. » Rapporté par Abou Dâwoud. Quatorze siècles plus tard, on raconte encore son histoire. Le Prophète ﷺ a aussi raconté qu'un homme a été pardonné parce qu'il avait donné à boire à un chien assoiffé. Rapporté par Al-Boukhari et Muslim. Alors imagine un puits entier… pour toi, ou pour ta mère. Concrètement : participe à un projet de puits, même à plusieurs, et offre-le au nom de quelqu'un que tu aimes.
+- 🇷🇺 Уведомление номер шесть: вода. Саад ибн Убада приходит к Пророку ﷺ и говорит: «Моя мать умерла. Какая милостыня лучшая?» Он отвечает: «Вода». Тогда Саад выкапывает колодец и говорит: «Это для матери Саада». Передал Абу Дауд. Спустя четырнадцать веков его историю всё ещё рассказывают. Пророк ﷺ также рассказал, что одного человека простили за то, что он напоил собаку, умиравшую от жажды. Передали аль-Бухари и Муслим. А теперь представь целый колодец… за тебя или за твою маму. На деле: поучаствуй в строительстве колодца, пусть даже вскладчину, и посвяти его тому, кого любишь.
+
+### 6:55 — Уведомление 7/7 — милостыня при жизни 🪙
+*На экране:* Замок 7, красная метка «URGENT». Песочные часы; кошелёк открывается; половинка финика. Слова «Pas demain. Pas quand tu auras plus. Maintenant.» крупно по одному. Штампы «Al-Boukhari 1419 · Muslim 1032», «Al-Boukhari 1417 · Muslim 1016».
+
+- 🇫🇷 Notification numéro sept. Et c'est la plus urgente : l'aumône donnée de ton vivant, quand tu es en bonne santé. Un homme demande au Prophète ﷺ : « Quelle aumône a la plus grande récompense ? » Il répond : « Que tu donnes alors que tu es en bonne santé et attaché à ton argent, que tu crains la pauvreté et espères la richesse. Et n'attends pas que l'âme arrive à la gorge pour dire : à untel ceci, à untel cela. » Rapporté par Al-Boukhari et Muslim. Pas demain. Pas quand tu auras plus. Maintenant. « Protégez-vous du Feu, ne serait-ce qu'avec une moitié de datte. » Rapporté par Al-Boukhari et Muslim. Concrètement : choisis une somme, même petite, et donne-la aujourd'hui, avant la fin de la journée.
+- 🇷🇺 Уведомление номер семь. И оно самое срочное: милостыня, отданная при жизни, пока ты здоров(а). Один человек спросил Пророка ﷺ: «Какая милостыня приносит самую большую награду?» Он ответил: «Та, которую ты даёшь, будучи здоровым и дорожа своими деньгами, боясь бедности и надеясь на богатство. И не жди, пока душа подступит к горлу, чтобы сказать: этому — столько, тому — столько». Передали аль-Бухари и Муслим. Не завтра. Не когда у тебя будет больше. Сейчас. «Защитите себя от Огня, хотя бы половинкой финика». Передали аль-Бухари и Муслим. На деле: выбери сумму, пусть даже небольшую, и отдай её сегодня, до конца дня.
+
+### 7:53 — Бонус — посади дерево 🌱
+*На экране:* Восьмой, скрытый слот «BONUS» открывается. Росток растёт в дерево, на ветки садятся птицы; «+1» за каждый плод. Штампы «Al-Boukhari 2320 · Muslim 1553», «Ahmad».
+
+- 🇫🇷 Et voici le bonus promis. Le Prophète ﷺ a dit : « Aucun musulman ne plante un arbre ou ne sème une graine dont mange un oiseau, un homme ou un animal, sans que ce soit pour lui une aumône. » Rapporté par Al-Boukhari et Muslim. Un arbre planté aujourd'hui peut nourrir des oiseaux pendant des dizaines d'années. Et il a même dit : « Si l'Heure arrive et que l'un de vous a dans la main une jeune pousse, qu'il la plante. » Rapporté par Ahmad. Concrètement : plante un arbre dans ton jardin, sur ton balcon, ou participe à un projet de plantation. Et pense aux oiseaux : un peu d'eau sur ta fenêtre, c'est déjà une aumône, inchallah.
+- 🇷🇺 А вот обещанный бонус. Пророк ﷺ сказал: «Если мусульманин посадит дерево или посеет семя, и от него поест птица, человек или животное, — это будет для него милостыней». Передали аль-Бухари и Муслим. Дерево, посаженное сегодня, может кормить птиц десятки лет. И он даже сказал: «Если наступит Час, а в руке у кого-то из вас будет росток, пусть посадит его». Передал Ахмад. На деле: посади дерево в саду, на балконе или поучаствуй в проекте по посадке деревьев. И подумай о птицах: немного воды на подоконнике — это уже милостыня, ин шаа Аллах.
+
+### 8:46 — Концовка и призыв
+*На экране:* Все 8 слотов открыты и светятся. Вопрос «Laquelle vas-tu commencer ?» и «Dis-le en commentaire 👇». Последние 20 секунд — логотип и свободные места под конечную заставку YouTube (кнопка подписки + следующее видео).
+
+- 🇫🇷 Sept notifications. Plus une. Tu n'as pas besoin de tout faire aujourd'hui. Choisis-en une. Une seule. Écris-la en commentaire, pour qu'on se rappelle les uns les autres. Si cette vidéo t'a été utile, partage-la : elle deviendra peut-être ta notification numéro un. Et abonne-toi à Laisse une trace pour ne pas rater les prochaines. Laisse une trace… avant que ton téléphone ne s'éteigne.
+- 🇷🇺 Семь уведомлений. И ещё одно. Не нужно делать всё сегодня. Выбери одно. Только одно. Напиши его в комментариях, чтобы мы напоминали друг другу. Если это видео было тебе полезно, поделись им: возможно, оно станет твоим уведомлением номер один. И подпишись на Laisse une trace, чтобы не пропустить следующие. Оставь след… пока твой телефон не погас.
+
+### 9:14 — Конечная заставка (15 с)
+*На экране:* логотип, «Laisse une trace», места под кнопку подписки и следующее видео. Голоса нет.
+
+---
+
+## 8 Shorts + 8 TikTok
+
+**TikTok (больше 61 с):** новый крючок → глава целиком из длинного видео (та же озвучка, с практической частью «Concrètement…») → концовка «Partie N sur 8». Если после озвучки какая-то выйдет короче 61 с, добавлю паузы и визуальную концовку, как в серии 1.
+
+**YouTube Shorts (20–30 с):** отдельный короткий текст ниже + ссылка «Похожее видео» на длинное.
+
+### Short 1/8 — знание 📚
+- **Название:** 🇫🇷 Gagner des récompenses dans ta tombe ? 📲 · 🇷🇺 Получать награду в могиле? 📲
+- **TikTok (~62 с)**
+  - Крючок: 🇫🇷 Tu peux gagner des récompenses… pendant que tu reposes dans ta tombe. Voici comment.
+    🇷🇺 Ты можешь получать награду… пока покоишься в могиле. Вот как.
+  - Затем глава «Уведомление 1/7 — знание» из длинного видео (текст выше).
+  - Концовка: 🇫🇷 Partie 1 sur 8. Abonne-toi pour recevoir la suite. · 🇷🇺 Часть 1 из 8. Подпишись, чтобы получить продолжение.
+- **YouTube Shorts (~29 с)**
+  - 🇫🇷 Tu peux gagner des récompenses pendant que tu reposes dans ta tombe. Le Prophète ﷺ a dit : « Celui qui appelle à une bonne guidance aura la même récompense que ceux qui le suivent. » Rapporté par Muslim. Apprends « Bismillah » à un enfant… et chacun de ses « Bismillah » arrivera jusqu'à toi. Les sept actions sont dans la vidéo complète.
+  - 🇷🇺 Ты можешь получать награду, пока покоишься в могиле. Пророк ﷺ сказал: «Тот, кто призывает к верному руководству, получит такую же награду, как те, кто последовал за ним». Передал Муслим. Научи ребёнка говорить «Бисмиллях»… и каждое его «Бисмиллях» дойдёт до тебя. Все семь дел — в полном видео.
+
+### Short 2/8 — праведный ребёнок 🤲
+- **Название:** 🇫🇷 « D'où me vient ce rang ? » 🤲 · 🇷🇺 «Откуда у меня эта степень?» 🤲
+- **TikTok (~65 с)**
+  - Крючок: 🇫🇷 Au Paradis, un homme va demander : « D'où me vient ce rang ? »
+    🇷🇺 В Раю человек спросит: «Откуда у меня эта степень?»
+  - Затем глава «Уведомление 2/7 — праведный ребёнок» из длинного видео (текст выше).
+  - Концовка: 🇫🇷 Partie 2 sur 8. Abonne-toi pour recevoir la suite. · 🇷🇺 Часть 2 из 8. Подпишись, чтобы получить продолжение.
+- **YouTube Shorts (~28 с)**
+  - 🇫🇷 Au Paradis, un homme verra son rang s'élever. Il demandera : « D'où me vient ceci ? » On lui répondra : « De la demande de pardon de ton enfant pour toi. » Rapporté par Ibn Mâja. Toi aussi, tu es l'enfant de quelqu'un. Ce soir, dis : « Rabbi rhamhouma kamâ rabbayânî saghîrâ. » Les sept actions sont dans la vidéo complète.
+  - 🇷🇺 В Раю степень человека будет возвышена. Он спросит: «Откуда мне это?» Ему ответят: «От того, что твой ребёнок просил для тебя прощения». Передал Ибн Маджа. Ты тоже чей-то ребёнок. Сегодня вечером скажи: «Рабби рхамхума кама раббаяни сагыра». Все семь дел — в полном видео.
+
+### Short 3/8 — Коран в наследство 📖
+- **Название:** 🇫🇷 Ce livre parlera pour toi après ta mort 📖 · 🇷🇺 Эта книга будет говорить за тебя после смерти 📖
+- **TikTok (~66 с)**
+  - Крючок: 🇫🇷 Un seul livre peut parler pour toi pendant des années.
+    🇷🇺 Одна книга может говорить за тебя годами.
+  - Затем глава «Уведомление 3/7 — Коран в наследство» из длинного видео (текст выше).
+  - Концовка: 🇫🇷 Partie 3 sur 8. Abonne-toi pour recevoir la suite. · 🇷🇺 Часть 3 из 8. Подпишись, чтобы получить продолжение.
+- **YouTube Shorts (~27 с)**
+  - 🇫🇷 Un seul livre peut parler pour toi pendant des années. Chaque lettre du Coran lue, c'est une bonne action multipliée par dix. Rapporté par At-Tirmidhi. Offre un Coran à une mosquée : des centaines de mains vont l'ouvrir. Et celui qui indique un bien a la récompense de celui qui le fait. Rapporté par Muslim. La suite est dans la vidéo complète.
+  - 🇷🇺 Одна книга может говорить за тебя годами. Каждая прочитанная буква Корана — благое дело, умноженное в десять раз. Передал ат-Тирмизи. Подари Коран мечети: его откроют сотни рук. А тот, кто указал на благое, получает награду того, кто его совершил. Передал Муслим. Продолжение — в полном видео.
+
+### Short 4/8 — мечеть 🕌
+- **Название:** 🇫🇷 Une mosquée… de la taille d'un nid d'oiseau 🕌 · 🇷🇺 Мечеть… размером с птичье гнездо 🕌
+- **TikTok (~64 с)**
+  - Крючок: 🇫🇷 Construire une mosquée… même sans être riche ?
+    🇷🇺 Построить мечеть… даже если ты не богат(а)?
+  - Затем глава «Уведомление 4/7 — мечеть» из длинного видео (текст выше).
+  - Концовка: 🇫🇷 Partie 4 sur 8. Abonne-toi pour recevoir la suite. · 🇷🇺 Часть 4 из 8. Подпишись, чтобы получить продолжение.
+- **YouTube Shorts (~27 с)**
+  - 🇫🇷 Construire une mosquée, même sans être riche ? Le Prophète ﷺ a dit : « Celui qui construit pour Allah une mosquée, même de la taille d'un nid d'oiseau, Allah lui construit une maison au Paradis. » Rapporté par Ibn Mâja. Une brique, un tapis, une lampe : ta part compte. Les sept actions sont dans la vidéo complète.
+  - 🇷🇺 Построить мечеть, даже если ты не богат(а)? Пророк ﷺ сказал: «Кто построит ради Аллаха мечеть, пусть даже размером с птичье гнездо, тому Аллах построит дом в Раю». Передал Ибн Маджа. Кирпич, ковёр, лампа: твоя доля важна. Все семь дел — в полном видео.
+
+### Short 5/8 — дом для путника 🏠
+- **Название:** 🇫🇷 Le voyageur d'aujourd'hui 🏠 · 🇷🇺 Путник наших дней 🏠
+- **TikTok (~64 с)**
+  - Крючок: 🇫🇷 Le voyageur d'aujourd'hui a un autre visage.
+    🇷🇺 У сегодняшнего путника другое лицо.
+  - Затем глава «Уведомление 5/7 — дом для путника» из длинного видео (текст выше).
+  - Концовка: 🇫🇷 Partie 5 sur 8. Abonne-toi pour recevoir la suite. · 🇷🇺 Часть 5 из 8. Подпишись, чтобы получить продолжение.
+- **YouTube Shorts (~27 с)**
+  - 🇫🇷 Parmi les actions qui rejoignent le croyant après sa mort, le Prophète ﷺ a cité une maison construite pour le voyageur. Rapporté par Ibn Mâja. Aujourd'hui, ce voyageur, c'est l'étudiant loin des siens, la personne qui dort dehors. Un toit, un repas, une nuit au chaud… et la récompense continue, inchallah. La vidéo complète est juste en dessous.
+  - 🇷🇺 Среди дел, которые достигают верующего после смерти, Пророк ﷺ назвал дом, построенный для путника. Передал Ибн Маджа. Сегодня этот путник — студент вдали от родных, человек, который ночует на улице. Крыша, еда, ночь в тепле… и награда продолжается, ин шаа Аллах. Полное видео — по ссылке ниже.
+
+### Short 6/8 — вода 💧
+- **Название:** 🇫🇷 Un puits pour sa mère décédée 💧 · 🇷🇺 Колодец за умершую мать 💧
+- **TikTok (~64 с)**
+  - Крючок: 🇫🇷 Il a creusé un puits… pour sa mère décédée.
+    🇷🇺 Он выкопал колодец… за свою умершую мать.
+  - Затем глава «Уведомление 6/7 — вода» из длинного видео (текст выше).
+  - Концовка: 🇫🇷 Partie 6 sur 8. Abonne-toi pour recevoir la suite. · 🇷🇺 Часть 6 из 8. Подпишись, чтобы получить продолжение.
+- **YouTube Shorts (~27 с)**
+  - 🇫🇷 Sa'd ibn 'Ubâda a demandé au Prophète ﷺ : « Ma mère est morte, quelle est la meilleure aumône ? » Il a répondu : « L'eau. » Alors Sa'd a creusé un puits et a dit : « Ceci est pour la mère de Sa'd. » Rapporté par Abou Dâwoud. Les sept actions sont dans la vidéo complète.
+  - 🇷🇺 Саад ибн Убада спросил Пророка ﷺ: «Моя мать умерла, какая милостыня лучшая?» Он ответил: «Вода». Тогда Саад выкопал колодец и сказал: «Это для матери Саада». Передал Абу Дауд. Все семь дел — в полном видео.
+
+### Short 7/8 — милостыня при жизни 🪙
+- **Название:** 🇫🇷 N'attends pas que l'âme arrive à la gorge ⏳ · 🇷🇺 Не жди, пока душа подступит к горлу ⏳
+- **TikTok (~65 с)**
+  - Крючок: 🇫🇷 N'attends pas que l'âme arrive à la gorge.
+    🇷🇺 Не жди, пока душа подступит к горлу.
+  - Затем глава «Уведомление 7/7 — милостыня при жизни» из длинного видео (текст выше).
+  - Концовка: 🇫🇷 Partie 7 sur 8. Abonne-toi pour recevoir la suite. · 🇷🇺 Часть 7 из 8. Подпишись, чтобы получить продолжение.
+- **YouTube Shorts (~29 с)**
+  - 🇫🇷 Quelle aumône a la plus grande récompense ? Le Prophète ﷺ a répondu : « Que tu donnes alors que tu es en bonne santé, que tu crains la pauvreté et espères la richesse. Et n'attends pas que l'âme arrive à la gorge. » Rapporté par Al-Boukhari et Muslim. Pas demain. Maintenant. Même une moitié de datte. La vidéo complète est juste en dessous.
+  - 🇷🇺 Какая милостыня приносит самую большую награду? Пророк ﷺ ответил: «Та, которую ты даёшь, будучи здоровым, боясь бедности и надеясь на богатство. И не жди, пока душа подступит к горлу». Передали аль-Бухари и Муслим. Не завтра. Сейчас. Хотя бы половинку финика. Полное видео — по ссылке ниже.
+
+### Short 8/8 — посади дерево 🌱
+- **Название:** 🇫🇷 Même si la fin du monde arrive… 🌱 · 🇷🇺 Даже если наступит конец света… 🌱
+- **TikTok (~61 с)**
+  - Крючок: 🇫🇷 Même si la fin du monde arrive… plante-le.
+    🇷🇺 Даже если наступит конец света… посади его.
+  - Затем глава «Бонус — посади дерево» из длинного видео (текст выше).
+  - Концовка: 🇫🇷 Partie 8 sur 8. Abonne-toi pour recevoir la suite. · 🇷🇺 Часть 8 из 8. Подпишись, чтобы получить продолжение.
+- **YouTube Shorts (~29 с)**
+  - 🇫🇷 Le Prophète ﷺ a dit : « Si l'Heure arrive et que l'un de vous a dans la main une jeune pousse, qu'il la plante. » Rapporté par Ahmad. Et chaque fruit qu'un oiseau, un homme ou un animal mange de ton arbre est une aumône pour toi. Rapporté par Al-Boukhari et Muslim. Plante. Même aujourd'hui. La vidéo complète est juste en dessous.
+  - 🇷🇺 Пророк ﷺ сказал: «Если наступит Час, а в руке у кого-то из вас будет росток, пусть посадит его». Передал Ахмад. И каждый плод твоего дерева, который съест птица, человек или животное, — милостыня для тебя. Передали аль-Бухари и Муслим. Сажай. Даже сегодня. Полное видео — по ссылке ниже.
+
+---
+
+## Название, описание, превью длинного видео
+
+**Название (вариант A, продолжает серию 1):**
+```
+7 notifications qui arriveront dans ta tombe 📲 | Sadaqa jariya
+```
+🇷🇺 «7 уведомлений, которые придут в твою могилу»
+
+**Название (вариант B):**
+```
+Ces 7 actions travaillent pour toi après ta mort (Hadith)
+```
+🇷🇺 «Эти 7 дел работают на тебя после смерти (хадис)»
+
+**Описание:**
+```
+Le Prophète ﷺ a cité 7 actions qui rejoignent le croyant après sa mort (Ibn Mâja, n°242). Dans cette vidéo, on les ouvre une par une, comme 7 notifications… plus un bonus.
+Laquelle vas-tu commencer ? Dis-le en commentaire 👇
+
+Chapitres :
+(тайм-коды после озвучки)
+
+Sources : Ibn Mâja 242 · Muslim 2674 · Ibn Mâja 3660 · Coran 17:24 · At-Tirmidhi 2910 · Muslim 1893 · Ibn Mâja 738 · Muslim 2699 · Abou Dâwoud 1681 · Al-Boukhari 2363 / Muslim 2244 · Al-Boukhari 1419 / Muslim 1032 · Al-Boukhari 1417 / Muslim 1016 · Al-Boukhari 2320 / Muslim 1553 · Ahmad
+
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 «Пророк ﷺ назвал 7 дел, которые достигают верующего после смерти (Ибн Маджа, № 242). В этом видео мы открываем их по одному, как 7 уведомлений… и бонус. С какого ты начнёшь? Напиши в комментариях 👇» Далее — главы, источники, хэштеги.
+
+**Главы (названия):** Ce qui continue après la mort (Что продолжается после смерти) · Le hadith des 7 (Хадис о семи) · 1. La science (Знание) · 2. L'enfant vertueux (Праведный ребёнок) · 3. Le Coran (Коран) · 4. La mosquée (Мечеть) · 5. La maison du voyageur (Дом для путника) · 6. L'eau (Вода) · 7. L'aumône (Милостыня) · Bonus : planter (Бонус: посадить) · Laquelle vas-tu commencer ? (С какого начнёшь?)
+
+**Закреплённый комментарий:**
+```
+📌 Laquelle des 7 vas-tu commencer cette semaine ? Écris son numéro 👇
+```
+🇷🇺 «С какого из 7 ты начнёшь на этой неделе? Напиши номер 👇»
+
+**Превью (1280×720):** телефон с золотой «7» и семью замками, крупно 🇫🇷 «APRÈS TA MORT» (🇷🇺 «ПОСЛЕ ТВОЕЙ СМЕРТИ»).
+
+**Описание для Shorts и TikTok (общий шаблон):**
+```
+{Название Short} — Partie N/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : {источник главы}
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+🇷🇺 «{Название} — часть N из 8 серии „7 уведомлений“. Полное видео на канале. Источник: …»
+
+---
+
+## Источники (сверить перед публикацией)
+
+| Источник | О чём |
+|---|---|
+| Ибн Маджа 242 (хасан) | 7 дел, достигающих верующего после смерти |
+| Муслим 2674 | призывающий к руководству получает награду последовавших |
+| Ибн Маджа 3660 (хасан) | степень в Раю поднимается из-за истигфара ребёнка |
+| Коран 17:24 | «Рабби рхамхума кама раббаяни сагыра» |
+| ат-Тирмизи 2910 | одна буква Корана — благое дело, умноженное на десять |
+| Муслим 1893 | указавший на благое получает награду совершившего |
+| Ибн Маджа 738 | мечеть размером с птичье гнездо |
+| Абу Дауд 1681 (хасан) | колодец Саада ибн Убады за мать |
+| аль-Бухари 2363, Муслим 2244 | человек напоил собаку и был прощён |
+| Муслим 2699 | кто избавит верующего от трудности, того Аллах избавит в День воскресения |
+| аль-Бухари 1419, Муслим 1032 | лучшая милостыня — когда ты здоров и боишься бедности |
+| аль-Бухари 1417, Муслим 1016 | «защитите себя от Огня хотя бы половинкой финика» |
+| аль-Бухари 2320, Муслим 1553 | посаженное дерево — милостыня |
+| Ахмад; аль-Бухари в «аль-Адаб аль-муфрад» | «если наступит Час, а в руке росток — посади» |
+
+Номера даны по нумерации sunnah.com. Номер хадиса Ахмада про росток в разных изданиях разный, поэтому в ролике пишем просто «Ahmad». Перед публикацией стоит показать тексты знающему человеку.
