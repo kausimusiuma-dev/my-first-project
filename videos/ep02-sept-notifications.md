@@ -589,6 +589,42 @@ sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7
 | 7 | aumône de son vivant, moitié de datte, meilleure aumône | милостыня при жизни, половинка финика, лучшая милостыня |
 | 8 | planter un arbre hadith, jeune pousse hadith, aumône continue | хадис о посадке дерева, хадис о ростке, непрерывная милостыня |
 
+
+**Shorts: готовая строка тегов для каждой части (общие + свои, через запятую)**
+
+Часть 1:
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace, science utile, hadith muslim 2674, apprendre bismillah
+```
+Часть 2:
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace, enfant vertueux, invocation pour les parents, rabbi rhamhouma
+```
+Часть 3:
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace, offrir un coran, coran en héritage, récompense lecture coran
+```
+Часть 4:
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace, construire une mosquée, nid d'oiseau hadith, mosquée au paradis
+```
+Часть 5:
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace, maison pour le voyageur, aider les sans-abri islam, ibn as-sabil
+```
+Часть 6:
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace, puits sadaqa, meilleure aumône eau, saad ibn ubada
+```
+Часть 7:
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace, aumône de son vivant, moitié de datte, meilleure aumône
+```
+Часть 8:
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace, planter un arbre hadith, jeune pousse hadith, aumône continue
+```
+
 **TikTok: хэштеги (вместо строки хэштегов в описании)**
 ```
 #islam #hadith #sadaqajariya #rappel #muslim #rappelislam #islamfrance #pourtoi
