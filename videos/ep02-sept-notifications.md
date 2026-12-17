@@ -557,3 +557,40 @@ Source : Al-Boukhari 2320 / Muslim 1553 · Ahmad
 #islam #hadith #sadaqajariya #rappel #muslim
 ```
 🇷🇺 «Даже если наступит конец света… — часть 8 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
+
+---
+
+## Теги
+
+Теги — это поле «Теги» в YouTube Studio (раздел «Ещё»), не хэштеги в описании. Лимит 500 знаков. У TikTok такого поля нет, там работают только хэштеги в описании.
+
+**Длинное видео (442 знака):**
+```
+sadaqa jariya, sadaqa jariya hadith, aumône continue, actions qui continuent après la mort, 7 actions après la mort, hadith ibn maja 242, après la mort islam, la tombe islam, rappel islam, rappel musulman, hadith authentique, islam en français, science utile, enfant vertueux, construire une mosquée, puits sadaqa, planter un arbre hadith, aumône islam, invocation pour les parents, rabbi rhamhouma, récompense après la mort, laisse une trace
+```
+🇷🇺 непрерывная милостыня (садака джария), хадис о садака джария, непрерывная милостыня, дела, которые продолжаются после смерти, 7 дел после смерти, хадис Ибн Маджа 242, после смерти в исламе, могила в исламе, напоминание об исламе, напоминание для мусульман, достоверный хадис, ислам на французском, полезное знание, праведный ребёнок, построить мечеть, колодец как садака, хадис о посадке дерева, милостыня в исламе, дуа за родителей, «Рабби рхамхума», награда после смерти, Laisse une trace.
+
+**Shorts: общие теги (ставить во все 8)**
+```
+sadaqa jariya, hadith, rappel islam, islam en français, après la mort islam, 7 notifications, laisse une trace
+```
+🇷🇺 садака джария, хадис, напоминание об исламе, ислам на французском, после смерти в исламе, 7 уведомлений, Laisse une trace.
+
+**Shorts: добавить к общим по части**
+
+| Часть | Теги 🇫🇷 | 🇷🇺 |
+|---|---|---|
+| 1 | science utile, hadith muslim 2674, apprendre bismillah | полезное знание, хадис Муслим 2674, научить «Бисмиллях» |
+| 2 | enfant vertueux, invocation pour les parents, rabbi rhamhouma | праведный ребёнок, дуа за родителей, «Рабби рхамхума» |
+| 3 | offrir un coran, coran en héritage, récompense lecture coran | подарить Коран, Коран в наследство, награда за чтение Корана |
+| 4 | construire une mosquée, nid d'oiseau hadith, mosquée au paradis | построить мечеть, хадис о птичьем гнезде, мечеть в Раю |
+| 5 | maison pour le voyageur, aider les sans-abri islam, ibn as-sabil | дом для путника, помощь бездомным в исламе, ибн ас-сабиль (путник) |
+| 6 | puits sadaqa, meilleure aumône eau, saad ibn ubada | колодец как садака, лучшая милостыня — вода, Саад ибн Убада |
+| 7 | aumône de son vivant, moitié de datte, meilleure aumône | милостыня при жизни, половинка финика, лучшая милостыня |
+| 8 | planter un arbre hadith, jeune pousse hadith, aumône continue | хадис о посадке дерева, хадис о ростке, непрерывная милостыня |
+
+**TikTok: хэштеги (вместо строки хэштегов в описании)**
+```
+#islam #hadith #sadaqajariya #rappel #muslim #rappelislam #islamfrance #pourtoi
+```
+🇷🇺 ислам, хадис, садака джария, напоминание, мусульманин, напоминание об исламе, ислам во Франции, «для тебя» (французская лента рекомендаций).
