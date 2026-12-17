@@ -399,3 +399,161 @@ Source : {источник главы}
 | 6 | Il a répondu : « L'eau. » | Он ответил: «Вода». | « L'eau. » / «Вода» |
 | 7 | Pas demain. Maintenant. Même une moitié de datte. | Не завтра. Сейчас. Даже половинка финика. | Même une moitié de datte / Даже половинка финика |
 | 8 | Et chaque fruit qu'un oiseau… mange de ton arbre est une aumône | И каждый плод с твоего дерева, который съест птица… — милостыня | Chaque fruit mangé : une aumône / Каждый съеденный плод — милостыня |
+
+---
+
+## Готовые тексты для загрузки Shorts и TikTok (копировать как есть)
+
+В Shorts ссылка на длинное видео ставится через поле «Похожее видео», а в описании написано «Vidéo complète sur la chaîne» («Полное видео на канале»). В TikTok ссылки не кликаются, поэтому там призыв подписаться.
+
+### Часть 1/8 — Награда в могиле? 📲
+
+**YouTube Shorts:** название и описание
+```
+Gagner des récompenses dans ta tombe ? 📲
+```
+```
+Gagner des récompenses dans ta tombe ? — Partie 1/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : Muslim 2674
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+**TikTok:** описание
+```
+Gagner des récompenses dans ta tombe ? 📲 Partie 1/8 de la série « 7 notifications ». Abonne-toi pour la suite 🔔
+Source : Muslim 2674
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 «Награда в могиле? — часть 1 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
+
+### Часть 2/8 — «Откуда у меня эта степень?» 🤲
+
+**YouTube Shorts:** название и описание
+```
+« D'où me vient ce rang ? » 🤲
+```
+```
+« D'où me vient ce rang ? » — Partie 2/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : Ibn Mâja 3660 · Coran 17:24
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+**TikTok:** описание
+```
+« D'où me vient ce rang ? » 🤲 Partie 2/8 de la série « 7 notifications ». Abonne-toi pour la suite 🔔
+Source : Ibn Mâja 3660 · Coran 17:24
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 ««Откуда у меня эта степень?» — часть 2 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
+
+### Часть 3/8 — Эта книга будет говорить за тебя после смерти 📖
+
+**YouTube Shorts:** название и описание
+```
+Ce livre parlera pour toi après ta mort 📖
+```
+```
+Ce livre parlera pour toi après ta mort — Partie 3/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : At-Tirmidhi 2910 · Muslim 1893
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+**TikTok:** описание
+```
+Ce livre parlera pour toi après ta mort 📖 Partie 3/8 de la série « 7 notifications ». Abonne-toi pour la suite 🔔
+Source : At-Tirmidhi 2910 · Muslim 1893
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 «Эта книга будет говорить за тебя после смерти — часть 3 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
+
+### Часть 4/8 — Мечеть… размером с птичье гнездо 🕌
+
+**YouTube Shorts:** название и описание
+```
+Une mosquée… de la taille d'un nid d'oiseau 🕌
+```
+```
+Une mosquée… de la taille d'un nid d'oiseau — Partie 4/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : Ibn Mâja 738
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+**TikTok:** описание
+```
+Une mosquée… de la taille d'un nid d'oiseau 🕌 Partie 4/8 de la série « 7 notifications ». Abonne-toi pour la suite 🔔
+Source : Ibn Mâja 738
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 «Мечеть… размером с птичье гнездо — часть 4 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
+
+### Часть 5/8 — Путник наших дней 🏠
+
+**YouTube Shorts:** название и описание
+```
+Le voyageur d'aujourd'hui 🏠
+```
+```
+Le voyageur d'aujourd'hui — Partie 5/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : Ibn Mâja 242
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+**TikTok:** описание
+```
+Le voyageur d'aujourd'hui 🏠 Partie 5/8 de la série « 7 notifications ». Abonne-toi pour la suite 🔔
+Source : Ibn Mâja 242 · Muslim 2699
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 «Путник наших дней — часть 5 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
+
+### Часть 6/8 — Колодец за умершую мать 💧
+
+**YouTube Shorts:** название и описание
+```
+Un puits pour sa mère décédée 💧
+```
+```
+Un puits pour sa mère décédée — Partie 6/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : Abou Dâwoud 1681
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+**TikTok:** описание
+```
+Un puits pour sa mère décédée 💧 Partie 6/8 de la série « 7 notifications ». Abonne-toi pour la suite 🔔
+Source : Abou Dâwoud 1681 · Al-Boukhari 2363 / Muslim 2244
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 «Колодец за умершую мать — часть 6 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
+
+### Часть 7/8 — Не жди, пока душа подступит к горлу ⏳
+
+**YouTube Shorts:** название и описание
+```
+N'attends pas que l'âme arrive à la gorge ⏳
+```
+```
+N'attends pas que l'âme arrive à la gorge — Partie 7/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : Al-Boukhari 1419 / Muslim 1032
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+**TikTok:** описание
+```
+N'attends pas que l'âme arrive à la gorge ⏳ Partie 7/8 de la série « 7 notifications ». Abonne-toi pour la suite 🔔
+Source : Al-Boukhari 1419 / Muslim 1032 · Al-Boukhari 1417 / Muslim 1016
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 «Не жди, пока душа подступит к горлу — часть 7 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
+
+### Часть 8/8 — Даже если наступит конец света… 🌱
+
+**YouTube Shorts:** название и описание
+```
+Même si la fin du monde arrive… 🌱
+```
+```
+Même si la fin du monde arrive… — Partie 8/8 de la série « 7 notifications ». Vidéo complète sur la chaîne.
+Source : Ahmad · Al-Boukhari 2320 / Muslim 1553
+#islam #hadith #sadaqajariya #rappel #shorts
+```
+**TikTok:** описание
+```
+Même si la fin du monde arrive… 🌱 Partie 8/8 de la série « 7 notifications ». Abonne-toi pour la suite 🔔
+Source : Al-Boukhari 2320 / Muslim 1553 · Ahmad
+#islam #hadith #sadaqajariya #rappel #muslim
+```
+🇷🇺 «Даже если наступит конец света… — часть 8 из 8 серии „7 уведомлений“». В Shorts: «Полное видео на канале». В TikTok: «Подпишись, чтобы увидеть продолжение 🔔». Дальше источник и хэштеги.
