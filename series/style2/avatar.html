@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0}</style>
+<svg id=s width=800 height=800 viewBox="0 0 800 800"></svg>
+<script src=timur2.js></script><script>
+s.innerHTML=`<defs>${TIMUR_DEFS}<radialGradient id="bgA" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#ffd84a"/><stop offset=".55" stop-color="#ff8a1e"/><stop offset="1" stop-color="#c2410c"/></radialGradient></defs>
+<rect width=800 height=800 fill="url(#bgA)"/>
+<g opacity=".18" fill="#fff">${Array.from({length:16},(_,i)=>`<path d="M400 400 L${400+Math.cos(i*.3927)*900} ${400+Math.sin(i*.3927)*900} L${400+Math.cos(i*.3927+.15)*900} ${400+Math.sin(i*.3927+.15)*900}Z"/>`).join('')}</g>
+<g transform="translate(400 450) scale(1.12)">${timurBust('wow','#fff7d6',1)}</g>
+<rect width=800 height=800 filter="url(#grain)" fill="#000"/>`;
+</script>
