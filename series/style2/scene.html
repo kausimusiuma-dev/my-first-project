@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@800;900&display=swap" rel=stylesheet>
+<style>body{margin:0;background:#000}svg{display:block}</style>
+<svg id=s width=1280 height=720 viewBox="0 0 1280 720"></svg>
+<script src=timur2.js></script><script src=room.js></script><script>
+window.renderAt=(t,txt)=>{s.innerHTML=roomScene(t,{zoom:1+t*.012,cx:800,cy:420})+(txt||'')};
+const q=new URLSearchParams(location.search);
+if(q.has('cover'))renderAt(0,`<g font-family="Rubik" font-weight="900" stroke="#000" paint-order="stroke">
+<text x="40" y="140" font-size="130" fill="#fff" stroke-width="18">−45°</text>
+<text x="40" y="240" font-size="76" fill="#7fd0ff" stroke-width="14">ОТОПЛЕНИЕ</text>
+<text x="40" y="320" font-size="76" fill="#ffb02e" stroke-width="14">ОТКЛЮЧИЛИ</text></g>`);else renderAt(0);
+</script>
