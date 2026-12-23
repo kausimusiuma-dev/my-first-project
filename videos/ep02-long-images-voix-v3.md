@@ -156,9 +156,9 @@
 | Лонг 7:55 «7 notifications qui arriveront dans ta tombe 📲 \| Sadaqa jariya» (название A, категория «Образование», синтетический контент: нет) | 23.12 ~02:15 | https://www.youtube.com/watch?v=YH-vDi6-lNw |
 | Short 3/8 «Ce livre parlera pour toi après ta mort 📖» | 23.12 ~02:15 | https://www.youtube.com/watch?v=aO4Honqk8vQ |
 | Short 4/8 «Une mosquée… de la taille d'un nid d'oiseau 🕌» | 23.12 ~02:15 | https://www.youtube.com/watch?v=iKJbPZaxtWM |
-| Short 5/8 «Le voyageur d'aujourd'hui 🏠» | 23.12 12:00 | черновик, публикуется после сброса лимита vidIQ (09:00) |
-| Short 6/8 «Un puits pour sa mère décédée 💧» | 23.12 19:00 | черновик, публикуется после сброса лимита vidIQ (09:00) |
-| Short 7/8 «N'attends pas que l'âme arrive à la gorge ⏳» | 24.12 12:00 | черновик, публикуется 23.12 после 09:00 |
+| Short 5/8 «Le voyageur d'aujourd'hui 🏠» | 23.12 12:00 | https://www.youtube.com/watch?v=O0Jis_YAAYQ (загружен 23.12 09:07, по расписанию) |
+| Short 6/8 «Un puits pour sa mère décédée 💧» | 23.12 19:00 | https://www.youtube.com/watch?v=Rbk71jxqLW0 (загружен 23.12 09:07, по расписанию) |
+| Short 7/8 «N'attends pas que l'âme arrive à la gorge ⏳» | 24.12 12:00 | https://www.youtube.com/watch?v=1rg1DR1AiuY (загружен 23.12 09:07, по расписанию) |
 | Short 8/8 «Même si la fin du monde arrive… 🌱» | 24.12 19:00 | черновик, публикуется 24.12 после 09:00 |
 
 Бесплатный vidIQ даёт 3 загрузки на YouTube в день (сброс в 09:00 по Парижу), поэтому шортсы 5–8 уходят в следующие дни.
