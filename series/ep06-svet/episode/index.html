@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Серия 6: свет пропал на неделю</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,700;0,900;1,800&family=Rubik:wght@800;900&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{width:960px;height:540px;position:relative;overflow:hidden;font-family:Nunito,Arial,sans-serif}
+svg#sv{position:absolute;inset:0;width:960px;height:540px}
+#grain{position:absolute;inset:0;background:url(grain.png);opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 58%,rgba(0,0,0,.55) 100%)}
+#wipe{position:absolute;inset:0;background:radial-gradient(circle,#ffffff,#cfe6ff 60%,#9fc8ff);opacity:0;pointer-events:none}
+#fade{position:absolute;inset:0;background:#000;opacity:0}
+#chap{position:absolute;left:24px;top:22px;opacity:0;background:rgba(10,20,50,.85);border:3px solid #7fd0ff;border-radius:14px;padding:6px 16px;color:#fff;font-family:Rubik;font-weight:900;font-size:22px;letter-spacing:.5px;box-shadow:0 4px 0 #000}
+#chap b{color:#ffd23f}
+#sub{position:absolute;left:40px;right:40px;bottom:26px;text-align:center;line-height:1.15}
+#sub .w{display:inline-block;margin:0 .14em;transform-origin:50% 80%}
+.norm{color:#fff;font-size:30px;font-weight:900;text-shadow:0 3px 0 #000,0 0 3px #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
+.norm .hi{color:#ffd23f}
+.shock{color:#ff3b30;font-size:36px;font-family:Rubik,Nunito;font-weight:900;letter-spacing:.5px;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000,0 0 18px rgba(255,59,48,.7)}
+.shock .hi{color:#ffd23f}
+.whisper{color:#bcd3ff;font-size:29px;font-style:italic;font-weight:800;text-shadow:0 2px 0 #000,0 0 10px #000,2px 0 0 #000,-2px 0 0 #000}
+.whisper .hi{color:#ff8a7e}
+.big{color:#fff;font-size:38px;font-weight:900;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000}
+.big .hi{color:#7fd0ff}
+.happy{color:#7dff9a;font-size:36px;font-weight:900;text-shadow:0 4px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 -3px 0 #000}
+.happy .hi{color:#ffd23f}
+</style></head><body><div id="stage">
+<svg viewBox="0 0 1280 720" id="sv"><defs id="defs"></defs><g id="cam"></g></svg>
+<div id="grain"></div><div id="vig"></div><div id="chap"></div><div id="sub"></div><div id="wipe"></div><div id="fade"></div>
+</div>
+<script src="timur5.js"></script><script src="scenes.js"></script><script src="cards.js"></script><script src="cards6.js"></script>
+<script src="shots-data.js"></script><script src="voice-timing.js"></script><script src="boot.js"></script><script src="vert.js"></script>
+</body></html>
