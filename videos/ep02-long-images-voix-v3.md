@@ -159,7 +159,7 @@
 | Short 5/8 «Le voyageur d'aujourd'hui 🏠» | 23.12 12:00 | https://www.youtube.com/watch?v=O0Jis_YAAYQ (загружен 23.12 09:07, по расписанию) |
 | Short 6/8 «Un puits pour sa mère décédée 💧» | 23.12 19:00 | https://www.youtube.com/watch?v=Rbk71jxqLW0 (загружен 23.12 09:07, по расписанию) |
 | Short 7/8 «N'attends pas que l'âme arrive à la gorge ⏳» | 24.12 12:00 | https://www.youtube.com/watch?v=1rg1DR1AiuY (загружен 23.12 09:07, по расписанию) |
-| Short 8/8 «Même si la fin du monde arrive… 🌱» | 24.12 19:00 | черновик, публикуется 24.12 после 09:00 |
+| Short 8/8 «Même si la fin du monde arrive… 🌱» | 24.12 19:00 | не загружен: 24.12 утром к аккаунту vidIQ islam1000 был подключён другой канал (LA VRAIE HISTOIRE), «Laisse une trace» отключён. Черновик сохранён (postId 04caaa02…) |
 
 Бесплатный vidIQ даёт 3 загрузки на YouTube в день (сброс в 09:00 по Парижу), поэтому шортсы 5–8 уходят в следующие дни.
 
