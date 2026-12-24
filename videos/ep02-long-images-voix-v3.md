@@ -159,10 +159,12 @@
 | Short 5/8 «Le voyageur d'aujourd'hui 🏠» | 23.12 12:00 | https://www.youtube.com/watch?v=O0Jis_YAAYQ (загружен 23.12 09:07, по расписанию) |
 | Short 6/8 «Un puits pour sa mère décédée 💧» | 23.12 19:00 | https://www.youtube.com/watch?v=Rbk71jxqLW0 (загружен 23.12 09:07, по расписанию) |
 | Short 7/8 «N'attends pas que l'âme arrive à la gorge ⏳» | 24.12 12:00 | https://www.youtube.com/watch?v=1rg1DR1AiuY (загружен 23.12 09:07, по расписанию) |
-| Short 8/8 «Même si la fin du monde arrive… 🌱» | 24.12 19:00 | не загружен: 24.12 утром к аккаунту vidIQ islam1000 был подключён другой канал (LA VRAIE HISTOIRE), «Laisse une trace» отключён. Черновик сохранён (postId 04caaa02…) |
+| Short 8/8 «Même si la fin du monde arrive… 🌱» | 24.12 19:00 | https://www.youtube.com/watch?v=uQUscMbUpYI (загружен 24.12 14:10 после переподключения канала, по расписанию) |
 
 Бесплатный vidIQ даёт 3 загрузки на YouTube в день (сброс в 09:00 по Парижу), поэтому шортсы 5–8 уходят в следующие дни.
 
 Описание лонга: как в ep02, с новыми главами (0:00…7:17) и добавленной строкой «▶ L'épisode précédent, « 3 notifications » : https://youtube.com/shorts/-bHWYi47Hzs» (🇷🇺 «Прошлая серия „3 уведомления“»).
 
 Осталось сделать вручную в YouTube Studio: во всех 8 шортсах поле «Похожее видео» → `YH-vDi6-lNw`; закрепить комментарий «📌 Laquelle des 7 vas-tu commencer cette semaine ? Écris son numéro 👇»; проверить, что встала обложка; конечная заставка (Подписаться + серия 1).
+
+**Проверка 24.12, 12:20 (Париж):** лонг — 2 просмотра; шортсы 1/8 — 461, 2/8 — 476, 3/8 — 148, 4/8 — 618 (лучший, 32 лайка), 5/8 — 40, 6/8 — 1, 7/8 — только вышел. Шортсы не ведут на лонг: нужно «Похожее видео» → `YH-vDi6-lNw` во всех. Найдено: в описании 1/8 ссылка на старый скрытый лонг `YpDmwDX_vY0`; в описании 2/8 текст для TikTok.
