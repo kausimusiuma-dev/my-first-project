@@ -1,0 +1,80 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1797252093.3886528,
+    "seen": 1798175016.2042196,
+    "ast_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
+    "semantic_hash": ""
+  },
+  "videos/render3d/ep03_crochet_cues.json": {
+    "mtime": 1798175011.617523,
+    "seen": 1798175016.2042265,
+    "ast_hash": "86df2424cd1b1cb599ebbe83eea9b430",
+    "semantic_hash": ""
+  },
+  "videos/render3d/r3d.js": {
+    "mtime": 1798175011.616162,
+    "seen": 1798175016.2042296,
+    "ast_hash": "151de1ae6599086f249188729d87cddd",
+    "semantic_hash": ""
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1797252093.3946729,
+    "seen": 1798175016.2042313,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1797432092.3868096,
+    "seen": 1798175016.2042327,
+    "ast_hash": "4ae3b043d08b851cc6aa1a76949a1814",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797231915.5534215,
+    "seen": 1798175016.204234,
+    "ast_hash": "6b1fb56b4e8bc3bfdaed4c4f4089baa1",
+    "semantic_hash": ""
+  },
+  "videos/README.md": {
+    "mtime": 1798175011.6073036,
+    "seen": 1798175016.2042353,
+    "ast_hash": "c52fc7c037ae976cbcc7b4032fa4572b",
+    "semantic_hash": ""
+  },
+  "videos/ep01-trois-notifications.md": {
+    "mtime": 1797433212.2858655,
+    "seen": 1798175016.2042365,
+    "ast_hash": "ff492d14dc10c49b50da904900d54657",
+    "semantic_hash": ""
+  },
+  "videos/ep02-long-images-voix-v3.md": {
+    "mtime": 1798117841.6852489,
+    "seen": 1798175016.204238,
+    "ast_hash": "48741636229793d87664f2b95492fab9",
+    "semantic_hash": ""
+  },
+  "videos/ep02-sept-notifications.md": {
+    "mtime": 1797536342.0498238,
+    "seen": 1798175016.2042387,
+    "ast_hash": "c26cde3efa0038711e7b70e4279bcb1c",
+    "semantic_hash": ""
+  },
+  "videos/ep03-erreurs-effacent.md": {
+    "mtime": 1798174989.503257,
+    "seen": 1798175016.2042398,
+    "ast_hash": "c864bc4dd6d8d7f99ffb9b185e68c0d8",
+    "semantic_hash": ""
+  },
+  "videos/render3d/README.md": {
+    "mtime": 1798175011.6194017,
+    "seen": 1798175016.2042418,
+    "ast_hash": "84012d17bd5a17d33d7b379f60977fec",
+    "semantic_hash": ""
+  },
+  "videos/render3d/ep03_crochet.html": {
+    "mtime": 1798175011.6144419,
+    "seen": 1798175016.2042432,
+    "ast_hash": "39b96dca04d4f73b77a7e7d15e1e01f7",
+    "semantic_hash": ""
+  }
+}
