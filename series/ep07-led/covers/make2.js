@@ -18,17 +18,21 @@ const inHole=(cx,cy,scale,wl,W,rx,ry,u=1.2)=>`<ellipse cx="${cx}" cy="${wl+10}" 
 const face=(x,y,sc)=>`<g transform="translate(${x} ${y}) scale(${sc})">${timurBust('scared','#7fe0ff',-1,1)}</g>`;
 const bg=(w,h)=>`<defs><radialGradient id="cbg" cx=".35" cy=".45" r=".8"><stop offset="0" stop-color="#2a7ae8"/><stop offset="1" stop-color="#061634"/></radialGradient></defs><rect width="${w}" height="${h}" fill="url(#cbg)"/>`;
 // Minimal covers: only shocked Timur + text
+// Timur in an ice hole: dark sky, white ice, dark water. Only Timur, ice and text.
+const iceScene=(w,h,cx,cy,sc,wl,rx,ry)=>`${bg(w,h)}<rect y="${wl-ry-60}" width="${w}" height="${h}" fill="#e4f3ff"/><rect y="${wl-ry-60}" width="${w}" height="14" fill="#ffffff"/>
+ <ellipse cx="${cx}" cy="${wl+8}" rx="${rx+30}" ry="${ry+16}" fill="#9fd0f4"/><ellipse cx="${cx}" cy="${wl+12}" rx="${rx}" ry="${ry}" fill="url(#water)"/>
+ <svg x="0" y="0" width="${w}" height="${wl+6}" overflow="hidden">${face(cx,cy,sc)}</svg>${ripples(1,cx,wl+12,rx*.85,ry*.55,2,.8)}`;
 const COVERS={
- 'cover-A-1280x720':[1280,720,()=>`${bg(1280,720)}${face(400,330,1.25)}${big(950,300,160,'#ffd23f','ПОД','middle',26)}${big(950,480,170,'#ff2a2a','ЛЁД!','middle',28)}`],
- 'cover-B-1280x720':[1280,720,()=>`${bg(1280,720)}${face(400,330,1.25)}${big(950,320,170,'#ffd23f','1-10-1','middle',28)}${big(950,460,90,'#fff','ПРАВИЛО','middle',16)}`],
+ 'cover-A-1280x720':[1280,720,()=>`${iceScene(1280,720,400,370,1.2,600,330,95)}${big(950,300,160,'#ffd23f','ПОД','middle',26)}${big(950,480,170,'#ff2a2a','ЛЁД!','middle',28)}`],
+ 'cover-B-1280x720':[1280,720,()=>`${iceScene(1280,720,400,370,1.2,600,330,95)}${big(950,320,170,'#ffd23f','1-10-1','middle',28)}${big(950,460,90,'#fff','ПРАВИЛО','middle',16)}`],
 };
 const V=[
- ['cover-short1-1080x1920',()=>`${bg(1080,1920)}${big(540,330,130,'#ffd23f','ПРОВАЛИЛСЯ','middle',22)}${big(540,480,130,'#fff','ПОД ЛЁД?','middle',22)}${face(540,1030,1.5)}${big(540,1720,160,'#ff2a2a','4 ШАГА','middle',26)}`],
- ['cover-short2-1080x1920',()=>`${bg(1080,1920)}${big(540,330,140,'#fff','ЭТОТ ЛЁД','middle',22)}${face(540,1030,1.5)}${big(540,1720,150,'#ff2a2a','ОПАСЕН!','middle',26)}`],
+ ['cover-short1-1080x1920',()=>`${iceScene(1080,1920,540,1000,1.5,1330,430,120)}${big(540,330,130,'#ffd23f','ПРОВАЛИЛСЯ','middle',22)}${big(540,480,130,'#fff','ПОД ЛЁД?','middle',22)}${big(540,1720,160,'#ff2a2a','4 ШАГА','middle',26)}`],
+ ['cover-short2-1080x1920',()=>`${iceScene(1080,1920,540,1000,1.5,1330,430,120)}${big(540,330,140,'#fff','ЭТОТ ЛЁД','middle',22)}${big(540,1720,150,'#ff2a2a','ОПАСЕН!','middle',26)}`],
 ];
 (async()=>{const b=await chromium.launch();
  const shot=async(name,w,h,fn)=>{const p=await b.newPage({viewport:{width:w/2,height:h/2},deviceScaleFactor:2});await p.goto(EP);await p.evaluate(()=>document.fonts.ready);
-  await p.addScriptTag({content:`const big=${big};const glass=${glass};const iceCrack=${iceCrack};const drops=${drops};const inHole=${inHole};const face=${face};const bg=${bg};`});
+  await p.addScriptTag({content:`const big=${big};const glass=${glass};const iceCrack=${iceCrack};const drops=${drops};const inHole=${inHole};const face=${face};const bg=${bg};const iceScene=${iceScene};`});
   await p.evaluate(([w,h,src])=>{const svg=eval('('+src+')')();const st=document.getElementById('stage');st.style.width=w/2+'px';st.style.height=h/2+'px';
    [...st.children].forEach(c=>{if(c.id!=='sv')c.style.display='none'});const sv=document.getElementById('sv');sv.setAttribute('viewBox',`0 0 ${w} ${h}`);sv.style.width=w/2+'px';sv.style.height=h/2+'px';sv.style.filter='';
    const cm=document.getElementById('cam');cm.setAttribute('transform','');cm.innerHTML=svg;},[w,h,fn.toString()]);
