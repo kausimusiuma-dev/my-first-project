@@ -15,35 +15,20 @@ const drops=(cx,cy,R,n,seed=1)=>Array.from({length:n},(_,i)=>{const a=(i*2.39+se
 const inHole=(cx,cy,scale,wl,W,rx,ry,u=1.2)=>`<ellipse cx="${cx}" cy="${wl+10}" rx="${rx+40}" ry="${ry+20}" fill="#e8f6ff"/><ellipse cx="${cx}" cy="${wl+14}" rx="${rx}" ry="${ry}" fill="url(#water)"/>
  <svg x="0" y="0" width="${W}" height="${wl+6}" overflow="hidden"><g transform="translate(${cx} ${cy}) scale(${scale})">${timurBust('scared','#7fe0ff',-1,1)}</g></svg>
  ${ripples(u,cx,wl+12,rx*.9,ry*.6,3,.9)}<ellipse cx="${cx}" cy="${wl+8}" rx="${rx*.62}" ry="${ry*.28}" fill="#062448" opacity=".55"/>`;
+const face=(x,y,sc)=>`<g transform="translate(${x} ${y}) scale(${sc})">${timurBust('scared','#7fe0ff',-1,1)}</g>`;
+const bg=(w,h)=>`<defs><radialGradient id="cbg" cx=".35" cy=".45" r=".8"><stop offset="0" stop-color="#2a7ae8"/><stop offset="1" stop-color="#061634"/></radialGradient></defs><rect width="${w}" height="${h}" fill="url(#cbg)"/>`;
+// Minimal covers: only shocked Timur + text
 const COVERS={
- // A: huge shocked face in the hole, the ice (and the screen) cracked, short text
- 'cover-A-1280x720':[1280,720,()=>`<rect width="1280" height="720" fill="#061634"/>
-  <rect y="300" width="1280" height="420" fill="#cfeaff"/>${iceCrack([[0,470],[180,520],[260,610],[420,640]],22)}${iceCrack([[900,720],[960,640],[1100,600],[1280,520]],22)}${iceCrack([[1280,330],[1120,360],[980,330]],16)}
-  ${inHole(450,375,1.25,610,1280,400,115)}${drops(450,450,300,16)}${breath(1,280,190,-1,.7)}
-  <g transform="rotate(-8 1010 250)">${big(1000,280,150,'#ffd23f','ПОД','middle',24)}${big(1000,440,150,'#ff2a2a','ЛЁД!','middle',24)}</g>
-  ${glass(1180,80,260,1)}`],
- // B: face, «1-10-1» sign oversized like a road sign stuck in the ice
- 'cover-B-1280x720':[1280,720,()=>`<rect width="1280" height="720" fill="#cfeaff"/><rect width="1280" height="300" fill="#2a6ad8"/>
-  ${iceCrack([[0,420],[200,380],[330,470],[640,440]],26)}
-  ${inHole(360,385,1.2,615,1280,340,105)}${drops(360,460,280,12,3)}
-  <g transform="translate(940 360) rotate(7)"><rect x="-300" y="-230" width="600" height="400" rx="40" fill="#ffd23f" stroke="#000" stroke-width="16"/>${big(0,-30,150,'#000','1-10-1','middle',0)}${big(0,110,70,'#c00000','ПРАВИЛО','middle',0)}<rect x="-14" y="170" width="28" height="240" fill="#333"/></g>
-  ${glass(80,640,220,.9)}`],
+ 'cover-A-1280x720':[1280,720,()=>`${bg(1280,720)}${face(400,330,1.25)}${big(950,300,160,'#ffd23f','ПОД','middle',26)}${big(950,480,170,'#ff2a2a','ЛЁД!','middle',28)}`],
+ 'cover-B-1280x720':[1280,720,()=>`${bg(1280,720)}${face(400,330,1.25)}${big(950,320,170,'#ffd23f','1-10-1','middle',28)}${big(950,460,90,'#fff','ПРАВИЛО','middle',16)}`],
 };
 const V=[
- ['cover-short1-1080x1920',()=>`<rect width="1080" height="1920" fill="#061634"/><rect y="900" width="1080" height="1020" fill="#cfeaff"/>
-  ${iceCrack([[0,1300],[200,1380],[260,1560],[460,1640]],26)}${iceCrack([[1080,1220],[880,1300],[820,1480]],22)}
-  ${inHole(540,860,1.6,1280,1080,470,140)}${drops(540,980,400,18)}
-  ${big(540,240,118,'#ffd23f','ПРОВАЛИЛСЯ?','middle',20)}${big(540,1720,150,'#ff2a2a','4 ШАГА','middle',24)}${glass(930,470,260,1)}`],
- ['cover-short2-1080x1920',()=>`<rect width="1080" height="1920" fill="#061634"/>
-  <g transform="translate(540 760) rotate(-6)"><rect x="-430" y="-330" width="860" height="560" rx="30" fill="#7a7f8c" stroke="#04122a" stroke-width="16"/><path d="M-430 -330 L-330 -420 L530 -420 L430 -330Z" fill="#9aa0ac" stroke="#04122a" stroke-width="12"/>
-   ${iceCrack([[-430,-120],[-150,-60],[-60,120],[180,60],[430,200]],30)}${iceCrack([[-60,120],[-30,230]],22)}</g>
-  <g transform="translate(540 760)"><circle r="300" fill="none" stroke="#ff2a2a" stroke-width="56"/><path d="M-212 -212 L212 212" stroke="#ff2a2a" stroke-width="56"/></g>
-  <g transform="translate(540 1560) scale(1.2)">${timurBust('scared','#7fe0ff',-1,1)}</g>
-  ${big(540,240,120,'#fff','ЭТОТ ЛЁД','middle',20)}${big(540,1190,130,'#ffd23f','ОПАСЕН!','middle',22)}${glass(140,1700,260,1)}`],
+ ['cover-short1-1080x1920',()=>`${bg(1080,1920)}${big(540,330,130,'#ffd23f','ПРОВАЛИЛСЯ','middle',22)}${big(540,480,130,'#fff','ПОД ЛЁД?','middle',22)}${face(540,1030,1.5)}${big(540,1720,160,'#ff2a2a','4 ШАГА','middle',26)}`],
+ ['cover-short2-1080x1920',()=>`${bg(1080,1920)}${big(540,330,140,'#fff','ЭТОТ ЛЁД','middle',22)}${face(540,1030,1.5)}${big(540,1720,150,'#ff2a2a','ОПАСЕН!','middle',26)}`],
 ];
 (async()=>{const b=await chromium.launch();
  const shot=async(name,w,h,fn)=>{const p=await b.newPage({viewport:{width:w/2,height:h/2},deviceScaleFactor:2});await p.goto(EP);await p.evaluate(()=>document.fonts.ready);
-  await p.addScriptTag({content:`const big=${big};const glass=${glass};const iceCrack=${iceCrack};const drops=${drops};const inHole=${inHole};`});
+  await p.addScriptTag({content:`const big=${big};const glass=${glass};const iceCrack=${iceCrack};const drops=${drops};const inHole=${inHole};const face=${face};const bg=${bg};`});
   await p.evaluate(([w,h,src])=>{const svg=eval('('+src+')')();const st=document.getElementById('stage');st.style.width=w/2+'px';st.style.height=h/2+'px';
    [...st.children].forEach(c=>{if(c.id!=='sv')c.style.display='none'});const sv=document.getElementById('sv');sv.setAttribute('viewBox',`0 0 ${w} ${h}`);sv.style.width=w/2+'px';sv.style.height=h/2+'px';sv.style.filter='';
    const cm=document.getElementById('cam');cm.setAttribute('transform','');cm.innerHTML=svg;},[w,h,fn.toString()]);
