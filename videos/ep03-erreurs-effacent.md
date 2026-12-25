@@ -441,3 +441,47 @@
 | Лекарство | Коран 11:114 | добрые дела удаляют злые |
 | Лекарство | Коран 39:53 | не отчаивайтесь в милости Аллаха |
 | Дуа | аль-Адаб аль-Муфрад № 716 (сахих, аль-Албани) | дуа против скрытого ширка |
+
+---
+
+## Тест стиля «мультяшный ведущий» по референсу (25.12.2026)
+
+Референс от пользователя: https://youtu.be/plJN5Pc83DQ (канал «ИзучайИслам», «5 скрытых признаков, что Аллах уже принял твоё дуа»).
+
+Чем этот стиль отличается от нашего:
+- в каждой сцене мультяшный 3D-ведущий в стиле Pixar, он жестикулирует;
+- фон — тёплая уютная комната;
+- рядом с ведущим светятся золотые иконки по смыслу фразы;
+- сверху крупно 1–3 слова в тёмной плашке;
+- сцена меняется каждые 3–12 с.
+
+План:
+- Картинки пользователь генерирует сам через роутер и вставляет в чат.
+- Анимацию делаю бесплатно кодом: наезд, параллакс, золотая пыль и искры, иконки, плашка со словом, субтитры, звуки.
+- Первый тест — крючок, 40 с, на уже готовой озвучке.
+
+Адаб:
+- ведущий вымышленный — это не пророк и не сподвижник;
+- пророков ﷺ и сподвижников не рисуем никогда, в отличие от референса, где показан Анас ибн Малик.
+
+Ведущий [CHAR] — общее описание для всех промптов:
+`a friendly young Muslim man, short neat black beard, warm olive skin, kind expressive brown eyes, cream-white thobe with a navy-blue vest with thin gold trim, dark navy kufi cap`
+
+Стиль [STYLE] — дописывается в конец каждого промпта:
+`3D animated feature film style, soft rounded shapes, warm cinematic golden lighting, high detail, 16:9, no text, no letters, no logos, no watermark, keep the top of the frame simple`
+
+Картинки для теста крючка (16:9, начиная со 2-й с картинкой 1 как референсом лица):
+
+| № | Тайминг | Промпт (EN) | О чём (RU) |
+|---|---|---|---|
+| 1 | 0:00 «Imagine» | [CHAR], medium close-up, looking straight at the camera with a calm mysterious expression, cozy Islamic library room with arched windows, wooden bookshelves, brass lanterns, soft bokeh. [STYLE] | ведущий загадочно смотрит в камеру, уютная библиотека |
+| 2 | 0:01 «montagnes» | wide shot of a vast night desert at dawn, three enormous mountains made of glowing golden cubes, sunrise glow on the horizon, starry sky, light rays, epic scale, no people. [STYLE] | три огромные золотые горы из кубиков на рассвете |
+| 3 | 0:06 «prières, jeûnes, aumônes» | [CHAR] on the right, presenting with an open palm a small floating glowing golden mountain made of cubes, around it three small glowing golden icons: a prayer rug, a crescent moon, a stack of coins, cozy library, sparkles. [STYLE] | ведущий показывает на ладони маленькую золотую гору, вокруг иконки: коврик, полумесяц, монеты |
+| 4 | 0:09 «poussière» | the three giant golden mountains crumbling into golden dust blown by the wind, cubes breaking apart and flying away, dramatic dawn light, dark sky, no people. [STYLE] | горы рассыпаются в золотую пыль |
+| 5 | 0:13 «le Prophète ﷺ a décrit» | [CHAR], serious and thoughtful, next to an old open book on a carved wooden book stand, soft golden light rising from the pages, floating golden particles, cozy library. [STYLE] | ведущий серьёзен, рядом раскрытая книга, из неё идёт свет |
+| 6 | 0:21 «dernière vidéo» | [CHAR], smiling warmly, gesturing toward seven small glowing golden cards floating in an arc, each with a simple icon (book, heart, tree, water drop, house, mosque dome, coin), cozy library. [STYLE] | ведущий улыбается, рядом дуга из 7 светящихся карточек (отсылка к серии 2) |
+| 7 | 0:27 «six erreurs» | [CHAR], worried and shocked, wide eyes, hand on chest, six glowing tiles floating in a row beside him: five golden tiles and the last one dark red, cracked, glowing ominously, moody light with cold blue shadows and warm gold highlights. [STYLE] | ведущий встревожен, рядом 6 плиток, последняя красная с трещиной |
+| 8 | 0:36 «le remède» | [CHAR], warm hopeful smile, pointing toward a tall arched wooden door slightly open with bright warm light pouring out and a path of golden light on the floor, dawn mood. [STYLE] | ведущий с надеждой показывает на приоткрытую дверь, из неё льётся свет |
+| О | обложка | extreme close-up of [CHAR]'s face, very shocked, wide eyes, open mouth, face lit half warm gold and half cold blue, behind him on the right a gigantic golden mountain of cubes crumbling into blurred golden dust, pieces flying toward the camera, strong contrast deep blue vs gold, empty space top-left for text. [STYLE] | обложка по схеме: крупное лицо в шоке, гора рушится в пыль |
+
+Если тест понравится, на весь лонг понадобится ≈ 25–30 картинок: позы ведущего повторяются, иконки и слова добавляет код.
