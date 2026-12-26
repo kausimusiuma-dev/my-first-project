@@ -217,3 +217,51 @@ bagaimana jika, listrik padam, mati listrik, blackout, cara bertahan hidup, semi
 5. Повтори для итальянского, индонезийского и украинского. Для русского загрузи `ep6-ru.srt` в строку «Русский».
 
 Теги на YouTube одни на все языки: русские теги уже содержат главные запросы на всех 4 языках.
+
+---
+
+## 🇬🇧 Английский (English)
+
+Файл субтитров: `ep6-en.srt`
+
+### Название
+```
+No Power for a Week: How to Survive a Blackout? 🔦
+```
+### Описание
+```
+At night an ice storm snaps the power lines, and the whole city loses electricity. Repairs will take a whole week. How do you survive 7 days without light, tap water, a fridge or ATMs? 🔦
+
+Timur gets through the blackout day by day: a lamp made from a flashlight and a bottle, a power bank and a battery radio, food without a fridge, water stored in the bathtub, cash, one warm room and a blanket tent. We also cover the biggest mistake that sends people to the hospital every winter: a generator inside the apartment. Carbon monoxide has no color and no smell.
+
+At the end there are 4 questions. Test yourself: can you answer them all?
+
+⏱ Chapters:
+0:00 Intro
+0:30 How it all started
+1:01 Day 1: Light without fire
+1:32 Day 1: Phone and communication
+2:14 Day 2: Fridge and food
+2:53 Day 2: How to cook?
+3:15 Day 3: Water
+3:46 Day 3: Money and shops
+4:09 Day 4: Warmth
+4:37 Day 5: Elevator and street
+5:04 Day 5: Hygiene and health
+5:27 Day 6: Neighbors
+5:55 The biggest mistake
+6:24 Blackout myths
+6:51 Day 7: The lights come back
+7:14 Test yourself
+8:09 What Timur learned
+8:32 The emergency kit
+8:51 Summary
+
+⚠️ Headache, nausea and sleepiness near a generator, stove or grill? Get to fresh air right away and call emergency services.
+
+👇 Do you have a flashlight and a power bank at home? Tell us in the comments!
+
+🔔 Subscribe: in the next episode Timur goes fishing and falls through the ice.
+
+#timur #blackout #survival #whatif #poweroutage
+```

@@ -191,3 +191,47 @@ jatuh ke bawah es, es tipis, keselamatan di atas es, memancing di atas es, cara 
 ```
 провалився під лід, що робити якщо провалився під лід, тонкий лід, безпека на льоду, зимова риболовля, товщина льоду, виживання взимку, що якщо, мультик про виживання
 ```
+
+---
+
+## 🇬🇧 Английский (English)
+
+Файл субтитров: `ep7-en.srt`
+
+### Название
+```
+Fell Through the Ice: How to Get Out in 10 Minutes? 🧊
+```
+### Описание
+```
+Timur goes ice fishing, walks farther than everyone else toward the reeds, and the ice breaks under him. Freezing water, a heavy wet jacket and only a few minutes to get out. What do you do if you fall through the ice? 🧊
+
+We explain the 1 – 10 – 1 rule and 4 steps to get out of an ice hole on your own. How to save someone else without falling in too. Which ice holds and which doesn't: thickness and color. What to bring onto the ice, what to do if a dog falls through, and myths that cost lives. Plus the biggest mistake that kills even people who already made it to shore.
+
+At the end there are 4 questions. Test yourself: can you answer them all?
+
+⏱ Chapters:
+0:00 Intro
+0:28 How it all started
+1:00 What happens in icy water
+1:41 How to get out on your own
+2:27 Why ice breaks
+2:54 If someone else falls in
+3:18 After the rescue: the biggest mistake
+3:54 How not to fall through
+4:44 How to walk on ice
+5:17 What to bring
+5:44 If there's a dog on the ice
+6:08 Ice myths
+6:48 What happened next
+7:14 Test yourself
+8:16 Summary
+
+⚠️ If someone falls through the ice, call emergency services right away.
+
+👇 Did you know the 1 – 10 – 1 rule? Tell us in the comments!
+
+🔔 Subscribe: in the next episode Timur ends up in the mountains after an avalanche.
+
+#timur #survival #whatif #ice #icefishing
+```
