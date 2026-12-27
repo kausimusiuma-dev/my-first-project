@@ -1,21 +1,40 @@
 #!/usr/bin/env python3
 """Пересобирает раздел «## Сценарий лонга …» в файле серии из JSON сценария.
 
-usage: script_md.py SCRIPT.json SCENES_MODULE EPISODE.md
+usage: script_md.py SCRIPT.json PICTURES_PLAN.json EPISODE.md
 Раздел заменяется от заголовка «## Сценарий лонга» до «## Все источники».
 """
-import importlib, json, os, sys
+import json, os, sys
 
 
 def tc(x):
     return f"{int(x // 60)}:{int(x % 60):02d}"
 
 
-def build(d, desc):
+def beat_pictures(d, words, plan):
+    """Для каждого бита — картинки, которые начинаются внутри него (по времени озвучки)."""
+    import re
+    def tts(fr):
+        x = fr.replace('ﷺ', ', paix et salut sur lui,').replace(' ,', ',').replace(',,', ',')
+        return re.sub(r',\s*([:.!?»])', r'\1', x)
+    k, spans = 0, {}
+    for p in d['parts']:
+        for i, b in enumerate(p['beats']):
+            n = len(tts(b['fr']).split())
+            spans[(p['id'], i)] = words[k]['s']; k += n
+    keys = list(spans)
+    out = {}
+    for j, key in enumerate(keys):
+        a = spans[key]; b = spans[keys[j + 1]] if j + 1 < len(keys) else 1e9
+        out[key] = [x for x in plan if x['start'] is not None and a - 0.05 <= x['start'] < b - 0.05]
+    return out
+
+
+def build(d, desc, pics=None):
     cps, pause, tr = d['chars_per_sec'], d['pause_between_beats'], d['transition_sec']
     t = 0
-    out = ['## Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — мультяшный мир без людей + фонарь-проводник\n',
-           'Формат каждого бита: озвучка по-французски и по-русски; 🎬 — сцена (картинка и клип из `ep03-prompty-fonar.md`); '
+    out = ['## Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — без людей, картинка под каждую фразу\n',
+           'Формат каждого бита: озвучка по-французски и по-русски; 🖼 — картинки под фразы (промпты в `ep03-kartinki.md`); '
            '🔤 — плашки сверху, их рисует код; 🔖 — штамп источника.',
            'Таймкоды — по готовой озвучке, с перебивками, паузами после штампов и затемнением, которые добавлю при сборке. '
            'Биты с пометкой 🆕 добавлены 27.12, чтобы ролик был ≈ 10 минут.\n']
@@ -32,7 +51,12 @@ def build(d, desc):
             out.append(f"**Б{i}{' 🆕' if b.get('new') else ''}.**")
             out.append(f"- 🇫🇷 {b['fr']}")
             out.append(f"- 🇷🇺 {b['ru']}")
-            out.append('- 🎬 ' + ' → '.join(f"{s} — {desc[s]}" for s in b['scenes']))
+            if pics is not None:
+                out.append('- 🖼 ' + ' → '.join(
+                    f"{x['id']}" + (f" (повтор {x['reuse']})" if x['reuse'] else '') + f" — {x['ru']}"
+                    for x in pics[(p['id'], i - 1)]))
+            else:
+                out.append('- 🎬 ' + ' → '.join(f"{s} — {desc[s]}" for s in b['scenes']))
             if b.get('pills'):
                 out.append('- 🔤 ' + ' · '.join(f"« {a} » ({r})" for a, r in b['pills']))
             if b.get('stamp'):
@@ -70,14 +94,12 @@ def build(d, desc):
 
 
 def main():
-    script, mod, md = sys.argv[1:4]
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    S = importlib.import_module(mod).S
-    desc = {k: v[0] for k, v in S.items()}
-    desc.setdefault('scene-02', 'три огромные золотые горы из кубиков на рассвете (уже есть)')
-    desc.setdefault('scene-04', 'золотые горы рассыпаются, ветер уносит пыль (уже есть)')
+    script, plan_path, md = sys.argv[1:4]
+    here = os.path.dirname(os.path.abspath(__file__))
     d = json.load(open(script))
-    sec, total = build(d, desc)
+    plan = json.load(open(plan_path))
+    words = json.load(open(os.path.join(here, 'ep03_words.json')))
+    sec, total = build(d, {}, beat_pictures(d, words, plan))
     s = open(md).read()
     a = s.index('## Сценарий лонга'); b = s.index('## Все источники')
     open(md, 'w').write(s[:a] + sec + '\n---\n\n' + s[b:])

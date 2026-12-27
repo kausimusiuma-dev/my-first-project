@@ -16,7 +16,9 @@ python3 thumb.py cover.png obloshka.jpg "POUSSIÈRE ?" "6 ERREURS"
 `words.json` — пословные тайминги озвучки: `[[слово, начало, конец], ...]`.
 Звук: `sfx.py cues.json sfx.wav 40.6`, затем смешать с голосом (громкость эффектов 0,55, loudnorm −14 LUFS).
 
-Промпты для роутера:
-- `ep03_scenes.py` — описания сцен серии 3 (мир без людей + фонарь-проводник без лица).
-- `make_prompts.py` — собирает из них `videos/ep03-prompty-fonar.md`: `python3 make_prompts.py ../ep03-prompty-fonar.md`.
-- `ep03_long_script.json` — текст лонга ≈ 10 минут по битам: FR, RU, сцены, плашки, штампы.
+Картинки под фразы (серия 3):
+- `ep03_words.json` — все слова озвучки с временем (крючок + остальное со сдвигом 41,6 с).
+- `ep03_pictures.py` — 104 места под картинки: якорь фразы, что на картинке по-русски, промпт или повтор.
+- `ep03_plan.py` — считает время каждой картинки и пишет `ep03_pictures_plan.json` и `videos/ep03-kartinki.md`.
+- `ep03_long_script.json` — текст лонга по битам: FR, RU, плашки, штампы; `script_md.py ep03_long_script.json ep03_pictures_plan.json ../ep03-erreurs-effacent.md` пересобирает раздел сценария.
+- В спеке `cartoon.py` сцена может быть картинкой: `{"img": "P05.png", "cut": [a, b], "zoom": [1.0, 1.08]}`; субтитры по смыслу — `"captions": {"mode": "meaning", "max_words": 7}`.

@@ -58,19 +58,41 @@ def load(d, i):
     return c[key]
 
 
+def load_still(path):
+    c = G['cache']
+    key = ('img', path)
+    if key not in c:
+        if len(c) > 10:
+            c.pop(next(iter(c)))
+        im = Image.open(path if os.path.isabs(path) else os.path.join(G['frames'], path)).convert('RGB')
+        iw, ih = im.size; r = G['W'] / G['H']
+        if abs(iw / ih - r) > 0.01:  # обрезаем по центру до 16:9
+            if iw / ih > r:
+                nw = int(ih * r); im = im.crop(((iw - nw) // 2, 0, (iw - nw) // 2 + nw, ih))
+            else:
+                nh = int(iw / r); im = im.crop((0, (ih - nh) // 2, iw, (ih - nh) // 2 + nh))
+        c[key] = im
+    return c[key]
+
+
 def shot_frame(k, t):
     sp, W, H = G['spec'], G['W'], G['H']
     s = sp['shots'][k]
-    fps = sp.get('src_fps', 30)
-    n = G['nframes'][s['dir']]
-    fi = clamp(lerp_map(s['map'], t) * fps, 0, n - 1)
-    i0 = int(math.floor(fi)); fr = fi - i0; i1 = min(i0 + 1, n - 1)
-    img = load(s['dir'], i0)
-    if fr > 0.03 and i1 != i0:
-        img = Image.blend(img, load(s['dir'], i1), fr)
+    if 'img' in s:  # неподвижная картинка: оживляем плавным движением камеры
+        img = load_still(s['img'])
+    else:
+        fps = sp.get('src_fps', 30)
+        n = G['nframes'][s['dir']]
+        fi = clamp(lerp_map(s['map'], t) * fps, 0, n - 1)
+        i0 = int(math.floor(fi)); fr = fi - i0; i1 = min(i0 + 1, n - 1)
+        img = load(s['dir'], i0)
+        if fr > 0.03 and i1 != i0:
+            img = Image.blend(img, load(s['dir'], i1), fr)
     a, b = G['spans'][k]
     u = clamp((t - a) / max(b - a, 1e-6), 0, 1)
-    z0, z1 = s.get('zoom', [1.0, 1.0])
+    if 'img' in s:
+        u = smooth(u) * 0.6 + u * 0.4
+    z0, z1 = s.get('zoom', [1.0, 1.08] if 'img' in s else [1.0, 1.0])
     z = z0 + (z1 - z0) * u
     f = s.get('focus', [0.5, 0.5])
     if isinstance(f[0], list):
@@ -252,6 +274,72 @@ def caption_groups(words, maxw=5):
     return out
 
 
+UNIT = ['paix', 'et', 'salut', 'sur', 'lui']
+WEAK = {'et', 'mais', 'qui', 'que', "qu'il", "qu'Il", 'pour', 'parce', 'car', 'avec', 'sans', 'puis', 'alors', 'quand', 'si', 'ou',
+        'dans', 'devant', 'avant', 'après', 'contre', 'comme', 'à', 'au', 'aux', 'de', 'des', 'du', 'en', 'sur', 'vers'}
+
+
+def caption_groups_meaning(words, maxw=7):
+    """Субтитры по смыслу: целая фраза до знака препинания, без разрывов внутри
+    «paix et salut sur lui», длинную фразу делим перед союзом."""
+    ws = []
+    i = 0
+    while i < len(words):
+        w, a, b = words[i]
+        low = [x[0].strip(',.;:').lower() for x in words[i:i + 5]]
+        if low == UNIT:
+            last = words[i + 4]
+            ws.append([' '.join(x[0] for x in words[i:i + 5]), a, last[2]]); i += 5; continue
+        if w.strip() in (':', ';', '?', '!', '»', '—', '-', '…') and ws:
+            ws[-1] = [ws[-1][0] + ' ' + w.strip(), ws[-1][1], b]
+        elif ws and ws[-1][0].strip() == '«':
+            ws[-1] = ['« ' + w, ws[-1][1], b]
+        else:
+            ws.append([w, a, b])
+        i += 1
+
+    def size(g):
+        return sum(len(x[0].split()) for x in g)
+
+    def is_end(x):
+        return x[0].rstrip('»').rstrip()[-1:] in '.?!…'
+
+    def is_soft(x):
+        return x[0][-1:] in ',:;—'
+
+    # 1) целые фразы между знаками препинания
+    clauses, cur = [], []
+    for j, w in enumerate(ws):
+        if cur and w[0].startswith('«') and size(cur) >= 2:
+            clauses.append(cur); cur = []
+        cur.append(w)
+        nxt = ws[j + 1][0] if j + 1 < len(ws) else ''
+        if is_end(w) or (is_soft(w) and size(cur) >= 3 and not nxt.lower().startswith('paix et salut')):
+            clauses.append(cur); cur = []
+    if cur:
+        clauses.append(cur)
+
+    # 2) длинную фразу делим пополам по смыслу: перед союзом или предлогом ближе к середине
+    def split(g):
+        if size(g) <= maxw + 2 or len(g) < 6:
+            return [g]
+        mid = len(g) / 2
+        prep = {'à', 'de', 'des', 'du', 'au', 'aux', 'en', 'sur', 'vers', 'dans', 'le', 'la', 'les', 'un', 'une'}
+        cands = [q for q in range(3, len(g) - 2)
+                 if (g[q][0].lower() in WEAK or is_soft(g[q - 1])) and g[q - 1][0].lower() not in prep]
+        q = min(cands, key=lambda q: abs(q - mid)) if cands else int(round(mid))
+        return split(g[:q]) + split(g[q:])
+
+    groups = [p for c in clauses for p in split(c)]
+    out = []
+    for i, g in enumerate(groups):
+        start = g[0][1]
+        nxt = groups[i + 1][0][1] if i + 1 < len(groups) else g[-1][2] + 0.6
+        end = nxt if nxt - g[-1][2] < 0.9 else g[-1][2] + 0.45
+        out.append(dict(words=g, start=start, end=end))
+    return out
+
+
 def render_caption(gi, k):
     key = (gi, k)
     if key in G['capcache']:
@@ -330,11 +418,22 @@ def init(spec_path, frames, words_path):
     sp = json.load(open(spec_path))
     G.update(spec=sp, frames=frames, W=sp['W'], H=sp['H'], cache={}, fonts={}, capcache={})
     G['nframes'] = {s['dir']: len([f for f in os.listdir(os.path.join(frames, s['dir'])) if f.endswith('.jpg')])
-                    for s in sp['shots']}
+                    for s in sp['shots'] if 'dir' in s}
     xf = sp.get('xfade', 0.5); n = len(sp['shots'])
     G['spans'] = [(0 if k == 0 else s['cut'][0] - xf / 2, sp['total'] if k == n - 1 else s['cut'][1] + xf / 2)
                   for k, s in enumerate(sp['shots'])]
-    G['groups'] = caption_groups(json.load(open(words_path)), sp.get('captions', {}).get('max_words', 5))
+    cs = sp.get('captions', {})
+    wl = json.load(open(words_path))
+    if wl and isinstance(wl[0], dict):
+        wl = [[w['w'], w['s'], w['e']] for w in wl]
+    t0, t1 = cs.get('voice_window', [None, None])
+    if t0 is not None:  # кусок озвучки: сдвигаем время слов к началу ролика
+        off = cs.get('voice_offset', t0)
+        wl = [[w, a - off, b - off] for w, a, b in wl if a >= t0 - 0.01 and b <= t1 + 0.01]
+    if cs.get('mode') == 'meaning':
+        G['groups'] = caption_groups_meaning(wl, cs.get('max_words', 7))
+    else:
+        G['groups'] = caption_groups(wl, cs.get('max_words', 5))
     G['pills'] = pill_layout()
     G['stamp'] = make_stamp(sp['stamp']) if sp.get('stamp') else None
     G['grad'] = bottom_gradient()

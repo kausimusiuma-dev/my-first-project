@@ -1,0 +1,938 @@
+[
+ {
+  "id": "P01",
+  "start": 0.0,
+  "end": 6.94,
+  "text": "Imagine. Le Jour du Jugement, tu arrives avec des bonnes actions grandes comme des montagnes. Des prières.",
+  "ru": "три огромные золотые горы из кубиков (уже есть: scene-02)",
+  "reuse": "scene-02",
+  "prompt": null
+ },
+ {
+  "id": "P02",
+  "start": 7.15,
+  "end": 12.43,
+  "text": "Des jeûnes. Des aumônes. Et sous tes yeux… elles deviennent poussière.",
+  "ru": "горы рассыпаются в пыль (уже есть: scene-04)",
+  "reuse": "scene-04",
+  "prompt": null
+ },
+ {
+  "id": "P03",
+  "start": 13.04,
+  "end": 15.79,
+  "text": "Ce n'est pas une image que j'invente : le Prophète,",
+  "ru": "старая книга в золотом переплёте на резной подставке — «это не выдумка»",
+  "reuse": null,
+  "prompt": "an old ornate closed book with a gold geometric cover resting on a carved wooden stand, soft glow around it, in a cozy empty Islamic library with arched windows showing a mosque silhouette at sunset, wooden bookshelves, brass lamps, soft bokeh, serious calm mood, golden dust in the air 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P04",
+  "start": 15.88,
+  "end": 20.62,
+  "text": "paix et salut sur lui, a décrit des gens de sa communauté à qui cela arrivera.",
+  "ru": "бескрайняя равнина ночью, много маленьких золотых гор из кубиков, некоторые начинают рассыпаться",
+  "reuse": null,
+  "prompt": "an endless plain at night with many small glowing golden mountains made of cubes, several of them starting to crumble into golden dust, a dark blue night atmosphere with cold moonlight and warm gold highlights 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P05",
+  "start": 21.43,
+  "end": 27.33,
+  "text": "Dans la dernière vidéo, on a vu les actions qui continuent de travailler pour toi après ta mort.",
+  "ru": "библиотека, фонарь и семь светящихся карточек дугой (отсылка к серии 2)",
+  "reuse": null,
+  "prompt": "a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) on the left, seven small glowing golden cards floating in an arc on the right, each with one simple icon: a book, a heart, a tree, a water drop, a house, a mosque dome, a coin, in a cozy empty Islamic library with arched windows showing a mosque silhouette at sunset, wooden bookshelves, brass lamps, soft bokeh 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P06",
+  "start": 27.84,
+  "end": 32.37,
+  "text": "Aujourd'hui, l'inverse : six erreurs qui peuvent effacer tes bonnes actions.",
+  "ru": "шесть золотых плиток в ряд в тёмной синей библиотеке, над ними фонарь",
+  "reuse": null,
+  "prompt": "six glowing golden square tiles floating in a row in a dark blue night library, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) above them, a dark blue night atmosphere with cold moonlight and warm gold highlights 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P07",
+  "start": 32.75,
+  "end": 36.01,
+  "text": "Et la dernière, beaucoup la commettent sans même s'en rendre compte.",
+  "ru": "крупно: шестая плитка тёмно-красная и треснутая, остальные тусклые",
+  "reuse": null,
+  "prompt": "close-up of a row of six floating tiles: five dim golden tiles and the last one dark red, cracked and glowing ominously, a dark blue night atmosphere with cold moonlight and warm gold highlights, shallow depth of field 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P08",
+  "start": 36.4,
+  "end": 39.8,
+  "text": "Reste jusqu'au bout : à la fin, je te donne le remède.",
+  "ru": "высокая резная дверь приоткрыта, из неё льётся свет, фонарь летит к ней",
+  "reuse": null,
+  "prompt": "a tall arched carved wooden door slightly open with bright warm light pouring out, a path of golden light on the floor, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) floating toward the door, dawn mood 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P09",
+  "start": 41.6,
+  "end": 46.62,
+  "text": "Erreur numéro un : faire une bonne action pour être vu. On appelle ça le riya'.",
+  "ru": "золотой кубик на пьедестале под прожектором, вокруг объективы камер и телефоны",
+  "reuse": null,
+  "prompt": "a single glowing golden cube on a stone pedestal under a spotlight in a dark hall, a ring of camera lenses and smartphones on stands all pointed at the cube, camera flashes 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P10",
+  "start": 47.15,
+  "end": 54.03,
+  "text": "Le Prophète, paix et salut sur lui, rapporte qu'Allah a dit : « Je suis Celui qui se passe le plus de tout associé.",
+  "ru": "старый свиток на столе, чернильница, свеча — передача хадиса",
+  "reuse": null,
+  "prompt": "an old parchment scroll half unrolled on a wooden desk, blank parchment, an inkwell with a reed pen and a candle, warm night library, calm and solemn 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P11",
+  "start": 54.35,
+  "end": 62.64,
+  "text": "Quiconque accomplit une œuvre en M'y associant quelqu'un d'autre, Je le délaisse, lui et son association. » Rapporté par Muslim.",
+  "ru": "золотой кубик раскалывается: чистая золотая половина улетает в свет, серая остаётся одна",
+  "reuse": null,
+  "prompt": "a golden cube splitting into two halves in the air: one half pure shining gold floating up into soft light, the other half dull grey left alone in shadow, dark background 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P12",
+  "start": 63.47,
+  "end": 71.65,
+  "text": "Et le Prophète, paix et salut sur lui, a dit que parmi les premiers à être jugés le Jour de la Résurrection, il y aura trois hommes.",
+  "ru": "тёмный зал, три пустых каменных пьедестала под прожекторами — суд",
+  "reuse": null,
+  "prompt": "a vast dark solemn hall with three empty stone pedestals under three spotlights, dust in the light beams, waiting atmosphere 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P13",
+  "start": 71.9,
+  "end": 77.47,
+  "text": "Un homme mort en combattant. Un homme qui a appris la science, l'a enseignée et a récité le Coran.",
+  "ru": "на пьедесталах: круглый щит с мечом и открытая книга с пером — светятся",
+  "reuse": null,
+  "prompt": "two stone pedestals under spotlights in a dark hall: on the first a round shield with a sword, on the second an open blank book with a feather quill, both glowing proudly with golden light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P14",
+  "start": 77.8,
+  "end": 84.58,
+  "text": "Et un homme à qui Allah a donné des richesses, et qui les a dépensées. Chacun dira qu'il l'a fait pour Allah.",
+  "ru": "третий пьедестал: груда золотых монет — все три предмета гордо сияют",
+  "reuse": null,
+  "prompt": "three stone pedestals under spotlights in a dark hall: a round shield with a sword, an open blank book with a quill, and a pile of gold coins, all three glowing proudly 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P15",
+  "start": 84.82,
+  "end": 88.22,
+  "text": "Et à chacun, il sera répondu : « Tu as menti. »",
+  "ru": "свет становится холодным, три предмета трескаются, золото гаснет",
+  "reuse": null,
+  "prompt": "the same three pedestals with a shield, a book and gold coins, the spotlights turned cold grey-blue, the objects cracking, their golden glow fading 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P16",
+  "start": 88.82,
+  "end": 93.99,
+  "text": "Il l'a fait pour qu'on dise de lui : courageux, savant, généreux… et on l'a dit.",
+  "ru": "пустая сцена: падает конфетти, вспышки камер — похвалу он уже получил",
+  "reuse": null,
+  "prompt": "an empty stage after a show: golden confetti falling, fading camera flashes, a lonely spotlight, the applause is over 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P17",
+  "start": 94.37,
+  "end": 99.38,
+  "text": "Puis il sera traîné sur le visage et jeté dans le Feu. Rapporté par Muslim.",
+  "ru": "треснувшие щит, книга и монеты падают в глубокую пропасть с красным свечением",
+  "reuse": null,
+  "prompt": "a cracked shield, a cracked book and dull coins tumbling down into a deep chasm with a red-orange glow and smoke, symbolic, not graphic 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P18",
+  "start": 100.14,
+  "end": 105.29,
+  "text": "Aujourd'hui, le riya' a un nouveau visage : la prière filmée pour récolter des likes,",
+  "ru": "телефон на штативе снимает пустой молитвенный коврик, вокруг сердечки-лайки",
+  "reuse": null,
+  "prompt": "a smartphone on a tripod with a ring light filming an empty prayer rug, floating heart and like icons rising from the phone, evening room 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P19",
+  "start": 105.62,
+  "end": 110.06,
+  "text": "l'aumône montrée en story, la belle phrase écrite surtout pour être admiré.",
+  "ru": "ящик для пожертвований, телефон снимает «сторис», вокруг сердечки",
+  "reuse": null,
+  "prompt": "a charity donation box with a coin dropping in, a smartphone in front of it recording, a glowing circular story ring and heart icons around 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P20",
+  "start": 110.53,
+  "end": 115.62,
+  "text": "Montrer le bien pour encourager les autres peut être une bonne chose — si l'intention est pure.",
+  "ru": "прозрачный кристаллический кубик, внутри чистое тёплое пламя — чистое намерение",
+  "reuse": null,
+  "prompt": "a transparent crystal cube floating in darkness with a small pure warm golden flame burning at its center, soft glow 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P21",
+  "start": 116.0,
+  "end": 118.94,
+  "text": "Ce n'est pas l'action qui pose problème. C'est l'intention.",
+  "ru": "два кристаллических кубика: в одном чистое пламя, в другом пламя с серым дымом",
+  "reuse": null,
+  "prompt": "two transparent crystal cubes side by side: the left one with a pure clear golden flame, the right one with a smoky grey flickering flame, dark background 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P22",
+  "start": 119.48,
+  "end": 126.19,
+  "text": "Avant chaque bonne action, pose-toi une seule question : si personne ne la voyait, est-ce que je la ferais quand même ?",
+  "ru": "тёмная пустая комната, дверь закрыта, на столе светится один золотой кубик — никто не видит",
+  "reuse": null,
+  "prompt": "a dark empty room with a closed door, one single golden cube glowing alone on a wooden table, nobody watching, calm and quiet 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P23",
+  "start": 128.0,
+  "end": 130.92,
+  "text": "Erreur numéro deux : rappeler ce que tu as donné.",
+  "ru": "подарочная коробка с золотой лентой, над ней фонарь",
+  "reuse": null,
+  "prompt": "a gift box wrapped with a shiny gold ribbon on a library table, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) hovering above it, in a cozy empty Islamic library with arched windows showing a mosque silhouette at sunset, wooden bookshelves, brass lamps, soft bokeh 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P24",
+  "start": 131.43,
+  "end": 134.54,
+  "text": "Allah dit dans le Coran : « Ô vous qui avez cru !",
+  "ru": "книга в золотом орнаментальном переплёте на подставке, ночь — аят",
+  "reuse": null,
+  "prompt": "an old ornate closed book with a gold geometric cover resting on a carved wooden stand, soft glow around it, night library, deep blue and gold, reverent mood 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P25",
+  "start": 134.87,
+  "end": 141.41,
+  "text": "N'annulez pas vos aumônes par un rappel ou un tort. » Sourate Al-Baqara, verset 264.",
+  "ru": "монеты падают в ящик для милостыни, по монете проходит красная трещина",
+  "reuse": null,
+  "prompt": "gold coins falling into a wooden charity box, a red crack spreading across the top coin, dark warm background 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P26",
+  "start": 141.89,
+  "end": 149.24,
+  "text": "Et le Prophète, paix et salut sur lui, a dit : « Il y a trois personnes à qui Allah ne parlera pas le Jour de la Résurrection,",
+  "ru": "три масляные лампы в тёмном каменном зале гаснут одна за другой",
+  "reuse": null,
+  "prompt": "three oil lamps in a dark stone hall, their flames going out one after another, cold blue light, thin smoke 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P27",
+  "start": 149.48,
+  "end": 155.1,
+  "text": "qu'Il ne regardera pas et qu'Il ne purifiera pas, et elles auront un châtiment douloureux. »",
+  "ru": "тяжёлые тёмные тучи над пустой равниной, погасшая лампа",
+  "reuse": null,
+  "prompt": "heavy dark clouds closing over a lonely empty plain, cold wind, a single extinguished lamp on the ground 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P28",
+  "start": 155.54,
+  "end": 160.56,
+  "text": "Et parmi elles : celui qui rappelle tout ce qu'il donne. Rapporté par Muslim.",
+  "ru": "из подарочной коробки разворачивается бесконечный пустой свиток-список",
+  "reuse": null,
+  "prompt": "a gift box with an endless blank paper scroll unrolling out of it and curling all over the floor, a long list of reminders, no writing 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P29",
+  "start": 161.16,
+  "end": 163.43,
+  "text": "Tu as aidé ton frère à payer son loyer…",
+  "ru": "ключ от квартиры и конверт с монетами на кухонном столе — помощь с арендой",
+  "reuse": null,
+  "prompt": "a house key and a sealed envelope with a few gold coins on a kitchen table, warm evening light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P30",
+  "start": 163.57,
+  "end": 167.76,
+  "text": "et à chaque dispute, tu lui ressors : « Après tout ce que j'ai fait pour toi ! »",
+  "ru": "над тем же столом сталкиваются два красных облачка речи, между ними искра",
+  "reuse": null,
+  "prompt": "the same kitchen table with the key and envelope, two red speech bubbles clashing above it with a spark between them, tense mood 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P31",
+  "start": 168.2,
+  "end": 171.62,
+  "text": "Tu as offert un cadeau… et tu le rappelles devant tout le monde.",
+  "ru": "подарок на сцене под прожектором, на него направлены телефоны",
+  "reuse": null,
+  "prompt": "a wrapped gift box on a small stage under a harsh spotlight, many smartphones on stands pointed at it 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P32",
+  "start": 172.16,
+  "end": 175.39,
+  "text": "Le verset le dit clairement : ce rappel annule l'aumône.",
+  "ru": "подарочная коробка рассыпается в золотую пыль, лента падает",
+  "reuse": null,
+  "prompt": "a gift box crumbling into golden dust, the gold ribbon falling, dark background 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P33",
+  "start": 175.83,
+  "end": 178.54,
+  "text": "Ce que tu as donné pour Allah, laisse-le chez Allah.",
+  "ru": "монеты поднимаются в луче света к рассветному небу — «оставь у Аллаха»",
+  "reuse": null,
+  "prompt": "a beam of warm light coming down from a dawn sky, shining gold coins rising inside the beam and disappearing into the light, soft clouds 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P34",
+  "start": 180.33,
+  "end": 186.38,
+  "text": "Erreur numéro trois : peut-être la plus dangereuse, parce qu'elle vide ton compte… au profit des autres.",
+  "ru": "сундук с золотыми кубиками, кубики утекают по светящимся ручьям к чужим ящикам",
+  "reuse": null,
+  "prompt": "an open treasure chest full of glowing golden cubes, cubes streaming out of it along glowing paths toward several other boxes, the chest emptying, a dark blue night atmosphere with cold moonlight and warm gold highlights 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P35",
+  "start": 187.16,
+  "end": 193.44,
+  "text": "Le Prophète, paix et salut sur lui, a demandé à ses compagnons : « Savez-vous qui est le failli ? »",
+  "ru": "старый двор у колодца в сумерках, над ним светится большой знак вопроса",
+  "reuse": null,
+  "prompt": "an old stone courtyard at dusk with a well and a palm tree, a big glowing golden question mark shape floating above the well, quiet 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P36",
+  "start": 193.82,
+  "end": 199.1,
+  "text": "Ils ont répondu : « Chez nous, le failli, c'est celui qui n'a plus ni argent ni biens. »",
+  "ru": "вывернутый пустой кошелёк на пустом рыночном прилавке",
+  "reuse": null,
+  "prompt": "an empty leather money pouch turned inside out on an empty market stall at dusk, one lonely coin 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P37",
+  "start": 199.58,
+  "end": 205.55,
+  "text": "Le Prophète, paix et salut sur lui, a dit alors : « Le failli de ma communauté,",
+  "ru": "большой закрытый сундук светится на рассветной равнине",
+  "reuse": null,
+  "prompt": "a large closed treasure chest glowing in the middle of a vast plain at dawn, solemn mood 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P38",
+  "start": 205.76,
+  "end": 211.68,
+  "text": "c'est celui qui viendra le Jour de la Résurrection avec des prières, des jeûnes et de la zakat.",
+  "ru": "сундук открыт: золотые кубики с иконками — коврик, полумесяц, монета",
+  "reuse": null,
+  "prompt": "the large treasure chest wide open and full of glowing golden cubes, some cubes bear small glowing icons: a prayer rug, a crescent moon, a coin 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P39",
+  "start": 212.12,
+  "end": 215.5,
+  "text": "Mais il aura insulté celui-ci, calomnié celui-là,",
+  "ru": "из темноты вылетают острые красные облачка речи с дымом",
+  "reuse": null,
+  "prompt": "sharp red speech bubbles flying out of darkness like arrows, trailing dark smoke, ominous 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P40",
+  "start": 215.71,
+  "end": 219.85,
+  "text": "mangé les biens de l'un, versé le sang de l'autre et frappé un autre.",
+  "ru": "разбитый кувшин с рассыпанными монетами, треснувший щит, буря — несправедливость",
+  "reuse": null,
+  "prompt": "a broken clay jar with spilled coins, a cracked shield lying in the dust, a stormy dusk sky, symbolic, no blood 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P41",
+  "start": 220.24,
+  "end": 223.61,
+  "text": "Alors on donnera à chacun d'eux de ses bonnes actions.",
+  "ru": "кубики из сундука улетают по пяти лучам в пять пустых ящиков",
+  "reuse": null,
+  "prompt": "an open treasure chest full of glowing golden cubes in a dark space, five glowing beams going from the chest to five empty boxes floating in a half circle, golden cubes flying away along the beams 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P42",
+  "start": 224.06,
+  "end": 227.97,
+  "text": "Et si ses bonnes actions s'épuisent avant que tout soit réglé,",
+  "ru": "сундук почти пуст, улетает последний кубик",
+  "reuse": null,
+  "prompt": "an almost empty treasure chest, the very last golden cube leaving it, cold light, dark space 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P43",
+  "start": 228.18,
+  "end": 235.09,
+  "text": "on prendra de leurs péchés pour les jeter sur lui, puis il sera jeté dans le Feu. » Rapporté par Muslim.",
+  "ru": "тёмные тяжёлые кубики падают в пустой сундук, он проваливается в красное свечение",
+  "reuse": null,
+  "prompt": "dark grey heavy cubes falling into an empty treasure chest that sinks into a red glowing pit, smoke 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P44",
+  "start": 235.6,
+  "end": 243.88,
+  "text": "Et la médisance, c'est quoi exactement ? Le Prophète, paix et salut sur lui, a demandé : « Savez-vous ce qu'est la médisance ? »",
+  "ru": "большой знак вопроса из красного дыма в тёмной комнате",
+  "reuse": null,
+  "prompt": "a big question mark shape made of red smoke floating in a dark room 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P45",
+  "start": 244.12,
+  "end": 247.46,
+  "text": "Ils ont répondu : « Allah et Son Messager savent mieux. »",
+  "ru": "ночной двор мечети, лампы, открытая чистая книга на низкой подставке",
+  "reuse": null,
+  "prompt": "a quiet mosque courtyard at night with soft oil lamps, an open blank book on a low wooden reading stand 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P46",
+  "start": 247.84,
+  "end": 251.59,
+  "text": "Il a dit : « C'est que tu parles de ton frère d'une manière qu'il déteste. »",
+  "ru": "две чашки чая на низком столике, красное облачко шёпота плывёт к закрытой двери",
+  "reuse": null,
+  "prompt": "two cups of tea on a low table, a small red whisper bubble drifting toward a closed door, dim evening light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P47",
+  "start": 251.76,
+  "end": 254.59,
+  "text": "On lui a demandé : « Et si ce que je dis est vrai ? »",
+  "ru": "весы: на одной чаше красное облачко речи, рядом светится знак вопроса",
+  "reuse": null,
+  "prompt": "a brass balance scale with a red speech bubble on one pan and a soft glowing question mark beside it, dark warm background 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P48",
+  "start": 254.86,
+  "end": 262.31,
+  "text": "Il a répondu : « Si c'est vrai, tu as médit de lui. Et si c'est faux, tu l'as calomnié. » Rapporté par Muslim.",
+  "ru": "два красных облачка речи: одно тёмное и тяжёлое, другое горит",
+  "reuse": null,
+  "prompt": "two red speech bubbles floating side by side: the left one dark and heavy, the right one burning with fire, dark background 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P49",
+  "start": 262.88,
+  "end": 270.89,
+  "text": "Chaque médisance, chaque moquerie, chaque commentaire méchant sous une vidéo… c'est un virement. De ton compte… vers le leur.",
+  "ru": "телефон: из экрана вылетают красные комментарии, а из сундука улетают монеты",
+  "reuse": null,
+  "prompt": "a smartphone on a table with red comment bubbles flying out of its screen, next to it a chest from which gold coins fly away into the dark 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P50",
+  "start": 272.67,
+  "end": 277.69,
+  "text": "Trois erreurs déjà. Et les trois suivantes sont encore plus discrètes… surtout la dernière.",
+  "ru": "шесть плиток: три красные треснутые, три ещё под дымкой",
+  "reuse": null,
+  "prompt": "six floating tiles in a row: the first three dark red and cracked, the last three still glowing gold but veiled by mist, a dark blue night atmosphere with cold moonlight and warm gold highlights 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P51",
+  "start": 278.08,
+  "end": 282.73,
+  "text": "Si ce rappel te fait du bien, abonne-toi pour ne pas rater la suite. On continue.",
+  "ru": "фонарь рядом с маленьким золотым колокольчиком и круглой светящейся кнопкой",
+  "reuse": null,
+  "prompt": "a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) next to a small golden bell and a round glowing red button, cozy library background, no logos 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P52",
+  "start": 284.55,
+  "end": 287.97,
+  "text": "Erreur numéro quatre : laisser passer la prière du 'Asr.",
+  "ru": "пустыня под вечер, солнечные часы с длинной тенью, мечеть на горизонте",
+  "reuse": null,
+  "prompt": "a desert in the late afternoon, the sun low and golden, a stone sundial casting a long shadow, a mosque silhouette far away on the horizon 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P53",
+  "start": 288.49,
+  "end": 297.6,
+  "text": "Le Prophète, paix et salut sur lui, a dit : « Celui qui délaisse la prière du 'Asr, ses œuvres sont annulées. » Rapporté par Al-Boukhari.",
+  "ru": "золотая гора из кубиков растворяется в песок в оранжевом свете",
+  "reuse": null,
+  "prompt": "a golden mountain of cubes dissolving into sand in orange late-afternoon light, wind carrying golden grains 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P54",
+  "start": 298.38,
+  "end": 301.63,
+  "text": "Et le Prophète, paix et salut sur lui, a dit aussi :",
+  "ru": "огромные песочные часы: золотые кубики падают и исчезают",
+  "reuse": null,
+  "prompt": "a giant ornate hourglass on a dark background, instead of sand it holds small golden cubes that fall down and vanish into dust at the bottom 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P55",
+  "start": 301.78,
+  "end": 309.35,
+  "text": "« Celui qui rate la prière du 'Asr, c'est comme s'il avait perdu sa famille et ses biens. » Rapporté par Al-Boukhari et Muslim.",
+  "ru": "уютный дом на закате: окна гаснут одно за другим, вещи становятся прозрачными — потеря семьи и имущества",
+  "reuse": null,
+  "prompt": "a cozy family house at sunset with warm windows going dark one by one, furniture and belongings inside fading to transparent, feeling of loss 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P56",
+  "start": 310.03,
+  "end": 315.1,
+  "text": "Le 'Asr tombe souvent au pire moment : en plein travail, en plein cours, au milieu des courses.",
+  "ru": "стол: ноутбук, тетради, пакет с покупками, часы на стене показывают около четырёх — суета",
+  "reuse": null,
+  "prompt": "a busy wooden desk with an open laptop, notebooks and a shopping bag, a wall clock above showing about four o'clock, afternoon light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P57",
+  "start": 315.25,
+  "end": 317.73,
+  "text": "C'est justement pour ça qu'il est un test.",
+  "ru": "рядом с заваленным столом лучом солнца освещён свёрнутый молитвенный коврик — испытание",
+  "reuse": null,
+  "prompt": "next to the busy desk, a rolled prayer rug lit by a beam of afternoon sunlight, a quiet choice in the middle of the clutter 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P58",
+  "start": 318.36,
+  "end": 320.36,
+  "text": "Mets une alarme. Cinq minutes.",
+  "ru": "латунный будильник звенит на столе, фонарь рядом ярко светится",
+  "reuse": null,
+  "prompt": "an old brass alarm clock ringing on a wooden table, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) beside it glowing brightly 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P59",
+  "start": 320.53,
+  "end": 323.46,
+  "text": "Ce n'est rien… comparé à ce que tu risques de perdre.",
+  "ru": "весы: маленький кубик против горы кубиков",
+  "reuse": null,
+  "prompt": "a large golden balance scale in a dark warm space: on one pan a tiny glowing cube, on the other pan a big mountain of golden cubes 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P60",
+  "start": 325.16,
+  "end": 328.4,
+  "text": "Erreur numéro cinq : décider à la place d'Allah.",
+  "ru": "тяжёлый судейский молоток над светящейся закрытой дверью — «решать за Аллаха»",
+  "reuse": null,
+  "prompt": "a heavy wooden judge's gavel hovering above a closed glowing door, dramatic dark background 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P61",
+  "start": 328.93,
+  "end": 332.84,
+  "text": "Le Prophète, paix et salut sur lui, a raconté qu'un homme a dit :",
+  "ru": "старая узкая улица в сумерках, из окна вылетает красное облачко речи",
+  "reuse": null,
+  "prompt": "an old narrow street at dusk, a single red speech bubble floating out of a window 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P62",
+  "start": 332.9,
+  "end": 336.08,
+  "text": "« Par Allah, Allah ne pardonnera pas à untel. »",
+  "ru": "арочная дверь захлопнута, на ней тяжёлые цепи и большой замок, холодный красный свет",
+  "reuse": null,
+  "prompt": "an arched wooden door slammed shut, heavy chains and a big padlock on it, cold red light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P63",
+  "start": 336.36,
+  "end": 343.06,
+  "text": "Et Allah a dit : « Qui est celui qui jure en Mon nom que Je ne pardonnerai pas à untel ? Je lui ai pardonné…",
+  "ru": "цепи рвутся, замок разлетается, дверь распахивается, льётся яркий свет",
+  "reuse": null,
+  "prompt": "heavy chains breaking and falling, a padlock shattering, an arched wooden door swinging wide open with brilliant warm light pouring out 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P64",
+  "start": 343.21,
+  "end": 346.6,
+  "text": "et J'ai annulé tes œuvres. » Rapporté par Muslim.",
+  "ru": "у открытой двери рассыпается в пыль кучка золотых кубиков",
+  "reuse": null,
+  "prompt": "next to a wide open door full of light, a small pile of golden cubes collapsing into dust 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P65",
+  "start": 347.38,
+  "end": 351.46,
+  "text": "Dans une version rapportée par Abou Dawoud, Abou Hourayra,",
+  "ru": "старая рукопись с чистыми страницами на подставке при свече",
+  "reuse": null,
+  "prompt": "an old manuscript with blank pages on a carved reading stand by candlelight, quiet library at night 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P66",
+  "start": 351.67,
+  "end": 359.0,
+  "text": "qu'Allah l'agrée, a dit à propos de cet homme : « Il a prononcé une parole qui a ruiné sa vie d'ici-bas et son au-delà. »",
+  "ru": "одна красная искра падает на золотую гору — гора трескается и рассыпается",
+  "reuse": null,
+  "prompt": "a single red spark falling from above onto a small mountain of golden cubes in a dark room, the cubes cracking and crumbling into dust 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P67",
+  "start": 359.38,
+  "end": 365.97,
+  "text": "« Lui, il ne changera jamais. » « Elle, Allah ne la guidera pas. » On l'entend souvent.",
+  "ru": "две закрытые двери рядом, на обеих висячие замки, серый холодный свет",
+  "reuse": null,
+  "prompt": "two closed doors side by side, each with a heavy padlock, cold grey light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P68",
+  "start": 366.22,
+  "end": 368.53,
+  "text": "Mais la miséricorde d'Allah ne t'appartient pas.",
+  "ru": "бескрайние холмы на рассвете под огромным небом, полным света",
+  "reuse": null,
+  "prompt": "endless rolling hills at dawn under an immense sky full of soft light and rays, feeling of vastness and hope 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P69",
+  "start": 369.03,
+  "end": 373.07,
+  "text": "Déteste le péché… mais ne ferme jamais à quelqu'un la porte du pardon.",
+  "ru": "открытая арочная дверь с тёплым светом, перед ней на полу сломанный замок",
+  "reuse": null,
+  "prompt": "an open arched door with warm light, a broken padlock lying on the floor in front of it 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P70",
+  "start": 374.87,
+  "end": 379.77,
+  "text": "Et l'erreur numéro six : celle que beaucoup commettent sans même s'en rendre compte.",
+  "ru": "тёмный коридор ночью, фонарь тревожно мигает красным",
+  "reuse": null,
+  "prompt": "a dark home corridor at night, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) flickering anxiously with a reddish tint, a dark blue night atmosphere with cold moonlight and warm gold highlights 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P71",
+  "start": 379.98,
+  "end": 382.01,
+  "text": "Tu te souviens des montagnes du début ?",
+  "ru": "снова три золотые горы из крючка (уже есть: scene-02)",
+  "reuse": "scene-02",
+  "prompt": null
+ },
+ {
+  "id": "P72",
+  "start": 383.01,
+  "end": 389.77,
+  "text": "Le Prophète, paix et salut sur lui, a dit : « Je connais des gens de ma communauté qui viendront le Jour de la Résurrection",
+  "ru": "та же книга, что в P03",
+  "reuse": "P03",
+  "prompt": null
+ },
+ {
+  "id": "P73",
+  "start": 390.01,
+  "end": 394.07,
+  "text": "avec des bonnes actions semblables aux montagnes de Tihama, toutes blanches.",
+  "ru": "огромные белые сияющие горы из бело-золотых кубиков на рассвете — «горы Тихамы, белые»",
+  "reuse": null,
+  "prompt": "gigantic white shining mountains made of glowing white and pale-gold cubes at dawn, majestic, pure white light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P74",
+  "start": 394.4,
+  "end": 396.81,
+  "text": "Et Allah les rendra poussière dispersée. »",
+  "ru": "белые горы рассыпаются в пыль, ветер её уносит",
+  "reuse": null,
+  "prompt": "the gigantic white shining mountains crumbling into white dust carried away by the wind, dramatic sky 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P75",
+  "start": 397.2,
+  "end": 400.9,
+  "text": "Thawban, qu'Allah l'agrée, a demandé : « Ô Messager d'Allah,",
+  "ru": "тихий двор старой мечети ночью, масляные лампы, открытая чистая книга",
+  "reuse": null,
+  "prompt": "a quiet old mosque courtyard at night with oil lamps on the walls and an open blank book on a reading stand, no people 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P76",
+  "start": 401.11,
+  "end": 404.74,
+  "text": "décris-les-nous, pour que nous ne soyons pas parmi eux sans le savoir. »",
+  "ru": "лупа над маленьким золотым кубиком на столе — «опиши их нам»",
+  "reuse": null,
+  "prompt": "a brass magnifying glass hovering over a small golden cube on a wooden table, curious mood, warm lamp light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P77",
+  "start": 405.06,
+  "end": 413.18,
+  "text": "Le Prophète, paix et salut sur lui, a répondu : « Ce sont vos frères, de votre peuple. Ils prient la nuit comme vous priez.",
+  "ru": "ночь, полумесяц, двор мечети с рядами пустых светящихся ковриков",
+  "reuse": null,
+  "prompt": "night, crescent moon in a starry sky, a quiet mosque courtyard with rows of empty prayer rugs glowing softly, lanterns 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P78",
+  "start": 413.39,
+  "end": 422.85,
+  "text": "Mais ce sont des gens qui, lorsqu'ils se retrouvent seuls face aux interdits d'Allah, les transgressent. » Rapporté par Ibn Maja, authentifié par Al-Albani.",
+  "ru": "тёмный коридор, закрытая дверь, из-под неё холодный синий свет экрана",
+  "reuse": null,
+  "prompt": "a dark home corridor at night, a closed door at the end, cold blue screen light glowing from under the door 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P79",
+  "start": 423.36,
+  "end": 424.96,
+  "text": "Devant les gens : parfait.",
+  "ru": "днём: светлый аккуратный фасад дома, цветы — «на людях идеально»",
+  "reuse": null,
+  "prompt": "a bright immaculate house facade in daylight, neat flowers, clean windows, everything perfect 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P80",
+  "start": 425.2,
+  "end": 429.6,
+  "text": "Seul, porte fermée, écran allumé… plus personne ne regarde.",
+  "ru": "пустая тёмная спальня, дверь закрыта, на кровати светится телефон",
+  "reuse": null,
+  "prompt": "an empty dark bedroom at night, the door closed, a smartphone lying on the bed glowing with cold blue light, curtains drawn 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P81",
+  "start": 429.88,
+  "end": 436.71,
+  "text": "Sauf Allah. Allah dit : « Ne sait-il pas qu'Allah voit ? » Sourate Al-'Alaq, verset 14.",
+  "ru": "огромное звёздное небо над маленьким домом с одним горящим окном",
+  "reuse": null,
+  "prompt": "a vast night sky full of stars over a small house with one lit window, calm awe 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P82",
+  "start": 438.59,
+  "end": 441.76,
+  "text": "Récapitulons. Un : agir pour être vu.",
+  "ru": "повтор P09 — ошибка 1",
+  "reuse": "P09",
+  "prompt": null
+ },
+ {
+  "id": "P83",
+  "start": 442.08,
+  "end": 444.03,
+  "text": "Deux : rappeler ce qu'on a donné.",
+  "ru": "повтор P23 — ошибка 2",
+  "reuse": "P23",
+  "prompt": null
+ },
+ {
+  "id": "P84",
+  "start": 444.18,
+  "end": 446.85,
+  "text": "Trois : la langue et l'injustice envers les gens.",
+  "ru": "повтор P34 — ошибка 3",
+  "reuse": "P34",
+  "prompt": null
+ },
+ {
+  "id": "P85",
+  "start": 447.06,
+  "end": 449.19,
+  "text": "Quatre : délaisser le 'Asr.",
+  "ru": "повтор P52 — ошибка 4",
+  "reuse": "P52",
+  "prompt": null
+ },
+ {
+  "id": "P86",
+  "start": 449.32,
+  "end": 451.83,
+  "text": "Cinq : juger à la place d'Allah.",
+  "ru": "повтор P60 — ошибка 5",
+  "reuse": "P60",
+  "prompt": null
+ },
+ {
+  "id": "P87",
+  "start": 452.15,
+  "end": 454.54,
+  "text": "Six : les péchés commis en secret.",
+  "ru": "повтор P80 — ошибка 6",
+  "reuse": "P80",
+  "prompt": null
+ },
+ {
+  "id": "P88",
+  "start": 456.31,
+  "end": 460.09,
+  "text": "Alors, est-ce que tout est perdu ? Non. Écoute bien le remède.",
+  "ru": "рассвет над тёмной долиной, фонарь снова ярко разгорается",
+  "reuse": null,
+  "prompt": "dawn breaking over a dark valley, first sun rays, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) in the foreground relighting brightly 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P89",
+  "start": 460.63,
+  "end": 465.33,
+  "text": "Le Prophète, paix et salut sur lui, a dit : « Crains Allah où que tu sois.",
+  "ru": "извилистая тропа в холмах на рассвете, повсюду маленькие фонари освещают путь",
+  "reuse": null,
+  "prompt": "a winding path through hills at dawn with small lanterns lighting the way everywhere 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P90",
+  "start": 465.58,
+  "end": 468.79,
+  "text": "Fais suivre la mauvaise action d'une bonne, elle l'effacera.",
+  "ru": "тёмное чернильное пятно на старой бумаге смывает волна золотого света",
+  "reuse": null,
+  "prompt": "a dark ink stain on old blank paper being washed away by a wave of golden light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P91",
+  "start": 469.12,
+  "end": 475.7,
+  "text": "Et comporte-toi avec les gens d'un bon comportement. » Rapporté par At-Tirmidhi, hadith hasan.",
+  "ru": "низкий столик: две чашки чая, тарелка фиников, маленький букет — доброе отношение",
+  "reuse": null,
+  "prompt": "a low table with two cups of tea, a plate of dates and a small bouquet of flowers, warm welcoming light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P92",
+  "start": 476.24,
+  "end": 482.27,
+  "text": "Et Allah dit : « Les bonnes actions effacent les mauvaises. » Sourate Houd, verset 114.",
+  "ru": "весы: золотые кубики перевешивают и выталкивают тёмные",
+  "reuse": null,
+  "prompt": "a golden balance scale where glowing golden cubes outweigh and push away dark grey cubes, golden light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P93",
+  "start": 482.8,
+  "end": 485.11,
+  "text": "Trois gestes pour protéger tes bonnes actions.",
+  "ru": "три золотых светящихся шара в библиотеке, рядом фонарь",
+  "reuse": null,
+  "prompt": "three glowing golden orbs floating in a cozy empty Islamic library with arched windows showing a mosque silhouette at sunset, wooden bookshelves, brass lamps, soft bokeh, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) beside them 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P94",
+  "start": 485.62,
+  "end": 490.18,
+  "text": "Un : garde au moins une bonne action secrète, que personne ne connaîtra jamais.",
+  "ru": "светящийся кубик опускается в резную шкатулку, крышка закрывается — тайное доброе дело",
+  "reuse": null,
+  "prompt": "a small carved wooden box with an open lid on a library table, a small glowing golden cube floating down into it, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) beside it 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P95",
+  "start": 490.72,
+  "end": 496.11,
+  "text": "Deux : si tu as fait du tort à quelqu'un, demande-lui pardon aujourd'hui… pas le Jour du Jugement.",
+  "ru": "порванная золотая лента сама срастается — «попроси прощения сегодня»",
+  "reuse": null,
+  "prompt": "a torn glowing golden ribbon floating in warm morning light, its two ends reaching toward each other and mending with a soft glow 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P96",
+  "start": 496.92,
+  "end": 502.92,
+  "text": "Trois : reviens vers Allah sincèrement, car Il dit : « Ne désespérez pas de la miséricorde d'Allah.",
+  "ru": "тропа ведёт к высокой открытой двери света на восходе",
+  "reuse": null,
+  "prompt": "a path leading to a tall open door of light standing in a field at sunrise 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P97",
+  "start": 503.43,
+  "end": 508.27,
+  "text": "Allah pardonne tous les péchés. » Sourate Az-Zumar, verset 53.",
+  "ru": "восход, золотая гора из кубиков снова растёт",
+  "reuse": null,
+  "prompt": "a desert at sunrise, a golden mountain of glowing cubes growing again from its base, new cubes flying in and stacking up, sun rays 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P98",
+  "start": 510.39,
+  "end": 514.9,
+  "text": "Et chaque jour, dis cette invocation que le Prophète, paix et salut sur lui,",
+  "ru": "деревянные чётки на резном столике у окна на рассвете",
+  "reuse": null,
+  "prompt": "a string of wooden prayer beads on a carved table by an arched window at dawn, soft light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P99",
+  "start": 515.15,
+  "end": 519.7,
+  "text": "a enseignée à Abou Bakr, qu'Allah l'agrée, contre le shirk caché,",
+  "ru": "старая улица Медины на рассвете с пальмами, тихо и пусто",
+  "reuse": null,
+  "prompt": "an old street of white clay houses with palm trees at dawn, quiet and empty, soft golden light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P100",
+  "start": 519.91,
+  "end": 523.0,
+  "text": "celui qui se glisse plus discrètement que les pas d'une fourmi.",
+  "ru": "гладкий чёрный камень ночью, по нему едва заметная цепочка крошечных точек",
+  "reuse": null,
+  "prompt": "a smooth black stone under a dark night sky, a faint trail of tiny dots crossing it, almost invisible 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P101",
+  "start": 523.38,
+  "end": 536.42,
+  "text": "Apprends-la en arabe : elle est écrite à l'écran. Son sens : « Ô Allah, je cherche refuge auprès de Toi contre le fait de T'associer quoi que ce soit en le sachant, et je Te demande pardon pour ce que je ne sais pas. »",
+  "ru": "пустая карточка из пергамента с золотой орнаментальной рамкой (текст дуа впишет код)",
+  "reuse": null,
+  "prompt": "an empty ornate parchment card with a gold geometric border, centered, blank inside, softly lit against a dark blue background 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P102",
+  "start": 538.14,
+  "end": 543.68,
+  "text": "Laquelle de ces six erreurs vas-tu surveiller en premier ? Écris son numéro en commentaire.",
+  "ru": "шесть плиток в ряд, фонарь опускается к низу кадра, искры летят вниз — «напиши номер»",
+  "reuse": null,
+  "prompt": "six glowing tiles in a row in a cozy empty Islamic library with arched windows showing a mosque silhouette at sunset, wooden bookshelves, brass lamps, soft bokeh, a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) dipping toward the bottom of the frame, a trail of golden sparkles flowing downward 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P103",
+  "start": 544.15,
+  "end": 551.24,
+  "text": "Et si cette vidéo t'a été utile, partage-la : c'est peut-être une science utile… qui continuera de travailler pour toi.",
+  "ru": "светящаяся книга: золотые нити света тянутся от неё к множеству домов в долине",
+  "reuse": null,
+  "prompt": "a glowing open book on a hill at dusk, golden light trails flowing out of it toward many small houses across the valley 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ },
+ {
+  "id": "P104",
+  "start": null,
+  "end": null,
+  "text": "",
+  "ru": "ЗАСТАВКА: рассвет над куполами и минаретами (код добавит название канала и кнопку)",
+  "reuse": null,
+  "prompt": "dawn sky over silhouettes of mosque domes and minarets, soft golden light rays, calm, empty center area 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there)."
+ }
+]
