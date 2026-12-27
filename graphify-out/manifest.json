@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "videos/README.md": {
-    "mtime": 1798366423.409301,
-    "seen": 1798366425.3645291,
-    "ast_hash": "0cf74f13a4c05bb49c5e3528e98c250d",
+    "mtime": 1798368226.6513705,
+    "seen": 1798368227.1619172,
+    "ast_hash": "c6c59725107efaa1fe6f46022cac6317",
     "semantic_hash": ""
   },
   "videos/ep01-trois-notifications.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "videos/ep03-erreurs-effacent.md": {
-    "mtime": 1798367934.9513023,
-    "seen": 1798367935.4682143,
-    "ast_hash": "b5dcc5765acba8b41ee017acd5f44acf",
+    "mtime": 1798368206.9736023,
+    "seen": 1798368227.1619222,
+    "ast_hash": "e3b8835b9e534f07b0ad0413bdda6226",
     "semantic_hash": ""
   },
   "videos/render3d/README.md": {
@@ -96,21 +96,39 @@
     "semantic_hash": ""
   },
   "videos/render_cartoon/thumb.py": {
-    "mtime": 1798366808.3210204,
-    "seen": 1798366821.088647,
+    "mtime": 1798368226.654911,
+    "seen": 1798368227.1619127,
     "ast_hash": "80587f8c4f099147a9ec8a907a8958d6",
     "semantic_hash": ""
   },
   "videos/render_cartoon/README.md": {
-    "mtime": 1798366423.410753,
-    "seen": 1798366425.3645365,
-    "ast_hash": "4a6ebb1f9a0e976e1239389a9fcc8d59",
+    "mtime": 1798368226.6549995,
+    "seen": 1798368227.161927,
+    "ast_hash": "84e0ae9372c365187e26b66be45cf1e4",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep03_long_script.json": {
-    "mtime": 1798367183.1187801,
-    "seen": 1798367935.4682024,
-    "ast_hash": "9d125709622d13d9a1d114e86623e150",
+    "mtime": 1798368206.9709425,
+    "seen": 1798368227.161908,
+    "ast_hash": "337c541de975ddea5f2c95f90b389476",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/ep03_scenes.py": {
+    "mtime": 1798368159.191614,
+    "seen": 1798368227.1619098,
+    "ast_hash": "470b7aafab8ff2e2df3d7ccb5807e1a8",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/make_prompts.py": {
+    "mtime": 1798368159.1946387,
+    "seen": 1798368227.161911,
+    "ast_hash": "aafc43903f2c335dcdb16078547db5c9",
+    "semantic_hash": ""
+  },
+  "videos/ep03-prompty-fonar.md": {
+    "mtime": 1798368159.1844804,
+    "seen": 1798368227.1619234,
+    "ast_hash": "aefcb81e1837b41d95c5d2d67cbfd2cf",
     "semantic_hash": ""
   }
 }

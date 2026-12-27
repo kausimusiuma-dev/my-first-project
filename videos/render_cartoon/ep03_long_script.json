@@ -1,203 +1,896 @@
 {
-  "title": "Серия 3 — 6 ошибок, которые стирают благие дела · лонг ≈ 10 минут · мультяшный ведущий",
-  "chars_per_sec": 12.9,
-  "pause_between_beats": 0.7,
-  "transition_sec": 2.0,
-  "end_card_sec": 15,
-  "parts": [
-    {"id": "hook", "title": "Крючок · ✅ озвучен и собран (40,6 с)", "voiced": true, "beats": [
-      {"fr": "Imagine. Le Jour du Jugement, tu arrives avec des bonnes actions grandes comme des montagnes. Des prières. Des jeûnes. Des aumônes. Et sous tes yeux… elles deviennent poussière.",
-       "ru": "Представь. Судный день: ты приходишь с благими делами, огромными, как горы. Молитвы. Посты. Милостыня. И прямо на твоих глазах… они превращаются в пыль.",
-       "scenes": ["scene-01", "scene-02", "scene-03", "scene-04"],
-       "pills": [["IMAGINE…", "Представь…"], ["LE JOUR DU JUGEMENT", "Судный день"], ["TES BONNES ACTIONS", "Твои благие дела"], ["PRIÈRES · JEÛNES · AUMÔNES", "Молитвы · посты · милостыня"], ["POUSSIÈRE", "Пыль"]]},
-      {"fr": "Ce n'est pas une image que j'invente : le Prophète ﷺ a décrit des gens de sa communauté à qui cela arrivera.",
-       "ru": "Это не образ, который я придумал: Пророк ﷺ описал людей из своей общины, с которыми это случится.",
-       "scenes": ["scene-05"], "pills": [["LE PROPHÈTE ﷺ L'A DÉCRIT", "Пророк ﷺ это описал"]],
-       "stamp": ["HADITH AUTHENTIQUE · Ibn Mâja n°4245", "Достоверный хадис · Ибн Маджа № 4245"]},
-      {"fr": "Dans la dernière vidéo, on a vu les actions qui continuent de travailler pour toi après ta mort. Aujourd'hui, l'inverse : six erreurs qui peuvent effacer tes bonnes actions. Et la dernière, beaucoup la commettent sans même s'en rendre compte. Reste jusqu'au bout : à la fin, je te donne le remède.",
-       "ru": "В прошлом видео мы говорили о делах, которые продолжают работать на тебя после смерти. Сегодня наоборот: шесть ошибок, которые могут стереть твои благие дела. А последнюю многие совершают, даже не замечая. Досмотри до конца: в конце я дам тебе лекарство.",
-       "scenes": ["scene-06", "scene-07", "scene-08"],
-       "pills": [["ÉPISODE 2", "Серия 2"], ["6 ERREURS", "6 ошибок"], ["LA DERNIÈRE…", "Последняя…"], ["LE REMÈDE", "Лекарство"]]}
-    ]},
-
-    {"id": "e1", "title": "Ошибка 1/6 — показуха (рия)", "beats": [
-      {"fr": "Erreur numéro un : faire une bonne action pour être vu. On appelle ça le riya'.",
-       "ru": "Ошибка номер один: делать доброе дело, чтобы тебя видели. Это называется рия — показуха.",
-       "scenes": ["scene-09"], "pills": [["ERREUR 1/6", "Ошибка 1/6"], ["RIYA'", "Рия — показуха"]]},
-      {"fr": "Le Prophète ﷺ rapporte qu'Allah a dit : « Je suis Celui qui se passe le plus de tout associé. Quiconque accomplit une œuvre en M'y associant quelqu'un d'autre, Je le délaisse, lui et son association. » Rapporté par Muslim.",
-       "ru": "Пророк ﷺ передаёт, что Аллах сказал: «Я больше всех не нуждаюсь в сотоварищах. Кто совершит дело, приобщив ко Мне в нём кого-то другого, того Я оставлю вместе с его сотоварищем». Передал Муслим.",
-       "scenes": ["scene-05", "scene-15"], "pills": [["HADITH QUDSI", "Хадис кудси"]],
-       "stamp": ["Sahih Muslim · n°2985", "Сахих Муслим · № 2985"]},
-      {"new": true,
-       "fr": "Et le Prophète ﷺ a dit que parmi les premiers à être jugés le Jour de la Résurrection, il y aura trois hommes. Un homme mort en combattant. Un homme qui a appris la science, l'a enseignée et a récité le Coran. Et un homme à qui Allah a donné des richesses, et qui les a dépensées. Chacun dira qu'il l'a fait pour Allah. Et à chacun, il sera répondu : « Tu as menti. » Il l'a fait pour qu'on dise de lui : courageux, savant, généreux… et on l'a dit. Puis il sera traîné sur le visage et jeté dans le Feu. Rapporté par Muslim.",
-       "ru": "Пророк ﷺ сказал, что среди первых, кого будут судить в День воскресения, будут трое. Человек, погибший в сражении. Человек, который изучил знание, обучал ему и читал Коран. И человек, которому Аллах дал богатство, и он его раздавал. Каждый скажет, что делал это ради Аллаха. И каждому ответят: «Ты солгал». Он делал это, чтобы о нём говорили: храбрый, учёный, щедрый… и это уже сказали. Затем его потащат лицом вниз и бросят в Огонь. Передал Муслим.",
-       "scenes": ["scene-10"], "pills": [["COURAGEUX", "Храбрый"], ["SAVANT", "Учёный"], ["GÉNÉREUX", "Щедрый"], ["« TU AS MENTI »", "«Ты солгал»"]],
-       "stamp": ["Sahih Muslim · n°1905", "Сахих Муслим · № 1905"]},
-      {"fr": "Aujourd'hui, le riya' a un nouveau visage : la prière filmée pour récolter des likes, l'aumône montrée en story, la belle phrase écrite surtout pour être admiré.",
-       "ru": "Сегодня у показухи новое лицо: намаз, снятый ради лайков; милостыня, показанная в сторис; красивая фраза, написанная, чтобы тобой восхищались.",
-       "scenes": ["scene-11"], "pills": [["LIKES", "Лайки"], ["STORY", "Сторис"], ["ADMIRÉ", "Восхищение"]]},
-      {"fr": "Montrer le bien pour encourager les autres peut être une bonne chose — si l'intention est pure. Ce n'est pas l'action qui pose problème. C'est l'intention.",
-       "ru": "Показать доброе дело, чтобы вдохновить других, может быть хорошо — если намерение чистое. Проблема не в деле. Проблема в намерении.",
-       "scenes": ["scene-12"], "pills": [["L'ACTION", "Дело"], ["L'INTENTION", "Намерение"]]},
-      {"fr": "Avant chaque bonne action, pose-toi une seule question : si personne ne la voyait, est-ce que je la ferais quand même ?",
-       "ru": "Перед каждым добрым делом задай себе один вопрос: если бы никто не видел, я бы всё равно это сделал?",
-       "scenes": ["scene-13"], "pills": [["ET SI PERSONNE NE VOYAIT ?", "А если бы никто не видел?"]]}
-    ]},
-
-    {"id": "e2", "title": "Ошибка 2/6 — попрекать тем, что дал", "beats": [
-      {"fr": "Erreur numéro deux : rappeler ce que tu as donné.",
-       "ru": "Ошибка номер два: напоминать о том, что ты дал.",
-       "scenes": ["scene-14"], "pills": [["ERREUR 2/6", "Ошибка 2/6"], ["RAPPELER SES DONS", "Попрекать своими дарами"]]},
-      {"fr": "Allah dit dans le Coran : « Ô vous qui avez cru ! N'annulez pas vos aumônes par un rappel ou un tort. » Sourate Al-Baqara, verset 264.",
-       "ru": "Аллах говорит в Коране: «О те, которые уверовали! Не сводите на нет вашу милостыню попрёками и обидами». Сура «Корова», аят 264.",
-       "scenes": ["scene-15"], "stamp": ["Coran · Al-Baqara · 2:264", "Коран · «Корова» · 2:264"]},
-      {"new": true,
-       "fr": "Et le Prophète ﷺ a dit : « Il y a trois personnes à qui Allah ne parlera pas le Jour de la Résurrection, qu'Il ne regardera pas et qu'Il ne purifiera pas, et elles auront un châtiment douloureux. » Et parmi elles : celui qui rappelle tout ce qu'il donne. Rapporté par Muslim.",
-       "ru": "И Пророк ﷺ сказал: «Есть трое, с кем Аллах не заговорит в День воскресения, на кого не посмотрит и кого не очистит, и им — мучительное наказание». И среди них — тот, кто напоминает обо всём, что дал. Передал Муслим.",
-       "scenes": ["scene-16"], "pills": [["ALLAH NE LUI PARLERA PAS", "Аллах не заговорит с ним"]],
-       "stamp": ["Sahih Muslim · n°106", "Сахих Муслим · № 106"]},
-      {"fr": "Tu as aidé ton frère à payer son loyer… et à chaque dispute, tu lui ressors : « Après tout ce que j'ai fait pour toi ! » Tu as offert un cadeau… et tu le rappelles devant tout le monde.",
-       "ru": "Ты помог брату заплатить за жильё… а при каждой ссоре напоминаешь: «После всего, что я для тебя сделал!» Ты сделал подарок… и напоминаешь о нём при всех.",
-       "scenes": ["scene-17", "scene-16"], "pills": [["« APRÈS TOUT CE QUE J'AI FAIT ! »", "«После всего, что я сделал!»"]]},
-      {"fr": "Le verset le dit clairement : ce rappel annule l'aumône. Ce que tu as donné pour Allah, laisse-le chez Allah.",
-       "ru": "Аят говорит ясно: такие попрёки уничтожают милостыню. То, что ты отдал ради Аллаха, оставь у Аллаха.",
-       "scenes": ["scene-18"], "pills": [["LAISSE-LE CHEZ ALLAH", "Оставь это у Аллаха"]]}
-    ]},
-
-    {"id": "e3", "title": "Ошибка 3/6 — банкрот (язык и несправедливость)", "beats": [
-      {"fr": "Erreur numéro trois : peut-être la plus dangereuse, parce qu'elle vide ton compte… au profit des autres.",
-       "ru": "Ошибка номер три: возможно, самая опасная, потому что она опустошает твой счёт… в пользу других.",
-       "scenes": ["scene-19"], "pills": [["ERREUR 3/6", "Ошибка 3/6"], ["LE FAILLI", "Банкрот"]]},
-      {"fr": "Le Prophète ﷺ a demandé à ses compagnons : « Savez-vous qui est le failli ? » Ils ont répondu : « Chez nous, le failli, c'est celui qui n'a plus ni argent ni biens. »",
-       "ru": "Пророк ﷺ спросил сподвижников: «Знаете ли вы, кто банкрот?» Они ответили: «У нас банкрот — тот, у кого нет ни денег, ни имущества».",
-       "scenes": ["scene-20"], "pills": [["QUI EST LE FAILLI ?", "Кто банкрот?"]]},
-      {"fr": "Il ﷺ a dit : « Le failli de ma communauté, c'est celui qui viendra le Jour de la Résurrection avec des prières, des jeûnes et de la zakat. Mais il aura insulté celui-ci, calomnié celui-là, mangé les biens de l'un, versé le sang de l'autre et frappé un autre. Alors on donnera à chacun d'eux de ses bonnes actions. Et si ses bonnes actions s'épuisent avant que tout soit réglé, on prendra de leurs péchés pour les jeter sur lui, puis il sera jeté dans le Feu. » Rapporté par Muslim.",
-       "ru": "Он ﷺ сказал: «Банкрот из моей общины — тот, кто придёт в День воскресения с молитвами, постами и закятом. Но он оскорбил одного, оклеветал другого, присвоил имущество третьего, пролил кровь четвёртого и ударил пятого. И каждому из них отдадут из его благих дел. А если его благие дела закончатся раньше, чем он расплатится, возьмут из их грехов и возложат на него, а затем он будет брошен в Огонь». Передал Муслим.",
-       "scenes": ["scene-21", "scene-22"], "pills": [["INSULTE", "Оскорбление"], ["CALOMNIE", "Клевета"], ["BIENS", "Имущество"], ["SANG", "Кровь"], ["COUP", "Удар"]],
-       "stamp": ["Sahih Muslim · n°2581", "Сахих Муслим · № 2581"]},
-      {"new": true,
-       "fr": "Et la médisance, c'est quoi exactement ? Le Prophète ﷺ a demandé : « Savez-vous ce qu'est la médisance ? » Ils ont répondu : « Allah et Son Messager savent mieux. » Il a dit : « C'est que tu parles de ton frère d'une manière qu'il déteste. » On lui a demandé : « Et si ce que je dis est vrai ? » Il a répondu : « Si c'est vrai, tu as médit de lui. Et si c'est faux, tu l'as calomnié. » Rapporté par Muslim.",
-       "ru": "А что такое злословие (гыйба)? Пророк ﷺ спросил: «Знаете ли вы, что такое злословие?» Ему ответили: «Аллах и Его Посланник знают лучше». Он сказал: «Это когда ты говоришь о брате то, что ему неприятно». Его спросили: «А если то, что я говорю, правда?» Он ответил: «Если это правда, ты злословил о нём. А если неправда — ты его оклеветал». Передал Муслим.",
-       "scenes": ["scene-23"], "pills": [["LA MÉDISANCE", "Злословие"], ["MÊME SI C'EST VRAI", "Даже если это правда"]],
-       "stamp": ["Sahih Muslim · n°2589", "Сахих Муслим · № 2589"]},
-      {"fr": "Chaque médisance, chaque moquerie, chaque commentaire méchant sous une vidéo… c'est un virement. De ton compte… vers le leur.",
-       "ru": "Каждая сплетня, каждая насмешка, каждый злой комментарий под видео… это перевод. С твоего счёта… на их счёт.",
-       "scenes": ["scene-24"], "pills": [["UN VIREMENT", "Перевод"], ["TON COMPTE → LEUR COMPTE", "Твой счёт → их счёт"]]}
-    ]},
-
-    {"id": "pause", "title": "Пауза — место для рекламы в середине", "beats": [
-      {"new": true,
-       "fr": "Trois erreurs déjà. Et les trois suivantes sont encore plus discrètes… surtout la dernière. Si ce rappel te fait du bien, abonne-toi pour ne pas rater la suite. On continue.",
-       "ru": "Уже три ошибки. А следующие три ещё незаметнее… особенно последняя. Если это напоминание тебе полезно, подпишись, чтобы не пропустить продолжение. Продолжаем.",
-       "scenes": ["scene-01"], "pills": [["3 / 6", "3 из 6"], ["LA SUITE ?", "Что дальше?"]],
-       "note": "После этой фразы — короткое затемнение 1 с. Здесь в YouTube Studio ставится реклама в середине ролика."}
-    ]},
-
-    {"id": "e4", "title": "Ошибка 4/6 — пропускать намаз аср", "beats": [
-      {"fr": "Erreur numéro quatre : laisser passer la prière du 'Asr.",
-       "ru": "Ошибка номер четыре: пропускать послеполуденный намаз аср.",
-       "scenes": ["scene-25"], "pills": [["ERREUR 4/6", "Ошибка 4/6"], ["DÉLAISSER LE 'ASR", "Оставлять аср"]]},
-      {"fr": "Le Prophète ﷺ a dit : « Celui qui délaisse la prière du 'Asr, ses œuvres sont annulées. » Rapporté par Al-Boukhari.",
-       "ru": "Пророк ﷺ сказал: «Кто оставит намаз аср, у того дела пропали». Передал аль-Бухари.",
-       "scenes": ["scene-26"], "stamp": ["Sahih Al-Boukhari · n°553", "Сахих аль-Бухари · № 553"]},
-      {"new": true,
-       "fr": "Et il ﷺ a dit aussi : « Celui qui rate la prière du 'Asr, c'est comme s'il avait perdu sa famille et ses biens. » Rapporté par Al-Boukhari et Muslim.",
-       "ru": "И ещё он ﷺ сказал: «Тот, кто упустил намаз аср, словно потерял свою семью и имущество». Передали аль-Бухари и Муслим.",
-       "scenes": ["scene-27"], "pills": [["SA FAMILLE ET SES BIENS", "Семью и имущество"]],
-       "stamp": ["Al-Boukhari n°552 · Muslim n°626", "Аль-Бухари № 552 · Муслим № 626"]},
-      {"fr": "Le 'Asr tombe souvent au pire moment : en plein travail, en plein cours, au milieu des courses. C'est justement pour ça qu'il est un test.",
-       "ru": "Аср часто выпадает на самое неудобное время: работа, учёба, магазины. Именно поэтому он — испытание.",
-       "scenes": ["scene-28"], "pills": [["TRAVAIL", "Работа"], ["COURS", "Учёба"], ["COURSES", "Покупки"], ["UN TEST", "Испытание"]]},
-      {"fr": "Mets une alarme. Cinq minutes. Ce n'est rien… comparé à ce que tu risques de perdre.",
-       "ru": "Поставь будильник. Пять минут. Это ничто… по сравнению с тем, что можно потерять.",
-       "scenes": ["scene-29", "scene-30"], "pills": [["5 MINUTES", "5 минут"]]}
-    ]},
-
-    {"id": "e5", "title": "Ошибка 5/6 — решать за Аллаха, кого Он не простит", "beats": [
-      {"fr": "Erreur numéro cinq : décider à la place d'Allah.",
-       "ru": "Ошибка номер пять: решать за Аллаха.",
-       "scenes": ["scene-31"], "pills": [["ERREUR 5/6", "Ошибка 5/6"], ["JUGER À LA PLACE D'ALLAH", "Судить вместо Аллаха"]]},
-      {"fr": "Le Prophète ﷺ a raconté qu'un homme a dit : « Par Allah, Allah ne pardonnera pas à untel. » Et Allah a dit : « Qui est celui qui jure en Mon nom que Je ne pardonnerai pas à untel ? Je lui ai pardonné… et J'ai annulé tes œuvres. » Rapporté par Muslim.",
-       "ru": "Пророк ﷺ рассказал, что один человек сказал: «Клянусь Аллахом, Аллах не простит такого-то». И Аллах сказал: «Кто это клянётся Мною, что Я не прощу такого-то? Я простил его… а твои дела свёл на нет». Передал Муслим.",
-       "scenes": ["scene-32"], "pills": [["« IL NE SERA PAS PARDONNÉ »", "«Он не будет прощён»"]],
-       "stamp": ["Sahih Muslim · n°2621", "Сахих Муслим · № 2621"]},
-      {"new": true,
-       "fr": "Dans une version rapportée par Abou Dawoud, Abou Hourayra a dit à propos de cet homme : « Il a prononcé une parole qui a ruiné sa vie d'ici-bas et son au-delà. »",
-       "ru": "В версии, которую передал Абу Дауд, Абу Хурайра сказал об этом человеке: «Он произнёс слово, которое погубило и его земную жизнь, и его вечную».",
-       "scenes": ["scene-33"], "pills": [["UNE SEULE PAROLE", "Одно-единственное слово"]],
-       "stamp": ["Abou Dawoud · n°4901 · authentifié par al-Albânî", "Абу Дауд · № 4901 · достоверность подтвердил аль-Албани"]},
-      {"fr": "« Lui, il ne changera jamais. » « Elle, Allah ne la guidera pas. » On l'entend souvent. Mais la miséricorde d'Allah ne t'appartient pas.",
-       "ru": "«Он никогда не изменится». «Её Аллах не наставит». Мы часто это слышим. Но милость Аллаха тебе не принадлежит.",
-       "scenes": ["scene-34"], "pills": [["« IL NE CHANGERA JAMAIS »", "«Он никогда не изменится»"], ["LA MISÉRICORDE D'ALLAH", "Милость Аллаха"]]},
-      {"fr": "Déteste le péché… mais ne ferme jamais à quelqu'un la porte du pardon.",
-       "ru": "Ненавидь грех… но никогда не закрывай перед человеком дверь прощения.",
-       "scenes": ["scene-08"], "pills": [["LA PORTE DU PARDON", "Дверь прощения"]]}
-    ]},
-
-    {"id": "e6", "title": "Ошибка 6/6 — грехи наедине", "beats": [
-      {"fr": "Et l'erreur numéro six : celle que beaucoup commettent sans même s'en rendre compte. Tu te souviens des montagnes du début ?",
-       "ru": "И ошибка номер шесть: та, которую многие совершают, даже не замечая. Помнишь горы из начала?",
-       "scenes": ["scene-02"], "pills": [["ERREUR 6/6", "Ошибка 6/6"], ["LES MONTAGNES", "Горы"]]},
-      {"fr": "Le Prophète ﷺ a dit : « Je connais des gens de ma communauté qui viendront le Jour de la Résurrection avec des bonnes actions semblables aux montagnes de Tihama, toutes blanches. Et Allah les rendra poussière dispersée. »",
-       "ru": "Пророк ﷺ сказал: «Я знаю людей из моей общины, которые придут в День воскресения с благими делами, подобными белым горам Тихамы. И Аллах превратит их в развеянную пыль».",
-       "scenes": ["scene-04"], "pills": [["TIHAMA", "Тихама"], ["POUSSIÈRE DISPERSÉE", "Развеянная пыль"]],
-       "stamp": ["Sunan Ibn Mâja · n°4245", "Сунан Ибн Маджи · № 4245"]},
-      {"fr": "Thawban a demandé : « Ô Messager d'Allah, décris-les-nous, pour que nous ne soyons pas parmi eux sans le savoir. » Il ﷺ a répondu : « Ce sont vos frères, de votre peuple. Ils prient la nuit comme vous priez. Mais ce sont des gens qui, lorsqu'ils se retrouvent seuls face aux interdits d'Allah, les transgressent. » Rapporté par Ibn Maja, authentifié par Al-Albani.",
-       "ru": "Саубан спросил: «О Посланник Аллаха, опиши их нам, чтобы мы не оказались среди них, сами того не зная». Он ﷺ ответил: «Это ваши братья, из вашего народа. Они молятся ночью, как молитесь вы. Но это люди, которые, оставшись наедине с запретами Аллаха, нарушают их». Передал Ибн Маджа, достоверность подтвердил аль-Албани.",
-       "scenes": ["scene-35", "scene-36"], "pills": [["DÉCRIS-LES-NOUS", "Опиши их нам"], ["ILS PRIENT LA NUIT", "Они молятся ночью"], ["SEULS", "Наедине"]],
-       "stamp": ["sahih · al-Albânî", "Достоверный · аль-Албани"]},
-      {"fr": "Devant les gens : parfait. Seul, porte fermée, écran allumé… plus personne ne regarde. Sauf Allah.",
-       "ru": "На людях — безупречно. Один, дверь закрыта, экран горит… никто не смотрит. Кроме Аллаха.",
-       "scenes": ["scene-37"], "pills": [["DEVANT LES GENS", "На людях"], ["SEUL", "Наедине"], ["…SAUF ALLAH", "…кроме Аллаха"]]},
-      {"new": true,
-       "fr": "Allah dit : « Ne sait-il pas qu'Allah voit ? » Sourate Al-'Alaq, verset 14.",
-       "ru": "Аллах говорит: «Разве он не знал, что Аллах видит?» Сура «Сгусток», аят 14.",
-       "scenes": ["scene-15"], "stamp": ["Coran · Al-'Alaq · 96:14", "Коран · «Сгусток» · 96:14"]}
-    ]},
-
-    {"id": "recap", "title": "Повторение шести ошибок", "beats": [
-      {"new": true,
-       "fr": "Récapitulons. Un : agir pour être vu. Deux : rappeler ce qu'on a donné. Trois : la langue et l'injustice envers les gens. Quatre : délaisser le 'Asr. Cinq : juger à la place d'Allah. Six : les péchés commis en secret.",
-       "ru": "Повторим. Первое: делать дела напоказ. Второе: попрекать тем, что дал. Третье: язык и несправедливость к людям. Четвёртое: оставлять аср. Пятое: судить вместо Аллаха. Шестое: грехи, совершённые тайно.",
-       "scenes": ["scene-38"], "pills": [["1 · POUR ÊTRE VU", "1 · напоказ"], ["2 · RAPPELER SES DONS", "2 · попрекать дарами"], ["3 · LA LANGUE", "3 · язык"], ["4 · LE 'ASR", "4 · аср"], ["5 · JUGER", "5 · судить"], ["6 · EN SECRET", "6 · тайные грехи"]]}
-    ]},
-
-    {"id": "remede", "title": "Лекарство · гора снова растёт", "beats": [
-      {"fr": "Alors, est-ce que tout est perdu ? Non. Écoute bien le remède.",
-       "ru": "Значит, всё потеряно? Нет. Послушай лекарство.",
-       "scenes": ["scene-39"], "pills": [["TOUT EST PERDU ?", "Всё потеряно?"], ["NON.", "Нет."], ["LE REMÈDE", "Лекарство"]]},
-      {"fr": "Le Prophète ﷺ a dit : « Crains Allah où que tu sois. Fais suivre la mauvaise action d'une bonne, elle l'effacera. Et comporte-toi avec les gens d'un bon comportement. » Rapporté par At-Tirmidhi, hadith hasan.",
-       "ru": "Пророк ﷺ сказал: «Бойся Аллаха, где бы ты ни был. Вслед за плохим делом соверши хорошее — оно сотрёт его. И обращайся с людьми с хорошим нравом». Передал ат-Тирмизи, хадис хасан.",
-       "scenes": ["scene-05"], "stamp": ["At-Tirmidhi · n°1987 · hasan", "Ат-Тирмизи · № 1987 · хасан"]},
-      {"fr": "Et Allah dit : « Les bonnes actions effacent les mauvaises. » Sourate Houd, verset 114.",
-       "ru": "И Аллах говорит: «Воистину, добрые дела удаляют злые». Сура «Худ», аят 114.",
-       "scenes": ["scene-40"], "stamp": ["Coran · Houd · 11:114", "Коран · «Худ» · 11:114"]},
-      {"fr": "Trois gestes pour protéger tes bonnes actions. Un : garde au moins une bonne action secrète, que personne ne connaîtra jamais.",
-       "ru": "Три шага, чтобы защитить свои благие дела. Первое: держи хотя бы одно доброе дело в тайне — о нём никто никогда не узнает.",
-       "scenes": ["scene-41"], "pills": [["1 · UNE BONNE ACTION SECRÈTE", "1 · одно тайное доброе дело"]]},
-      {"fr": "Deux : si tu as fait du tort à quelqu'un, demande-lui pardon aujourd'hui… pas le Jour du Jugement.",
-       "ru": "Второе: если ты кого-то обидел, попроси прощения сегодня… а не в Судный день.",
-       "scenes": ["scene-42"], "pills": [["2 · DEMANDE PARDON AUJOURD'HUI", "2 · попроси прощения сегодня"]]},
-      {"fr": "Trois : reviens vers Allah sincèrement, car Il dit : « Ne désespérez pas de la miséricorde d'Allah. Allah pardonne tous les péchés. » Sourate Az-Zumar, verset 53.",
-       "ru": "Третье: искренне вернись к Аллаху, ведь Он говорит: «Не отчаивайтесь в милости Аллаха. Воистину, Аллах прощает все грехи». Сура «Толпы», аят 53.",
-       "scenes": ["scene-08", "scene-40"], "pills": [["3 · REVIENS VERS ALLAH", "3 · вернись к Аллаху"]],
-       "stamp": ["Coran · Az-Zumar · 39:53", "Коран · «Толпы» · 39:53"]}
-    ]},
-
-    {"id": "doua", "title": "Дуа против скрытого ширка", "beats": [
-      {"fr": "Et chaque jour, dis cette invocation que le Prophète ﷺ a enseignée à Abou Bakr contre le shirk caché, celui qui se glisse plus discrètement que les pas d'une fourmi : Allâhumma innî a'ûdhu bika an ushrika bika wa anâ a'lam, wa astaghfiruka limâ lâ a'lam. « Ô Allah, je cherche refuge auprès de Toi contre le fait de T'associer quoi que ce soit en le sachant, et je Te demande pardon pour ce que je ne sais pas. »",
-       "ru": "И каждый день говори это дуа, которому Пророк ﷺ научил Абу Бакра против скрытого ширка — того, что подкрадывается тише шагов муравья: Аллахумма инни а'узу бика ан ушрика бика ва ана а'лям, ва астагфирука лима ля а'лям. «О Аллах, я прибегаю к Тебе от того, чтобы сознательно придавать Тебе сотоварищей, и прошу у Тебя прощения за то, чего я не знаю».",
-       "scenes": ["scene-43"], "card": "Карточка дуа рисуется кодом: арабский текст اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ, транскрипция и французский перевод; строки загораются по мере чтения.",
-       "stamp": ["Al-Adab al-Mufrad · n°716 · sahih", "Аль-Адаб аль-Муфрад · № 716 · сахих"]}
-    ]},
-
-    {"id": "cta", "title": "Призыв и концовка", "beats": [
-      {"fr": "Laquelle de ces six erreurs vas-tu surveiller en premier ? Écris son numéro en commentaire.",
-       "ru": "За какой из этих шести ошибок ты начнёшь следить в первую очередь? Напиши её номер в комментарии.",
-       "scenes": ["scene-44"], "pills": [["ÉCRIS LE NUMÉRO EN COMMENTAIRE", "Напиши номер в комментарии"]]},
-      {"fr": "Et si cette vidéo t'a été utile, partage-la : c'est peut-être une science utile… qui continuera de travailler pour toi.",
-       "ru": "А если видео было полезным, поделись им: может быть, это полезное знание… которое будет продолжать работать на тебя.",
-       "scenes": ["scene-06"], "pills": [["PARTAGE-LA", "Поделись"], ["UNE SCIENCE UTILE", "Полезное знание"]]}
-    ]}
-  ]
+ "title": "Серия 3 — 6 ошибок, которые стирают благие дела · лонг ≈ 10:50 · мультяшный мир без людей + фонарь-проводник",
+ "chars_per_sec": 12.9,
+ "pause_between_beats": 0.7,
+ "transition_sec": 2.0,
+ "end_card_sec": 15,
+ "parts": [
+  {
+   "id": "hook",
+   "title": "Крючок · ✅ озвучен и собран (40,6 с)",
+   "voiced": true,
+   "beats": [
+    {
+     "fr": "Imagine. Le Jour du Jugement, tu arrives avec des bonnes actions grandes comme des montagnes. Des prières. Des jeûnes. Des aumônes. Et sous tes yeux… elles deviennent poussière.",
+     "ru": "Представь. Судный день: ты приходишь с благими делами, огромными, как горы. Молитвы. Посты. Милостыня. И прямо на твоих глазах… они превращаются в пыль.",
+     "scenes": [
+      "scene-01",
+      "scene-02",
+      "scene-03",
+      "scene-04"
+     ],
+     "pills": [
+      [
+       "IMAGINE…",
+       "Представь…"
+      ],
+      [
+       "LE JOUR DU JUGEMENT",
+       "Судный день"
+      ],
+      [
+       "TES BONNES ACTIONS",
+       "Твои благие дела"
+      ],
+      [
+       "PRIÈRES · JEÛNES · AUMÔNES",
+       "Молитвы · посты · милостыня"
+      ],
+      [
+       "POUSSIÈRE",
+       "Пыль"
+      ]
+     ]
+    },
+    {
+     "fr": "Ce n'est pas une image que j'invente : le Prophète ﷺ a décrit des gens de sa communauté à qui cela arrivera.",
+     "ru": "Это не образ, который я придумал: Пророк ﷺ описал людей из своей общины, с которыми это случится.",
+     "scenes": [
+      "scene-05"
+     ],
+     "pills": [
+      [
+       "LE PROPHÈTE ﷺ L'A DÉCRIT",
+       "Пророк ﷺ это описал"
+      ]
+     ],
+     "stamp": [
+      "HADITH AUTHENTIQUE · Ibn Mâja n°4245",
+      "Достоверный хадис · Ибн Маджа № 4245"
+     ]
+    },
+    {
+     "fr": "Dans la dernière vidéo, on a vu les actions qui continuent de travailler pour toi après ta mort. Aujourd'hui, l'inverse : six erreurs qui peuvent effacer tes bonnes actions. Et la dernière, beaucoup la commettent sans même s'en rendre compte. Reste jusqu'au bout : à la fin, je te donne le remède.",
+     "ru": "В прошлом видео мы говорили о делах, которые продолжают работать на тебя после смерти. Сегодня наоборот: шесть ошибок, которые могут стереть твои благие дела. А последнюю многие совершают, даже не замечая. Досмотри до конца: в конце я дам тебе лекарство.",
+     "scenes": [
+      "scene-06",
+      "scene-07",
+      "scene-08"
+     ],
+     "pills": [
+      [
+       "ÉPISODE 2",
+       "Серия 2"
+      ],
+      [
+       "6 ERREURS",
+       "6 ошибок"
+      ],
+      [
+       "LA DERNIÈRE…",
+       "Последняя…"
+      ],
+      [
+       "LE REMÈDE",
+       "Лекарство"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "title": "Ошибка 1/6 — показуха (рия)",
+   "beats": [
+    {
+     "fr": "Erreur numéro un : faire une bonne action pour être vu. On appelle ça le riya'.",
+     "ru": "Ошибка номер один: делать доброе дело, чтобы тебя видели. Это называется рия — показуха.",
+     "scenes": [
+      "scene-09"
+     ],
+     "pills": [
+      [
+       "ERREUR 1/6",
+       "Ошибка 1/6"
+      ],
+      [
+       "RIYA'",
+       "Рия — показуха"
+      ]
+     ]
+    },
+    {
+     "fr": "Le Prophète ﷺ rapporte qu'Allah a dit : « Je suis Celui qui se passe le plus de tout associé. Quiconque accomplit une œuvre en M'y associant quelqu'un d'autre, Je le délaisse, lui et son association. » Rapporté par Muslim.",
+     "ru": "Пророк ﷺ передаёт, что Аллах сказал: «Я больше всех не нуждаюсь в сотоварищах. Кто совершит дело, приобщив ко Мне в нём кого-то другого, того Я оставлю вместе с его сотоварищем». Передал Муслим.",
+     "scenes": [
+      "scene-05",
+      "scene-15"
+     ],
+     "pills": [
+      [
+       "HADITH QUDSI",
+       "Хадис кудси"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim · n°2985",
+      "Сахих Муслим · № 2985"
+     ]
+    },
+    {
+     "new": true,
+     "fr": "Et le Prophète ﷺ a dit que parmi les premiers à être jugés le Jour de la Résurrection, il y aura trois hommes. Un homme mort en combattant. Un homme qui a appris la science, l'a enseignée et a récité le Coran. Et un homme à qui Allah a donné des richesses, et qui les a dépensées. Chacun dira qu'il l'a fait pour Allah. Et à chacun, il sera répondu : « Tu as menti. » Il l'a fait pour qu'on dise de lui : courageux, savant, généreux… et on l'a dit. Puis il sera traîné sur le visage et jeté dans le Feu. Rapporté par Muslim.",
+     "ru": "Пророк ﷺ сказал, что среди первых, кого будут судить в День воскресения, будут трое. Человек, погибший в сражении. Человек, который изучил знание, обучал ему и читал Коран. И человек, которому Аллах дал богатство, и он его раздавал. Каждый скажет, что делал это ради Аллаха. И каждому ответят: «Ты солгал». Он делал это, чтобы о нём говорили: храбрый, учёный, щедрый… и это уже сказали. Затем его потащат лицом вниз и бросят в Огонь. Передал Муслим.",
+     "scenes": [
+      "scene-10"
+     ],
+     "pills": [
+      [
+       "COURAGEUX",
+       "Храбрый"
+      ],
+      [
+       "SAVANT",
+       "Учёный"
+      ],
+      [
+       "GÉNÉREUX",
+       "Щедрый"
+      ],
+      [
+       "« TU AS MENTI »",
+       "«Ты солгал»"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim · n°1905",
+      "Сахих Муслим · № 1905"
+     ]
+    },
+    {
+     "fr": "Aujourd'hui, le riya' a un nouveau visage : la prière filmée pour récolter des likes, l'aumône montrée en story, la belle phrase écrite surtout pour être admiré.",
+     "ru": "Сегодня у показухи новое лицо: намаз, снятый ради лайков; милостыня, показанная в сторис; красивая фраза, написанная, чтобы тобой восхищались.",
+     "scenes": [
+      "scene-11"
+     ],
+     "pills": [
+      [
+       "LIKES",
+       "Лайки"
+      ],
+      [
+       "STORY",
+       "Сторис"
+      ],
+      [
+       "ADMIRÉ",
+       "Восхищение"
+      ]
+     ]
+    },
+    {
+     "fr": "Montrer le bien pour encourager les autres peut être une bonne chose — si l'intention est pure. Ce n'est pas l'action qui pose problème. C'est l'intention.",
+     "ru": "Показать доброе дело, чтобы вдохновить других, может быть хорошо — если намерение чистое. Проблема не в деле. Проблема в намерении.",
+     "scenes": [
+      "scene-12"
+     ],
+     "pills": [
+      [
+       "L'ACTION",
+       "Дело"
+      ],
+      [
+       "L'INTENTION",
+       "Намерение"
+      ]
+     ]
+    },
+    {
+     "fr": "Avant chaque bonne action, pose-toi une seule question : si personne ne la voyait, est-ce que je la ferais quand même ?",
+     "ru": "Перед каждым добрым делом задай себе один вопрос: если бы никто не видел, я бы всё равно это сделал?",
+     "scenes": [
+      "scene-13"
+     ],
+     "pills": [
+      [
+       "ET SI PERSONNE NE VOYAIT ?",
+       "А если бы никто не видел?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Ошибка 2/6 — попрекать тем, что дал",
+   "beats": [
+    {
+     "fr": "Erreur numéro deux : rappeler ce que tu as donné.",
+     "ru": "Ошибка номер два: напоминать о том, что ты дал.",
+     "scenes": [
+      "scene-14"
+     ],
+     "pills": [
+      [
+       "ERREUR 2/6",
+       "Ошибка 2/6"
+      ],
+      [
+       "RAPPELER SES DONS",
+       "Попрекать своими дарами"
+      ]
+     ]
+    },
+    {
+     "fr": "Allah dit dans le Coran : « Ô vous qui avez cru ! N'annulez pas vos aumônes par un rappel ou un tort. » Sourate Al-Baqara, verset 264.",
+     "ru": "Аллах говорит в Коране: «О те, которые уверовали! Не сводите на нет вашу милостыню попрёками и обидами». Сура «Корова», аят 264.",
+     "scenes": [
+      "scene-15"
+     ],
+     "stamp": [
+      "Coran · Al-Baqara · 2:264",
+      "Коран · «Корова» · 2:264"
+     ]
+    },
+    {
+     "new": true,
+     "fr": "Et le Prophète ﷺ a dit : « Il y a trois personnes à qui Allah ne parlera pas le Jour de la Résurrection, qu'Il ne regardera pas et qu'Il ne purifiera pas, et elles auront un châtiment douloureux. » Et parmi elles : celui qui rappelle tout ce qu'il donne. Rapporté par Muslim.",
+     "ru": "И Пророк ﷺ сказал: «Есть трое, с кем Аллах не заговорит в День воскресения, на кого не посмотрит и кого не очистит, и им — мучительное наказание». И среди них — тот, кто напоминает обо всём, что дал. Передал Муслим.",
+     "scenes": [
+      "scene-16"
+     ],
+     "pills": [
+      [
+       "ALLAH NE LUI PARLERA PAS",
+       "Аллах не заговорит с ним"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim · n°106",
+      "Сахих Муслим · № 106"
+     ]
+    },
+    {
+     "fr": "Tu as aidé ton frère à payer son loyer… et à chaque dispute, tu lui ressors : « Après tout ce que j'ai fait pour toi ! » Tu as offert un cadeau… et tu le rappelles devant tout le monde.",
+     "ru": "Ты помог брату заплатить за жильё… а при каждой ссоре напоминаешь: «После всего, что я для тебя сделал!» Ты сделал подарок… и напоминаешь о нём при всех.",
+     "scenes": [
+      "scene-17",
+      "scene-16"
+     ],
+     "pills": [
+      [
+       "« APRÈS TOUT CE QUE J'AI FAIT ! »",
+       "«После всего, что я сделал!»"
+      ]
+     ]
+    },
+    {
+     "fr": "Le verset le dit clairement : ce rappel annule l'aumône. Ce que tu as donné pour Allah, laisse-le chez Allah.",
+     "ru": "Аят говорит ясно: такие попрёки уничтожают милостыню. То, что ты отдал ради Аллаха, оставь у Аллаха.",
+     "scenes": [
+      "scene-18"
+     ],
+     "pills": [
+      [
+       "LAISSE-LE CHEZ ALLAH",
+       "Оставь это у Аллаха"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "title": "Ошибка 3/6 — банкрот (язык и несправедливость)",
+   "beats": [
+    {
+     "fr": "Erreur numéro trois : peut-être la plus dangereuse, parce qu'elle vide ton compte… au profit des autres.",
+     "ru": "Ошибка номер три: возможно, самая опасная, потому что она опустошает твой счёт… в пользу других.",
+     "scenes": [
+      "scene-19"
+     ],
+     "pills": [
+      [
+       "ERREUR 3/6",
+       "Ошибка 3/6"
+      ],
+      [
+       "LE FAILLI",
+       "Банкрот"
+      ]
+     ]
+    },
+    {
+     "fr": "Le Prophète ﷺ a demandé à ses compagnons : « Savez-vous qui est le failli ? » Ils ont répondu : « Chez nous, le failli, c'est celui qui n'a plus ni argent ni biens. »",
+     "ru": "Пророк ﷺ спросил сподвижников: «Знаете ли вы, кто банкрот?» Они ответили: «У нас банкрот — тот, у кого нет ни денег, ни имущества».",
+     "scenes": [
+      "scene-20"
+     ],
+     "pills": [
+      [
+       "QUI EST LE FAILLI ?",
+       "Кто банкрот?"
+      ]
+     ]
+    },
+    {
+     "fr": "Il ﷺ a dit : « Le failli de ma communauté, c'est celui qui viendra le Jour de la Résurrection avec des prières, des jeûnes et de la zakat. Mais il aura insulté celui-ci, calomnié celui-là, mangé les biens de l'un, versé le sang de l'autre et frappé un autre. Alors on donnera à chacun d'eux de ses bonnes actions. Et si ses bonnes actions s'épuisent avant que tout soit réglé, on prendra de leurs péchés pour les jeter sur lui, puis il sera jeté dans le Feu. » Rapporté par Muslim.",
+     "ru": "Он ﷺ сказал: «Банкрот из моей общины — тот, кто придёт в День воскресения с молитвами, постами и закятом. Но он оскорбил одного, оклеветал другого, присвоил имущество третьего, пролил кровь четвёртого и ударил пятого. И каждому из них отдадут из его благих дел. А если его благие дела закончатся раньше, чем он расплатится, возьмут из их грехов и возложат на него, а затем он будет брошен в Огонь». Передал Муслим.",
+     "scenes": [
+      "scene-21",
+      "scene-22"
+     ],
+     "pills": [
+      [
+       "INSULTE",
+       "Оскорбление"
+      ],
+      [
+       "CALOMNIE",
+       "Клевета"
+      ],
+      [
+       "BIENS",
+       "Имущество"
+      ],
+      [
+       "SANG",
+       "Кровь"
+      ],
+      [
+       "COUP",
+       "Удар"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim · n°2581",
+      "Сахих Муслим · № 2581"
+     ]
+    },
+    {
+     "new": true,
+     "fr": "Et la médisance, c'est quoi exactement ? Le Prophète ﷺ a demandé : « Savez-vous ce qu'est la médisance ? » Ils ont répondu : « Allah et Son Messager savent mieux. » Il a dit : « C'est que tu parles de ton frère d'une manière qu'il déteste. » On lui a demandé : « Et si ce que je dis est vrai ? » Il a répondu : « Si c'est vrai, tu as médit de lui. Et si c'est faux, tu l'as calomnié. » Rapporté par Muslim.",
+     "ru": "А что такое злословие (гыйба)? Пророк ﷺ спросил: «Знаете ли вы, что такое злословие?» Ему ответили: «Аллах и Его Посланник знают лучше». Он сказал: «Это когда ты говоришь о брате то, что ему неприятно». Его спросили: «А если то, что я говорю, правда?» Он ответил: «Если это правда, ты злословил о нём. А если неправда — ты его оклеветал». Передал Муслим.",
+     "scenes": [
+      "scene-23"
+     ],
+     "pills": [
+      [
+       "LA MÉDISANCE",
+       "Злословие"
+      ],
+      [
+       "MÊME SI C'EST VRAI",
+       "Даже если это правда"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim · n°2589",
+      "Сахих Муслим · № 2589"
+     ]
+    },
+    {
+     "fr": "Chaque médisance, chaque moquerie, chaque commentaire méchant sous une vidéo… c'est un virement. De ton compte… vers le leur.",
+     "ru": "Каждая сплетня, каждая насмешка, каждый злой комментарий под видео… это перевод. С твоего счёта… на их счёт.",
+     "scenes": [
+      "scene-24"
+     ],
+     "pills": [
+      [
+       "UN VIREMENT",
+       "Перевод"
+      ],
+      [
+       "TON COMPTE → LEUR COMPTE",
+       "Твой счёт → их счёт"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pause",
+   "title": "Пауза — место для рекламы в середине",
+   "beats": [
+    {
+     "new": true,
+     "fr": "Trois erreurs déjà. Et les trois suivantes sont encore plus discrètes… surtout la dernière. Si ce rappel te fait du bien, abonne-toi pour ne pas rater la suite. On continue.",
+     "ru": "Уже три ошибки. А следующие три ещё незаметнее… особенно последняя. Если это напоминание тебе полезно, подпишись, чтобы не пропустить продолжение. Продолжаем.",
+     "scenes": [
+      "scene-01"
+     ],
+     "pills": [
+      [
+       "3 / 6",
+       "3 из 6"
+      ],
+      [
+       "LA SUITE ?",
+       "Что дальше?"
+      ]
+     ],
+     "note": "После этой фразы — короткое затемнение 1 с. Здесь в YouTube Studio ставится реклама в середине ролика."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "title": "Ошибка 4/6 — пропускать намаз аср",
+   "beats": [
+    {
+     "fr": "Erreur numéro quatre : laisser passer la prière du 'Asr.",
+     "ru": "Ошибка номер четыре: пропускать послеполуденный намаз аср.",
+     "scenes": [
+      "scene-25"
+     ],
+     "pills": [
+      [
+       "ERREUR 4/6",
+       "Ошибка 4/6"
+      ],
+      [
+       "DÉLAISSER LE 'ASR",
+       "Оставлять аср"
+      ]
+     ]
+    },
+    {
+     "fr": "Le Prophète ﷺ a dit : « Celui qui délaisse la prière du 'Asr, ses œuvres sont annulées. » Rapporté par Al-Boukhari.",
+     "ru": "Пророк ﷺ сказал: «Кто оставит намаз аср, у того дела пропали». Передал аль-Бухари.",
+     "scenes": [
+      "scene-26"
+     ],
+     "stamp": [
+      "Sahih Al-Boukhari · n°553",
+      "Сахих аль-Бухари · № 553"
+     ]
+    },
+    {
+     "new": true,
+     "fr": "Et il ﷺ a dit aussi : « Celui qui rate la prière du 'Asr, c'est comme s'il avait perdu sa famille et ses biens. » Rapporté par Al-Boukhari et Muslim.",
+     "ru": "И ещё он ﷺ сказал: «Тот, кто упустил намаз аср, словно потерял свою семью и имущество». Передали аль-Бухари и Муслим.",
+     "scenes": [
+      "scene-27"
+     ],
+     "pills": [
+      [
+       "SA FAMILLE ET SES BIENS",
+       "Семью и имущество"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°552 · Muslim n°626",
+      "Аль-Бухари № 552 · Муслим № 626"
+     ]
+    },
+    {
+     "fr": "Le 'Asr tombe souvent au pire moment : en plein travail, en plein cours, au milieu des courses. C'est justement pour ça qu'il est un test.",
+     "ru": "Аср часто выпадает на самое неудобное время: работа, учёба, магазины. Именно поэтому он — испытание.",
+     "scenes": [
+      "scene-28"
+     ],
+     "pills": [
+      [
+       "TRAVAIL",
+       "Работа"
+      ],
+      [
+       "COURS",
+       "Учёба"
+      ],
+      [
+       "COURSES",
+       "Покупки"
+      ],
+      [
+       "UN TEST",
+       "Испытание"
+      ]
+     ]
+    },
+    {
+     "fr": "Mets une alarme. Cinq minutes. Ce n'est rien… comparé à ce que tu risques de perdre.",
+     "ru": "Поставь будильник. Пять минут. Это ничто… по сравнению с тем, что можно потерять.",
+     "scenes": [
+      "scene-29",
+      "scene-30"
+     ],
+     "pills": [
+      [
+       "5 MINUTES",
+       "5 минут"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "title": "Ошибка 5/6 — решать за Аллаха, кого Он не простит",
+   "beats": [
+    {
+     "fr": "Erreur numéro cinq : décider à la place d'Allah.",
+     "ru": "Ошибка номер пять: решать за Аллаха.",
+     "scenes": [
+      "scene-31"
+     ],
+     "pills": [
+      [
+       "ERREUR 5/6",
+       "Ошибка 5/6"
+      ],
+      [
+       "JUGER À LA PLACE D'ALLAH",
+       "Судить вместо Аллаха"
+      ]
+     ]
+    },
+    {
+     "fr": "Le Prophète ﷺ a raconté qu'un homme a dit : « Par Allah, Allah ne pardonnera pas à untel. » Et Allah a dit : « Qui est celui qui jure en Mon nom que Je ne pardonnerai pas à untel ? Je lui ai pardonné… et J'ai annulé tes œuvres. » Rapporté par Muslim.",
+     "ru": "Пророк ﷺ рассказал, что один человек сказал: «Клянусь Аллахом, Аллах не простит такого-то». И Аллах сказал: «Кто это клянётся Мною, что Я не прощу такого-то? Я простил его… а твои дела свёл на нет». Передал Муслим.",
+     "scenes": [
+      "scene-32"
+     ],
+     "pills": [
+      [
+       "« IL NE SERA PAS PARDONNÉ »",
+       "«Он не будет прощён»"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim · n°2621",
+      "Сахих Муслим · № 2621"
+     ]
+    },
+    {
+     "new": true,
+     "fr": "Dans une version rapportée par Abou Dawoud, Abou Hourayra a dit à propos de cet homme : « Il a prononcé une parole qui a ruiné sa vie d'ici-bas et son au-delà. »",
+     "ru": "В версии, которую передал Абу Дауд, Абу Хурайра сказал об этом человеке: «Он произнёс слово, которое погубило и его земную жизнь, и его вечную».",
+     "scenes": [
+      "scene-33"
+     ],
+     "pills": [
+      [
+       "UNE SEULE PAROLE",
+       "Одно-единственное слово"
+      ]
+     ],
+     "stamp": [
+      "Abou Dawoud · n°4901 · authentifié par al-Albânî",
+      "Абу Дауд · № 4901 · достоверность подтвердил аль-Албани"
+     ]
+    },
+    {
+     "fr": "« Lui, il ne changera jamais. » « Elle, Allah ne la guidera pas. » On l'entend souvent. Mais la miséricorde d'Allah ne t'appartient pas.",
+     "ru": "«Он никогда не изменится». «Её Аллах не наставит». Мы часто это слышим. Но милость Аллаха тебе не принадлежит.",
+     "scenes": [
+      "scene-34"
+     ],
+     "pills": [
+      [
+       "« IL NE CHANGERA JAMAIS »",
+       "«Он никогда не изменится»"
+      ],
+      [
+       "LA MISÉRICORDE D'ALLAH",
+       "Милость Аллаха"
+      ]
+     ]
+    },
+    {
+     "fr": "Déteste le péché… mais ne ferme jamais à quelqu'un la porte du pardon.",
+     "ru": "Ненавидь грех… но никогда не закрывай перед человеком дверь прощения.",
+     "scenes": [
+      "scene-08"
+     ],
+     "pills": [
+      [
+       "LA PORTE DU PARDON",
+       "Дверь прощения"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "title": "Ошибка 6/6 — грехи наедине",
+   "beats": [
+    {
+     "fr": "Et l'erreur numéro six : celle que beaucoup commettent sans même s'en rendre compte. Tu te souviens des montagnes du début ?",
+     "ru": "И ошибка номер шесть: та, которую многие совершают, даже не замечая. Помнишь горы из начала?",
+     "scenes": [
+      "scene-02"
+     ],
+     "pills": [
+      [
+       "ERREUR 6/6",
+       "Ошибка 6/6"
+      ],
+      [
+       "LES MONTAGNES",
+       "Горы"
+      ]
+     ]
+    },
+    {
+     "fr": "Le Prophète ﷺ a dit : « Je connais des gens de ma communauté qui viendront le Jour de la Résurrection avec des bonnes actions semblables aux montagnes de Tihama, toutes blanches. Et Allah les rendra poussière dispersée. »",
+     "ru": "Пророк ﷺ сказал: «Я знаю людей из моей общины, которые придут в День воскресения с благими делами, подобными белым горам Тихамы. И Аллах превратит их в развеянную пыль».",
+     "scenes": [
+      "scene-04"
+     ],
+     "pills": [
+      [
+       "TIHAMA",
+       "Тихама"
+      ],
+      [
+       "POUSSIÈRE DISPERSÉE",
+       "Развеянная пыль"
+      ]
+     ],
+     "stamp": [
+      "Sunan Ibn Mâja · n°4245",
+      "Сунан Ибн Маджи · № 4245"
+     ]
+    },
+    {
+     "fr": "Thawban a demandé : « Ô Messager d'Allah, décris-les-nous, pour que nous ne soyons pas parmi eux sans le savoir. » Il ﷺ a répondu : « Ce sont vos frères, de votre peuple. Ils prient la nuit comme vous priez. Mais ce sont des gens qui, lorsqu'ils se retrouvent seuls face aux interdits d'Allah, les transgressent. » Rapporté par Ibn Maja, authentifié par Al-Albani.",
+     "ru": "Саубан спросил: «О Посланник Аллаха, опиши их нам, чтобы мы не оказались среди них, сами того не зная». Он ﷺ ответил: «Это ваши братья, из вашего народа. Они молятся ночью, как молитесь вы. Но это люди, которые, оставшись наедине с запретами Аллаха, нарушают их». Передал Ибн Маджа, достоверность подтвердил аль-Албани.",
+     "scenes": [
+      "scene-35",
+      "scene-36"
+     ],
+     "pills": [
+      [
+       "DÉCRIS-LES-NOUS",
+       "Опиши их нам"
+      ],
+      [
+       "ILS PRIENT LA NUIT",
+       "Они молятся ночью"
+      ],
+      [
+       "SEULS",
+       "Наедине"
+      ]
+     ],
+     "stamp": [
+      "sahih · al-Albânî",
+      "Достоверный · аль-Албани"
+     ]
+    },
+    {
+     "fr": "Devant les gens : parfait. Seul, porte fermée, écran allumé… plus personne ne regarde. Sauf Allah.",
+     "ru": "На людях — безупречно. Один, дверь закрыта, экран горит… никто не смотрит. Кроме Аллаха.",
+     "scenes": [
+      "scene-37"
+     ],
+     "pills": [
+      [
+       "DEVANT LES GENS",
+       "На людях"
+      ],
+      [
+       "SEUL",
+       "Наедине"
+      ],
+      [
+       "…SAUF ALLAH",
+       "…кроме Аллаха"
+      ]
+     ]
+    },
+    {
+     "new": true,
+     "fr": "Allah dit : « Ne sait-il pas qu'Allah voit ? » Sourate Al-'Alaq, verset 14.",
+     "ru": "Аллах говорит: «Разве он не знал, что Аллах видит?» Сура «Сгусток», аят 14.",
+     "scenes": [
+      "scene-15"
+     ],
+     "stamp": [
+      "Coran · Al-'Alaq · 96:14",
+      "Коран · «Сгусток» · 96:14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Повторение шести ошибок",
+   "beats": [
+    {
+     "new": true,
+     "fr": "Récapitulons. Un : agir pour être vu. Deux : rappeler ce qu'on a donné. Trois : la langue et l'injustice envers les gens. Quatre : délaisser le 'Asr. Cinq : juger à la place d'Allah. Six : les péchés commis en secret.",
+     "ru": "Повторим. Первое: делать дела напоказ. Второе: попрекать тем, что дал. Третье: язык и несправедливость к людям. Четвёртое: оставлять аср. Пятое: судить вместо Аллаха. Шестое: грехи, совершённые тайно.",
+     "scenes": [
+      "scene-38"
+     ],
+     "pills": [
+      [
+       "1 · POUR ÊTRE VU",
+       "1 · напоказ"
+      ],
+      [
+       "2 · RAPPELER SES DONS",
+       "2 · попрекать дарами"
+      ],
+      [
+       "3 · LA LANGUE",
+       "3 · язык"
+      ],
+      [
+       "4 · LE 'ASR",
+       "4 · аср"
+      ],
+      [
+       "5 · JUGER",
+       "5 · судить"
+      ],
+      [
+       "6 · EN SECRET",
+       "6 · тайные грехи"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remede",
+   "title": "Лекарство · гора снова растёт",
+   "beats": [
+    {
+     "fr": "Alors, est-ce que tout est perdu ? Non. Écoute bien le remède.",
+     "ru": "Значит, всё потеряно? Нет. Послушай лекарство.",
+     "scenes": [
+      "scene-39"
+     ],
+     "pills": [
+      [
+       "TOUT EST PERDU ?",
+       "Всё потеряно?"
+      ],
+      [
+       "NON.",
+       "Нет."
+      ],
+      [
+       "LE REMÈDE",
+       "Лекарство"
+      ]
+     ]
+    },
+    {
+     "fr": "Le Prophète ﷺ a dit : « Crains Allah où que tu sois. Fais suivre la mauvaise action d'une bonne, elle l'effacera. Et comporte-toi avec les gens d'un bon comportement. » Rapporté par At-Tirmidhi, hadith hasan.",
+     "ru": "Пророк ﷺ сказал: «Бойся Аллаха, где бы ты ни был. Вслед за плохим делом соверши хорошее — оно сотрёт его. И обращайся с людьми с хорошим нравом». Передал ат-Тирмизи, хадис хасан.",
+     "scenes": [
+      "scene-05"
+     ],
+     "stamp": [
+      "At-Tirmidhi · n°1987 · hasan",
+      "Ат-Тирмизи · № 1987 · хасан"
+     ]
+    },
+    {
+     "fr": "Et Allah dit : « Les bonnes actions effacent les mauvaises. » Sourate Houd, verset 114.",
+     "ru": "И Аллах говорит: «Воистину, добрые дела удаляют злые». Сура «Худ», аят 114.",
+     "scenes": [
+      "scene-40"
+     ],
+     "stamp": [
+      "Coran · Houd · 11:114",
+      "Коран · «Худ» · 11:114"
+     ]
+    },
+    {
+     "fr": "Trois gestes pour protéger tes bonnes actions. Un : garde au moins une bonne action secrète, que personne ne connaîtra jamais.",
+     "ru": "Три шага, чтобы защитить свои благие дела. Первое: держи хотя бы одно доброе дело в тайне — о нём никто никогда не узнает.",
+     "scenes": [
+      "scene-41"
+     ],
+     "pills": [
+      [
+       "1 · UNE BONNE ACTION SECRÈTE",
+       "1 · одно тайное доброе дело"
+      ]
+     ]
+    },
+    {
+     "fr": "Deux : si tu as fait du tort à quelqu'un, demande-lui pardon aujourd'hui… pas le Jour du Jugement.",
+     "ru": "Второе: если ты кого-то обидел, попроси прощения сегодня… а не в Судный день.",
+     "scenes": [
+      "scene-42"
+     ],
+     "pills": [
+      [
+       "2 · DEMANDE PARDON AUJOURD'HUI",
+       "2 · попроси прощения сегодня"
+      ]
+     ]
+    },
+    {
+     "fr": "Trois : reviens vers Allah sincèrement, car Il dit : « Ne désespérez pas de la miséricorde d'Allah. Allah pardonne tous les péchés. » Sourate Az-Zumar, verset 53.",
+     "ru": "Третье: искренне вернись к Аллаху, ведь Он говорит: «Не отчаивайтесь в милости Аллаха. Воистину, Аллах прощает все грехи». Сура «Толпы», аят 53.",
+     "scenes": [
+      "scene-08",
+      "scene-40"
+     ],
+     "pills": [
+      [
+       "3 · REVIENS VERS ALLAH",
+       "3 · вернись к Аллаху"
+      ]
+     ],
+     "stamp": [
+      "Coran · Az-Zumar · 39:53",
+      "Коран · «Толпы» · 39:53"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doua",
+   "title": "Дуа против скрытого ширка",
+   "beats": [
+    {
+     "fr": "Et chaque jour, dis cette invocation que le Prophète ﷺ a enseignée à Abou Bakr contre le shirk caché, celui qui se glisse plus discrètement que les pas d'une fourmi : Allâhumma innî a'ûdhu bika an ushrika bika wa anâ a'lam, wa astaghfiruka limâ lâ a'lam. « Ô Allah, je cherche refuge auprès de Toi contre le fait de T'associer quoi que ce soit en le sachant, et je Te demande pardon pour ce que je ne sais pas. »",
+     "ru": "И каждый день говори это дуа, которому Пророк ﷺ научил Абу Бакра против скрытого ширка — того, что подкрадывается тише шагов муравья: Аллахумма инни а'узу бика ан ушрика бика ва ана а'лям, ва астагфирука лима ля а'лям. «О Аллах, я прибегаю к Тебе от того, чтобы сознательно придавать Тебе сотоварищей, и прошу у Тебя прощения за то, чего я не знаю».",
+     "scenes": [
+      "scene-43"
+     ],
+     "card": "Карточка дуа рисуется кодом: арабский текст اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ, транскрипция и французский перевод; строки загораются по мере чтения.",
+     "stamp": [
+      "Al-Adab al-Mufrad · n°716 · sahih",
+      "Аль-Адаб аль-Муфрад · № 716 · сахих"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "title": "Призыв и концовка",
+   "beats": [
+    {
+     "fr": "Laquelle de ces six erreurs vas-tu surveiller en premier ? Écris son numéro en commentaire.",
+     "ru": "За какой из этих шести ошибок ты начнёшь следить в первую очередь? Напиши её номер в комментарии.",
+     "scenes": [
+      "scene-44"
+     ],
+     "pills": [
+      [
+       "ÉCRIS LE NUMÉRO EN COMMENTAIRE",
+       "Напиши номер в комментарии"
+      ]
+     ]
+    },
+    {
+     "fr": "Et si cette vidéo t'a été utile, partage-la : c'est peut-être une science utile… qui continuera de travailler pour toi.",
+     "ru": "А если видео было полезным, поделись им: может быть, это полезное знание… которое будет продолжать работать на тебя.",
+     "scenes": [
+      "scene-06"
+     ],
+     "pills": [
+      [
+       "PARTAGE-LA",
+       "Поделись"
+      ],
+      [
+       "UNE SCIENCE UTILE",
+       "Полезное знание"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
 }

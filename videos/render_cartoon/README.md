@@ -15,3 +15,8 @@ python3 thumb.py cover.png obloshka.jpg "POUSSIÈRE ?" "6 ERREURS"
 ```
 `words.json` — пословные тайминги озвучки: `[[слово, начало, конец], ...]`.
 Звук: `sfx.py cues.json sfx.wav 40.6`, затем смешать с голосом (громкость эффектов 0,55, loudnorm −14 LUFS).
+
+Промпты для роутера:
+- `ep03_scenes.py` — описания сцен серии 3 (мир без людей + фонарь-проводник без лица).
+- `make_prompts.py` — собирает из них `videos/ep03-prompty-fonar.md`: `python3 make_prompts.py ../ep03-prompty-fonar.md`.
+- `ep03_long_script.json` — текст лонга ≈ 10 минут по битам: FR, RU, сцены, плашки, штампы.
