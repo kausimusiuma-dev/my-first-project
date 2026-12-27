@@ -11,7 +11,8 @@
 STYLE = ("3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. "
          "No people, no human figures, no faces, no hands, no silhouettes of people, no animals. "
          "No text, no letters, no numbers, no logos, no watermark. "
-         "Keep the top band and the bottom fifth of the frame calm and simple (titles and subtitles go there).")
+         "Full-bleed picture that fills the whole frame edge to edge: no borders, no black bars, no letterbox. "
+         "Keep the main subject in the middle, away from the very top and bottom edges.")
 LANTERN = ("a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, "
            "floating in the air by itself, no face, no eyes, no mouth)")
 LIB = ("a cozy empty Islamic library with arched windows showing a mosque silhouette at sunset, "

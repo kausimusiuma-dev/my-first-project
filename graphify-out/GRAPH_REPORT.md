@@ -1,23 +1,23 @@
 # Graph Report - my-first-project  (2026-12-27)
 
 ## Corpus Check
-- 24 files · ~70,100 words
+- 27 files · ~73,670 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 285 nodes · 341 edges · 18 communities (13 shown, 5 thin omitted)
+- 299 nodes · 365 edges · 20 communities (14 shown, 6 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `eeeec5f2`
+- Built from commit: `9558b9f2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Серия 2 — длинное видео в новом стиле: картинки + субтитры
 - Длинное видео — сценарий
-- Партия 1 — крючок + обложка (7 шт.)
+- Серия 1 — «Три уведомления» (Trois notifications)
 - Партия 4 — ошибки 4, 5 и 6 (28 шт.)
 - r3d.js
 - Партия 2 — ошибки 1 и 2 (25 шт.)
@@ -33,6 +33,8 @@
 - render_cartoon/README.md
 - Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)
 - caption_groups_meaning
+- Партия 1 — крючок + обложка (7 шт.)
+- thumb.py
 
 ## God Nodes (most connected - your core abstractions)
 1. `Партия 4 — ошибки 4, 5 и 6 (28 шт.)` - 31 edges
@@ -43,19 +45,19 @@
 6. `Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — без людей, картинка под каждую фразу` - 14 edges
 7. `Длинное видео — сценарий` - 14 edges
 8. `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` - 12 edges
-9. `init()` - 10 edges
-10. `Партия 1 — крючок + обложка (7 шт.)` - 10 edges
+9. `Партия 1 — крючок + обложка (7 шт.)` - 10 edges
+10. `init()` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `init()` --calls--> `caption_groups_meaning()`  [EXTRACTED]
-  videos/render_cartoon/cartoon.py → videos/render_cartoon/cartoon.py  _Bridges community 17 → community 13_
 - `init()` --calls--> `json`  [EXTRACTED]
   videos/render_cartoon/cartoon.py →   _Bridges community 13 → community 14_
+- `init()` --calls--> `caption_groups_meaning()`  [EXTRACTED]
+  videos/render_cartoon/cartoon.py → videos/render_cartoon/cartoon.py  _Bridges community 13 → community 17_
 
 ## Import Cycles
 - None detected.
 
-## Communities (18 total, 5 thin omitted)
+## Communities (20 total, 6 thin omitted)
 
 ### Community 0 - "Серия 2 — длинное видео в новом стиле: картинки + субтитры"
 Cohesion: 0.13
@@ -65,9 +67,9 @@ Nodes (15): 0:00 — Крючок, 0:25 — Хадис о семи делах, 1
 Cohesion: 0.14
 Nodes (14): 0:00 — Крючок, 0:25 — Хадис о семи делах, 1:02 — Уведомление 1/7 — знание 📚, 1:42 — Уведомление 2/7 — праведный ребёнок 🤲, 2:27 — Уведомление 3/7 — Коран в наследство 📖, 3:15 — Короткий призыв подписаться, 3:22 — Уведомление 4/7 — мечеть 🕌, 4:08 — Уведомление 5/7 — дом для путника 🏠 (+6 more)
 
-### Community 2 - "Партия 1 — крючок + обложка (7 шт.)"
-Cohesion: 0.09
-Nodes (18): Версия TikTok (62 с) — озвучка, Версия YouTube Shorts (27 с) — озвучка, Превью (обложка), Серия 1 — «Три уведомления» (Trois notifications), Текст на экране (обе версии), Тексты для публикации, cover — ОБЛОЖКА: огромная золотая гора из кубиков трескается и летит в камеру, тёмно-синий фон, фонарь мигает красным, P01 · 0:00.0–0:06.9 — три огромные золотые горы из кубиков (уже есть: scene-02) (+10 more)
+### Community 2 - "Серия 1 — «Три уведомления» (Trois notifications)"
+Cohesion: 0.18
+Nodes (7): Версия TikTok (62 с) — озвучка, Версия YouTube Shorts (27 с) — озвучка, Превью (обложка), Серия 1 — «Три уведомления» (Trois notifications), Текст на экране (обе версии), Тексты для публикации, Каталог роликов — Laisse une trace
 
 ### Community 3 - "Партия 4 — ошибки 4, 5 и 6 (28 шт.)"
 Cohesion: 0.06
@@ -94,12 +96,12 @@ Cohesion: 0.09
 Nodes (22): 0:00 — Крючок · ✅ озвучен и собран (40,6 с), 0:42 — Ошибка 1/6 — показуха (рия), 2:13 — Ошибка 2/6 — попрекать тем, что дал, 3:11 — Ошибка 3/6 — банкрот (язык и несправедливость), 4:48 — Пауза — место для рекламы в середине, 5:01 — Ошибка 4/6 — пропускать намаз аср, 5:47 — Ошибка 5/6 — решать за Аллаха, кого Он не простит, 6:41 — Ошибка 6/6 — грехи наедине (+14 more)
 
 ### Community 13 - "cartoon.py"
-Cohesion: 0.15
+Cohesion: 0.16
 Nodes (23): alpha_mul(), back(), background(), bottom_gradient(), caption_groups(), clamp(), draw_caption(), draw_pills() (+15 more)
 
 ### Community 14 - "ep03_plan.py"
-Cohesion: 0.11
-Nodes (10): main(), tc(), tok(), write_md(), beat_pictures(), build(), main(), tc() (+2 more)
+Cohesion: 0.09
+Nodes (11): hook(), shots_for(), src_id(), main(), tc(), tok(), write_md(), beat_pictures() (+3 more)
 
 ### Community 16 - "Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)"
 Cohesion: 0.11
@@ -109,23 +111,27 @@ Nodes (19): P34 · 3:00.3–3:06.4 — сундук с золотыми куби
 Cohesion: 0.47
 Nodes (4): caption_groups_meaning(), is_soft(), size(), split()
 
+### Community 18 - "Партия 1 — крючок + обложка (7 шт.)"
+Cohesion: 0.17
+Nodes (11): cover — ОБЛОЖКА: огромная золотая гора из кубиков трескается и летит в камеру, тёмно-синий фон, фонарь мигает красным, P01 · 0:00.0–0:06.9 — три огромные золотые горы из кубиков (уже есть: scene-02), P02 · 0:07.2–0:12.4 — горы рассыпаются в пыль (уже есть: scene-04), P03 · 0:13.0–0:15.8 — старая книга в золотом переплёте на резной подставке — «это не выдумка», P04 · 0:15.9–0:20.6 — бескрайняя равнина ночью, много маленьких золотых гор из кубиков, некоторые начинают рассыпаться, P05 · 0:21.4–0:27.3 — библиотека, фонарь и семь светящихся карточек дугой (отсылка к серии 2), P06 · 0:27.8–0:32.4 — шесть золотых плиток в ряд в тёмной синей библиотеке, над ними фонарь, P07 · 0:32.8–0:36.0 — крупно: шестая плитка тёмно-красная и треснутая, остальные тусклые (+3 more)
+
 ## Knowledge Gaps
-- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Серия 3 — картинки под озвучку (промпты для роутера)` connect `Партия 1 — крючок + обложка (7 шт.)` to `Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)`, `Партия 4 — ошибки 4, 5 и 6 (28 шт.)`, `Партия 2 — ошибки 1 и 2 (25 шт.)`, `Партия 5 — повторение, лекарство, дуа, призыв, заставка (17 шт.)`?**
-  _High betweenness centrality (0.366) - this node is a cross-community bridge._
+- **Why does `Серия 3 — картинки под озвучку (промпты)` connect `Партия 1 — крючок + обложка (7 шт.)` to `Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)`, `Партия 4 — ошибки 4, 5 и 6 (28 шт.)`, `Партия 2 — ошибки 1 и 2 (25 шт.)`, `Партия 5 — повторение, лекарство, дуа, призыв, заставка (17 шт.)`?**
+  _High betweenness centrality (0.333) - this node is a cross-community bridge._
 - **Should `Серия 2 — длинное видео в новом стиле: картинки + субтитры` be split into smaller, more focused modules?**
   _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
-- **Why does `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` connect `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` to `Длинное видео — сценарий`, `Партия 1 — крючок + обложка (7 шт.)`?**
-  _High betweenness centrality (0.176) - this node is a cross-community bridge._
+- **Why does `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` connect `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` to `Длинное видео — сценарий`, `Серия 1 — «Три уведомления» (Trois notifications)`?**
+  _High betweenness centrality (0.159) - this node is a cross-community bridge._
 - **Should `Длинное видео — сценарий` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Why does `Партия 4 — ошибки 4, 5 и 6 (28 шт.)` connect `Партия 4 — ошибки 4, 5 и 6 (28 шт.)` to `Партия 1 — крючок + обложка (7 шт.)`?**
-  _High betweenness centrality (0.138) - this node is a cross-community bridge._
-- **Should `Партия 1 — крючок + обложка (7 шт.)` be split into smaller, more focused modules?**
-  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
+  _High betweenness centrality (0.126) - this node is a cross-community bridge._
 - **Should `Партия 4 — ошибки 4, 5 и 6 (28 шт.)` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
+- **Should `Партия 2 — ошибки 1 и 2 (25 шт.)` be split into smaller, more focused modules?**
+  _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._

@@ -22,3 +22,6 @@ python3 thumb.py cover.png obloshka.jpg "POUSSIÈRE ?" "6 ERREURS"
 - `ep03_plan.py` — считает время каждой картинки и пишет `ep03_pictures_plan.json` и `videos/ep03-kartinki.md`.
 - `ep03_long_script.json` — текст лонга по битам: FR, RU, плашки, штампы; `script_md.py ep03_long_script.json ep03_pictures_plan.json ../ep03-erreurs-effacent.md` пересобирает раздел сценария.
 - В спеке `cartoon.py` сцена может быть картинкой: `{"img": "P05.png", "cut": [a, b], "zoom": [1.0, 1.08]}`; субтитры по смыслу — `"captions": {"mode": "meaning", "max_words": 7}`.
+- `ep03_build.py hook SPEC.json CUES.json` — спека крючка из плана картинок (стыки посередине пауз, движение камеры чередуется).
+- `lgen.py OUTDIR ID PROMPT.txt [--ref REF.png]` — одна картинка через Lumean AI (`/v1/images/generations` или `/v1/images/edits` с образцом), GPT Image 2.6, 16:9.
+- `prep.py SRC DST [ID…]` — обрезает тёмные полосы, если модель их нарисовала, и приводит картинку к 1920×1080.
