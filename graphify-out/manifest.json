@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "videos/ep03-erreurs-effacent.md": {
-    "mtime": 1798366820.6376145,
-    "seen": 1798366821.0886555,
-    "ast_hash": "381380d2e28b9a0f90cbec4e66e04c3d",
+    "mtime": 1798367934.9513023,
+    "seen": 1798367935.4682143,
+    "ast_hash": "b5dcc5765acba8b41ee017acd5f44acf",
     "semantic_hash": ""
   },
   "videos/render3d/README.md": {
@@ -105,6 +105,12 @@
     "mtime": 1798366423.410753,
     "seen": 1798366425.3645365,
     "ast_hash": "4a6ebb1f9a0e976e1239389a9fcc8d59",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/ep03_long_script.json": {
+    "mtime": 1798367183.1187801,
+    "seen": 1798367935.4682024,
+    "ast_hash": "9d125709622d13d9a1d114e86623e150",
     "semantic_hash": ""
   }
 }
