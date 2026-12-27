@@ -1,6 +1,6 @@
 # Серия 3 — «6 ошибок, которые стирают твои благие дела»
 
-Статус: **лонг готов (10:07,8); 27.12 по просьбе пользователя на 9:06 чётки заменены рассветом с фонарём; нарезаны 2 Shorts по 29–30 с. Публикация — после одобрения пользователя.**
+Статус: **опубликовано 27.12.2026 — лонг https://www.youtube.com/watch?v=TbNtFj4rE48 и 2 Shorts (см. «Публикация»).**
 - Решение 27.12 (окончательное): **людей нет совсем** — ни ведущего, ни ведущего без лица. Рассказчик звучит только голосом, от первого лица. Мультяшный 3D-стиль, **картинка меняется под каждую смысловую фразу** (≈ 4–5 с), субтитры меняются по смыслу — целой фразой, а не по 5 слов. Фонарь-проводник (предмет без лица) остаётся в части картинок.
 - Длина лонга ≈ 10:08 вместе с заставкой, чтобы YouTube мог ставить рекламу в середине (её можно включить у роликов от 8 минут). Пауза под рекламу — затемнение в **4:58** (после фразы «On continue.», часть «Пауза» начинается в 4:48): в YouTube Studio ставить рекламу в середине на 4:58.
 - Крючок (40,6 с) уже озвучен: 525 токенов Lumean. Остальная часть: 7 559 озвучиваемых символов (с «paix et salut sur lui» и «qu'Allah l'agrée»), бесплатная проверка цены — 6 543 токена, заказ `01a2b71e-0acd-7964-94e6-7ec1fa70902a`.
@@ -199,9 +199,28 @@ Source : Sunan Ibn Mâja, n°4245 (authentifié par al-Albânî)
 
 В YouTube Studio у обоих Shorts поставить «Похожее видео» → лонг серии 3 (после его публикации).
 
-## Загрузка (27.12.2026)
+## Публикация (27.12.2026, через vidIQ, канал «Laisse une trace»)
 
-Пользователь попросил загрузить сразу. Файлы уже в библиотеке vidIQ (аккаунт islam1000): лонг `eada6628-82bc-4ca7-9728-63317fe65f7c`, Short 1 `9ba3236c-e9f9-46d7-96b5-1f4420a470eb`, Short 2 `6be422c3-cf62-40cd-a1e4-b1b2a293671a`, обложка `12215c73-5036-4af1-a3a2-d58d64968f69`. Публикация ждёт: в vidIQ сейчас подключён другой канал («Schatten der Wahrheit»), «Laisse une trace» нужно переподключить, и пользователь должен подтвердить «публично сразу».
+Пользователь попросил загрузить сразу. Канал перед этим переподключён в vidIQ (аккаунт islam1000 был привязан к «Schatten der Wahrheit»). Все три ролика опубликованы публично 27.12 около 20:30 по Парижу: категория «Образование», «синтетический контент: нет».
+
+| Что | Ссылка |
+|---|---|
+| Лонг 10:07,8 « 6 erreurs qui effacent tes bonnes actions (sans que tu le saches) » — обложка v4, описание с главами и источниками + строка «▶ L'épisode précédent, « 7 notifications qui arriveront dans ta tombe »» (🇷🇺 «Прошлая серия „7 уведомлений, которые придут в твою могилу“») со ссылкой на серию 2 | https://www.youtube.com/watch?v=TbNtFj4rE48 |
+| Short 1 « Il ne changera jamais »… Attention à cette phrase (Hadith) #shorts | https://www.youtube.com/watch?v=RJtZeuAmMHY |
+| Short 2 Des bonnes actions comme des montagnes… en poussière (Hadith) #shorts | https://www.youtube.com/watch?v=L9JB3lo-PCo |
+
+В описаниях Shorts строка «Vidéo complète sur la chaîne» заменена на «▶ Vidéo complète : https://www.youtube.com/watch?v=TbNtFj4rE48» (🇷🇺 «▶ Полное видео: …»).
+
+Теги лонга: islam, hadith, rappel islam, bonnes actions, rappel, muslim, musulman, sunnah, jour du jugement, riya, shirk caché, Ibn Maja 4245, le failli, prière du asr, invocation, laisse une trace.
+Теги Short 1: islam, hadith, rappel, pardon, miséricorde d'Allah, Muslim 2621, bonnes actions, shorts. Теги Short 2: islam, hadith, rappel, bonnes actions, jour du jugement, Ibn Maja 4245, péchés en secret, shorts.
+
+Осталось сделать вручную в YouTube Studio:
+- у обоих Shorts «Похожее видео» → `TbNtFj4rE48`;
+- закрепить комментарий под лонгом (текст выше, с дуа);
+- проверить, что встала обложка (vidIQ ставит её только на подтверждённых каналах);
+- конечная заставка лонга (последние 20 с): «Подписаться» + серия 2.
+
+Бесплатный vidIQ даёт 3 загрузки в день; на 27.12 они израсходованы, следующие — после 09:00 по Парижу 28.12.
 
 ## Готовый лонг (27.12.2026)
 
