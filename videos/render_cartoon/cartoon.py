@@ -210,7 +210,7 @@ def make_stamp(st):
     red = (186, 26, 30)
     l1 = font(INTER + 'InterDisplay-Black.otf', 38); l2 = font(INTER + 'InterDisplay-Black.otf', 62)
     l3 = font(INTER + 'Inter-Bold.otf', 26)
-    lines = [(st['line1'], l1), (st['line2'], l2), (st['line3'], l3)]
+    lines = [(st['line1'], l1), (st['line2'], l2), (st.get('line3', ''), l3)]
     w = int(max(ff.getlength(s) for s, ff in lines) + 90)
     h = 250
     img = Image.new('RGBA', (w + 40, h + 40), (0, 0, 0, 0))
@@ -233,21 +233,117 @@ def make_stamp(st):
 
 
 def draw_stamp(canvas, t):
-    st = G['spec'].get('stamp')
-    if not st:
-        return
+    sp = G['spec']
+    items = ([(sp['stamp'], G['stamp'])] if sp.get('stamp') else []) + list(zip(sp.get('stamps', []), G['stamps']))
+    for st, img in items:
+        if st['t'][0] <= t <= st['t'][1]:
+            draw_one_stamp(canvas, t, st, img)
+
+
+def draw_one_stamp(canvas, t, st, img):
     t0, t1 = st['t']
-    if t < t0 or t > t1:
-        return
     u = (t - t0) / 0.17
     s = 1.0 + 0.8 * (1 - smooth(u)) if u < 1 else 1.0
     k = smooth(u / 0.5) * (1 - smooth((t - (t1 - 0.25)) / 0.25))
-    img = G['stamp']
     if s != 1.0:
         img = img.resize((int(img.size[0] * s), int(img.size[1] * s)), Image.BICUBIC)
     img = alpha_mul(img, k)
     cx, cy = st['center']
     canvas.alpha_composite(img, (int(cx - img.size[0] / 2), int(cy - img.size[1] / 2)))
+
+
+# ---------- накладки: плитки ошибок, карточка, затемнение ----------
+def tile_img(n, state, size=150):
+    """Плитка с номером: state 'g' — золотая, 'r' — красная с трещиной."""
+    key = ('tile', n, state, size)
+    if key in G['capcache']:
+        return G['capcache'][key]
+    pad = 26
+    img = Image.new('RGBA', (size + 2 * pad, size + 2 * pad + 10), (0, 0, 0, 0))
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((pad, pad + 10, pad + size, pad + size + 10), radius=28, fill=(0, 0, 0, 150))
+    img = Image.alpha_composite(img, sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(img)
+    top, bot = ((255, 222, 120), (214, 150, 40)) if state == 'g' else ((236, 70, 58), (140, 20, 24))
+    for y in range(size):  # вертикальный градиент
+        u = y / (size - 1)
+        col = tuple(int(top[c] + (bot[c] - top[c]) * u) for c in range(3)) + (255,)
+        d.line((pad + 4, pad + y, pad + size - 4, pad + y), fill=col)
+    m = Image.new('L', img.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((pad, pad, pad + size, pad + size), radius=28, fill=255)
+    base = Image.new('RGBA', img.size, (0, 0, 0, 0)); base.paste(img, (0, 0), m)
+    img = Image.alpha_composite(Image.alpha_composite(Image.new('RGBA', img.size, (0, 0, 0, 0)),
+                                                      sh.filter(ImageFilter.GaussianBlur(10))), base)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((pad, pad, pad + size, pad + size), radius=28,
+                        outline=(255, 240, 200, 230) if state == 'g' else (255, 150, 140, 230), width=4)
+    if state == 'r':  # трещина
+        c = pad + size / 2
+        pts = [(pad + 18, pad + 30), (c - 12, c - 6), (c + 6, c + 4), (c - 2, c + 22), (pad + size - 20, pad + size - 16)]
+        d.line(pts, fill=(60, 6, 8, 255), width=6, joint='curve')
+        d.line([(c + 6, c + 4), (pad + size - 24, pad + 34)], fill=(60, 6, 8, 255), width=4)
+    f = font(INTER + 'InterDisplay-Black.otf', int(size * 0.5))
+    d.text((pad + size / 2, pad + size / 2 + 4), str(n), font=f, anchor='mm',
+           fill=(70, 40, 6) if state == 'g' else (255, 236, 230), stroke_width=0)
+    G['capcache'][key] = img
+    return img
+
+
+def draw_tiles(canvas, t, o):
+    """Ряд из шести плиток: уже пройденные — красные, плитка `turn` краснеет в момент `at`."""
+    t0, t1 = o['t']
+    n = o.get('n', 6); size = o.get('size', 150); gap = o.get('gap', 34)
+    cy = o.get('y', 470)
+    total = n * size + (n - 1) * gap
+    k_out = 1 - smooth((t - (t1 - 0.35)) / 0.35)
+    for i in range(n):
+        u = (t - t0 - i * 0.07) / 0.35
+        if u <= 0:
+            continue
+        state = 'r' if (i + 1) in o.get('red', []) or ((i + 1) == o.get('turn') and t >= o['at']) else 'g'
+        img = tile_img(i + 1, state, size)
+        sc = 0.6 + 0.4 * back(u)
+        dx = 0
+        if (i + 1) == o.get('turn') and o['at'] <= t < o['at'] + 0.45:  # толчок при покраснении
+            w = (t - o['at']) / 0.45
+            sc *= 1 + 0.18 * math.sin(math.pi * w)
+            dx = 10 * math.sin(w * 6 * math.pi) * (1 - w)
+        if abs(sc - 1) > 1e-3:
+            img = img.resize((max(1, int(img.size[0] * sc)), max(1, int(img.size[1] * sc))), Image.BICUBIC)
+        img = alpha_mul(img, smooth(u / 0.6) * k_out)
+        cx = G['W'] / 2 - total / 2 + size / 2 + i * (size + gap) + dx
+        canvas.alpha_composite(img, (int(cx - img.size[0] / 2), int(cy - img.size[1] / 2)))
+
+
+def draw_card(canvas, t, o):
+    t0, t1 = o['t']
+    u = (t - t0) / 0.5
+    k = smooth(u) * (1 - smooth((t - (t1 - 0.4)) / 0.4))
+    img = G['cards'][o['img']]
+    sc = 0.94 + 0.06 * smooth(u)
+    if abs(sc - 1) > 1e-3:
+        img = img.resize((int(img.size[0] * sc), int(img.size[1] * sc)), Image.BICUBIC)
+    img = alpha_mul(img, k)
+    cx, cy = o.get('center', [G['W'] / 2, 470])
+    canvas.alpha_composite(img, (int(cx - img.size[0] / 2), int(cy - img.size[1] / 2)))
+
+
+def draw_overlays(canvas, t, kinds):
+    for o in G['spec'].get('overlays', []):
+        if o['type'] in kinds and o['t'][0] <= t <= o['t'][1]:
+            if o['type'] == 'tiles':
+                draw_tiles(canvas, t, o)
+            elif o['type'] == 'card':
+                draw_card(canvas, t, o)
+
+
+def black_level(t):
+    k = 0.0
+    for o in G['spec'].get('overlays', []):
+        if o['type'] == 'black' and o['t'][0] <= t <= o['t'][1]:
+            a, b = o['t']; f = o.get('fade', 0.35)
+            k = max(k, smooth((t - a) / f) * (1 - smooth((t - (b - f)) / f)))
+    return k
 
 
 # ---------- субтитры ----------
@@ -398,6 +494,7 @@ def bottom_gradient():
 def frame(t):
     bg = background(t).convert('RGBA')
     bg.alpha_composite(G['grad'])
+    draw_overlays(bg, t, ('tiles', 'card'))
     draw_stamp(bg, t)
     draw_pills(bg, t)
     draw_caption(bg, t)
@@ -408,6 +505,7 @@ def frame(t):
         k = smooth(t / fi)
     if fo and t > sp['total'] - fo:
         k = min(k, 1 - smooth((t - (sp['total'] - fo)) / fo))
+    k = min(k, 1 - black_level(t))
     out = bg.convert('RGB')
     if k < 0.999:
         out = Image.blend(Image.new('RGB', out.size, (0, 0, 0)), out, k)
@@ -436,6 +534,9 @@ def init(spec_path, frames, words_path):
         G['groups'] = caption_groups(wl, cs.get('max_words', 5))
     G['pills'] = pill_layout()
     G['stamp'] = make_stamp(sp['stamp']) if sp.get('stamp') else None
+    G['stamps'] = [make_stamp(st) for st in sp.get('stamps', [])]
+    G['cards'] = {o['img']: Image.open(o['img'] if os.path.isabs(o['img']) else os.path.join(frames, o['img'])).convert('RGBA')
+                  for o in sp.get('overlays', []) if o['type'] == 'card'}
     G['grad'] = bottom_gradient()
 
 

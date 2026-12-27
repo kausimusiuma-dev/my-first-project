@@ -23,11 +23,16 @@ if code != '200':
     print(pid, 'HTTP', code, json.dumps(d)[:400]); sys.exit(1)
 item = d['data'][0]
 dst = os.path.join(out, pid + '.png')
-if item.get('url'):
-    subprocess.run(['curl', '-sS', '-m', '120', '-L', '-o', dst, item['url']], check=True)
-elif item.get('b64_json'):
-    open(dst, 'wb').write(base64.b64decode(item['b64_json']))
 meta = {k: v for k, v in d.items() if k != 'data'}
 meta['url'] = item.get('url'); meta['revised_prompt'] = item.get('revised_prompt')
-json.dump(meta, open(os.path.join(out, pid + '.json'), 'w'), ensure_ascii=False)
+json.dump(meta, open(os.path.join(out, pid + '.json'), 'w'), ensure_ascii=False)  # ссылку сохраняем до скачивания
+if item.get('url'):
+    for k in range(5):  # сбой сети при скачивании не должен стоить новой картинки
+        if subprocess.run(['curl', '-sS', '-m', '120', '-L', '-o', dst, item['url']]).returncode == 0:
+            break
+        time.sleep(3 * (k + 1))
+    else:
+        print(pid, 'download failed', item['url']); sys.exit(1)
+elif item.get('b64_json'):
+    open(dst, 'wb').write(base64.b64decode(item['b64_json']))
 print(pid, 'ok', os.path.getsize(dst))
