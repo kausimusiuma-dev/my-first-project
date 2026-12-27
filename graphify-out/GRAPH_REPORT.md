@@ -1,7 +1,7 @@
 # Graph Report - my-first-project  (2026-12-27)
 
 ## Corpus Check
-- 22 files · ~39,014 words
+- 22 files · ~39,318 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `bfbc8340`
+- Built from commit: `25adef7b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -23,7 +23,7 @@
 - 8 Shorts + 8 TikTok
 - Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)
 - script_md.py
-- Сценарий лонга ≈ 10 минут (FR + RU) — мультяшный мир без людей + фонарь-проводник
+- Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — мультяшный мир без людей + фонарь-проводник
 - CLAUDE.md
 - .claude/CLAUDE.md
 - README.md
@@ -35,7 +35,7 @@
 ## God Nodes (most connected - your core abstractions)
 1. `Серия 3 — промпты для роутера: мультяшный мир без людей + фонарь-проводник` - 44 edges
 2. `Серия 2 — длинное видео в новом стиле: картинки + субтитры` - 15 edges
-3. `Сценарий лонга ≈ 10 минут (FR + RU) — мультяшный мир без людей + фонарь-проводник` - 14 edges
+3. `Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — мультяшный мир без людей + фонарь-проводник` - 14 edges
 4. `Длинное видео — сценарий` - 14 edges
 5. `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` - 12 edges
 6. `Серия 3 — «6 ошибок, которые стирают твои благие дела»` - 9 edges
@@ -85,9 +85,9 @@ Nodes (18): Готовые тексты для загрузки Shorts и TikTok
 Cohesion: 0.53
 Nodes (3): build(), main(), tc()
 
-### Community 8 - "Сценарий лонга ≈ 10 минут (FR + RU) — мультяшный мир без людей + фонарь-проводник"
+### Community 8 - "Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — мультяшный мир без людей + фонарь-проводник"
 Cohesion: 0.09
-Nodes (22): 0:00 — Крючок · ✅ озвучен и собран (40,6 с), 0:40 — Ошибка 1/6 — показуха (рия), 10:23 — Призыв и концовка, 10:41 — Заставка (15 с), 2:24 — Ошибка 2/6 — попрекать тем, что дал, 3:28 — Ошибка 3/6 — банкрот (язык и несправедливость), 5:14 — Пауза — место для рекламы в середине, 5:29 — Ошибка 4/6 — пропускать намаз аср (+14 more)
+Nodes (22): 0:00 — Крючок · ✅ озвучен и собран (40,6 с), 0:42 — Ошибка 1/6 — показуха (рия), 2:13 — Ошибка 2/6 — попрекать тем, что дал, 3:11 — Ошибка 3/6 — банкрот (язык и несправедливость), 4:48 — Пауза — место для рекламы в середине, 5:01 — Ошибка 4/6 — пропускать намаз аср, 5:47 — Ошибка 5/6 — решать за Аллаха, кого Он не простит, 6:41 — Ошибка 6/6 — грехи наедине (+14 more)
 
 ### Community 13 - "cartoon.py"
 Cohesion: 0.15
@@ -107,7 +107,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.218) - this node is a cross-community bridge._
 - **Should `Длинное видео — сценарий` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Why does `Серия 3 — «6 ошибок, которые стирают твои благие дела»` connect `Сценарий лонга ≈ 10 минут (FR + RU) — мультяшный мир без людей + фонарь-проводник` to `Серия 1 — «Три уведомления» (Trois notifications)`?**
+- **Why does `Серия 3 — «6 ошибок, которые стирают твои благие дела»` connect `Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — мультяшный мир без людей + фонарь-проводник` to `Серия 1 — «Три уведомления» (Trois notifications)`?**
   _High betweenness centrality (0.124) - this node is a cross-community bridge._
 - **Should `Серия 3 — промпты для роутера: мультяшный мир без людей + фонарь-проводник` be split into smaller, more focused modules?**
   _Cohesion score 0.045454545454545456 - nodes in this community are weakly interconnected._
