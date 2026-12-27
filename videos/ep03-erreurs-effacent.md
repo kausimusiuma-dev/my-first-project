@@ -1,9 +1,10 @@
 # Серия 3 — «6 ошибок, которые стирают твои благие дела»
 
-Статус: **сценарий ≈ 10 минут готов, ждём картинки и клипы (партия 1) и согласие на озвучку, 27.12.2026.**
+Статус: **сценарий ≈ 10 минут готов; 27.12 пользователь сказал «Делай по шариату» — текст проверен по адабу, озвучка остальной части лонга заказана в Lumean (≈ 6 543 токена по бесплатной проверке цены). Ждём картинки и клипы партии 1.**
 - Решение 27.12: **мультяшный мир без людей + золотой фонарь-проводник без лица**. Людей, лиц, рук и животных не рисуем — пользователь решил подстраховаться на ахират.
 - Длина лонга ≈ 10:51 вместе с заставкой, чтобы YouTube мог ставить рекламу в середине (её можно включить у роликов от 8 минут). Пауза под рекламу ≈ 5:20, после третьей ошибки.
-- Крючок (40,6 с) уже озвучен: 525 токенов Lumean. Новой озвучки ≈ 7 140 символов ≈ 7 150 токенов, только после согласия пользователя.
+- Крючок (40,6 с) уже озвучен: 525 токенов Lumean. Остальная часть: 7 559 озвучиваемых символов (с «paix et salut sur lui» и «qu'Allah l'agrée»), бесплатная проверка цены — 6 543 токена, заказ `01a2b71e-0acd-7964-94e6-7ec1fa70902a`.
+- Правки «по шариату» 27.12: после имён сподвижников (Саубан, Абу Хурайра, Абу Бакр) добавлено «qu'Allah l'agrée» — «да будет доволен им Аллах»; вместо «Он ﷺ» везде «Пророк ﷺ»; арабский текст дуа голос ИИ не читает — он только на экране, голос говорит «Apprends-la en arabe : elle est écrite à l'écran» — «Выучи его по-арабски: оно написано на экране» и читает смысл по-французски.
 - Картинки и клипы пользователь делает сам через роутер по `ep03-prompty-fonar.md`: партия 1 — 6 сцен крючка без человека + обложка, партия 2 — 36 сцен лонга. Сборка под голос — бесплатно кодом (`render_cartoon/`).
 
 История решений:
@@ -46,7 +47,7 @@
 | Что | Сколько | Чем платим |
 |---|---|---|
 | Озвучка крючка | 525 токенов — **уже сделано** | подписка Lumean |
-| Озвучка остального лонга | ≈ 7 150 токенов (≈ 7 140 символов) | подписка Lumean — без доплат; запуск только после «да» |
+| Озвучка остального лонга | 6 543 токена (7 559 символов) — **заказано 27.12** | подписка Lumean — без доплат |
 | 6 фраз-крючков для шортсов/тиктоков | ≈ 500 токенов | подписка Lumean |
 | 43 картинки и клипа (6 + обложка + 36) | — | пользователь, через свой роутер |
 | Сборка, плашки, субтитры, штампы, звуки | — | **бесплатно** (код) |
@@ -70,6 +71,13 @@
 
 Формат каждого бита: озвучка по-французски и по-русски; 🎬 — сцена (картинка и клип из `ep03-prompty-fonar.md`); 🔤 — плашки сверху, их рисует код; 🔖 — штамп источника.
 Таймкоды примерные (≈ 12,9 символа в секунду, как в крючке), точные будут после озвучки. Биты с пометкой 🆕 добавлены 27.12, чтобы ролик был ≈ 10 минут.
+
+Адаб в тексте и озвучке:
+- ﷺ в озвучке читается как «paix et salut sur lui»;
+- после имён сподвижников — «qu'Allah l'agrée» (да будет доволен им Аллах);
+- Коран — только французский перевод смысла, на экране пометка «traduction du sens»;
+- арабский текст дуа голос ИИ не читает — только на экране;
+- музыки нет; людей, лиц, рук и животных в кадре нет.
 
 ### 0:00 — Крючок · ✅ озвучен и собран (40,6 с)
 
@@ -184,8 +192,8 @@
 - 🔤 « QUI EST LE FAILLI ? » (Кто банкрот?)
 
 **Б3.**
-- 🇫🇷 Il ﷺ a dit : « Le failli de ma communauté, c'est celui qui viendra le Jour de la Résurrection avec des prières, des jeûnes et de la zakat. Mais il aura insulté celui-ci, calomnié celui-là, mangé les biens de l'un, versé le sang de l'autre et frappé un autre. Alors on donnera à chacun d'eux de ses bonnes actions. Et si ses bonnes actions s'épuisent avant que tout soit réglé, on prendra de leurs péchés pour les jeter sur lui, puis il sera jeté dans le Feu. » Rapporté par Muslim.
-- 🇷🇺 Он ﷺ сказал: «Банкрот из моей общины — тот, кто придёт в День воскресения с молитвами, постами и закятом. Но он оскорбил одного, оклеветал другого, присвоил имущество третьего, пролил кровь четвёртого и ударил пятого. И каждому из них отдадут из его благих дел. А если его благие дела закончатся раньше, чем он расплатится, возьмут из их грехов и возложат на него, а затем он будет брошен в Огонь». Передал Муслим.
+- 🇫🇷 Le Prophète ﷺ a dit alors : « Le failli de ma communauté, c'est celui qui viendra le Jour de la Résurrection avec des prières, des jeûnes et de la zakat. Mais il aura insulté celui-ci, calomnié celui-là, mangé les biens de l'un, versé le sang de l'autre et frappé un autre. Alors on donnera à chacun d'eux de ses bonnes actions. Et si ses bonnes actions s'épuisent avant que tout soit réglé, on prendra de leurs péchés pour les jeter sur lui, puis il sera jeté dans le Feu. » Rapporté par Muslim.
+- 🇷🇺 Тогда Пророк ﷺ сказал: «Банкрот из моей общины — тот, кто придёт в День воскресения с молитвами, постами и закятом. Но он оскорбил одного, оклеветал другого, присвоил имущество третьего, пролил кровь четвёртого и ударил пятого. И каждому из них отдадут из его благих дел. А если его благие дела закончатся раньше, чем он расплатится, возьмут из их грехов и возложат на него, а затем он будет брошен в Огонь». Передал Муслим.
 - 🎬 scene-21 — сундук с кубиками и пять лучей к пяти пустым ящикам — по ним уходят кубики → scene-22 — пустой сундук проваливается в красное свечение, в него падают тёмные кубики
 - 🔤 « INSULTE » (Оскорбление) · « CALOMNIE » (Клевета) · « BIENS » (Имущество) · « SANG » (Кровь) · « COUP » (Удар)
 - 🔖 « Sahih Muslim · n°2581 » — Сахих Муслим · № 2581
@@ -205,7 +213,7 @@
 
 **Перебивка (2 с).** Короткий кусок scene-04 (гора теряет кусок) + ряд из шести плиток, плитка этой ошибки краснеет (рисует код).
 
-### 5:13 — Пауза — место для рекламы в середине
+### 5:14 — Пауза — место для рекламы в середине
 
 **Б1 🆕.**
 - 🇫🇷 Trois erreurs déjà. Et les trois suivantes sont encore plus discrètes… surtout la dernière. Si ce rappel te fait du bien, abonne-toi pour ne pas rater la suite. On continue.
@@ -214,7 +222,7 @@
 - 🔤 « 3 / 6 » (3 из 6) · « LA SUITE ? » (Что дальше?)
 - ⏸ После этой фразы — короткое затемнение 1 с. Здесь в YouTube Studio ставится реклама в середине ролика.
 
-### 5:28 — Ошибка 4/6 — пропускать намаз аср
+### 5:29 — Ошибка 4/6 — пропускать намаз аср
 
 **Б1.**
 - 🇫🇷 Erreur numéro quatre : laisser passer la prière du 'Asr.
@@ -229,8 +237,8 @@
 - 🔖 « Sahih Al-Boukhari · n°553 » — Сахих аль-Бухари · № 553
 
 **Б3 🆕.**
-- 🇫🇷 Et il ﷺ a dit aussi : « Celui qui rate la prière du 'Asr, c'est comme s'il avait perdu sa famille et ses biens. » Rapporté par Al-Boukhari et Muslim.
-- 🇷🇺 И ещё он ﷺ сказал: «Тот, кто упустил намаз аср, словно потерял свою семью и имущество». Передали аль-Бухари и Муслим.
+- 🇫🇷 Et le Prophète ﷺ a dit aussi : « Celui qui rate la prière du 'Asr, c'est comme s'il avait perdu sa famille et ses biens. » Rapporté par Al-Boukhari et Muslim.
+- 🇷🇺 И ещё Пророк ﷺ сказал: «Тот, кто упустил намаз аср, словно потерял свою семью и имущество». Передали аль-Бухари и Муслим.
 - 🎬 scene-27 — настенные часы показывают вечер, рядом тревожно мигает фонарь
 - 🔤 « SA FAMILLE ET SES BIENS » (Семью и имущество)
 - 🔖 « Al-Boukhari n°552 · Muslim n°626 » — Аль-Бухари № 552 · Муслим № 626
@@ -249,7 +257,7 @@
 
 **Перебивка (2 с).** Короткий кусок scene-04 (гора теряет кусок) + ряд из шести плиток, плитка этой ошибки краснеет (рисует код).
 
-### 6:15 — Ошибка 5/6 — решать за Аллаха, кого Он не простит
+### 6:17 — Ошибка 5/6 — решать за Аллаха, кого Он не простит
 
 **Б1.**
 - 🇫🇷 Erreur numéro cinq : décider à la place d'Allah.
@@ -265,8 +273,8 @@
 - 🔖 « Sahih Muslim · n°2621 » — Сахих Муслим · № 2621
 
 **Б3 🆕.**
-- 🇫🇷 Dans une version rapportée par Abou Dawoud, Abou Hourayra a dit à propos de cet homme : « Il a prononcé une parole qui a ruiné sa vie d'ici-bas et son au-delà. »
-- 🇷🇺 В версии, которую передал Абу Дауд, Абу Хурайра сказал об этом человеке: «Он произнёс слово, которое погубило и его земную жизнь, и его вечную».
+- 🇫🇷 Dans une version rapportée par Abou Dawoud, Abou Hourayra, qu'Allah l'agrée, a dit à propos de cet homme : « Il a prononcé une parole qui a ruiné sa vie d'ici-bas et son au-delà. »
+- 🇷🇺 В версии, которую передал Абу Дауд, Абу Хурайра, да будет доволен им Аллах, сказал об этом человеке: «Он произнёс слово, которое погубило и его земную жизнь, и его вечную».
 - 🎬 scene-33 — одна красная искра падает на золотую горку — и та рассыпается («одно слово»)
 - 🔤 « UNE SEULE PAROLE » (Одно-единственное слово)
 - 🔖 « Abou Dawoud · n°4901 · authentifié par al-Albânî » — Абу Дауд · № 4901 · достоверность подтвердил аль-Албани
@@ -285,7 +293,7 @@
 
 **Перебивка (2 с).** Короткий кусок scene-04 (гора теряет кусок) + ряд из шести плиток, плитка этой ошибки краснеет (рисует код).
 
-### 7:12 — Ошибка 6/6 — грехи наедине
+### 7:16 — Ошибка 6/6 — грехи наедине
 
 **Б1.**
 - 🇫🇷 Et l'erreur numéro six : celle que beaucoup commettent sans même s'en rendre compte. Tu te souviens des montagnes du début ?
@@ -301,8 +309,8 @@
 - 🔖 « Sunan Ibn Mâja · n°4245 » — Сунан Ибн Маджи · № 4245
 
 **Б3.**
-- 🇫🇷 Thawban a demandé : « Ô Messager d'Allah, décris-les-nous, pour que nous ne soyons pas parmi eux sans le savoir. » Il ﷺ a répondu : « Ce sont vos frères, de votre peuple. Ils prient la nuit comme vous priez. Mais ce sont des gens qui, lorsqu'ils se retrouvent seuls face aux interdits d'Allah, les transgressent. » Rapporté par Ibn Maja, authentifié par Al-Albani.
-- 🇷🇺 Саубан спросил: «О Посланник Аллаха, опиши их нам, чтобы мы не оказались среди них, сами того не зная». Он ﷺ ответил: «Это ваши братья, из вашего народа. Они молятся ночью, как молитесь вы. Но это люди, которые, оставшись наедине с запретами Аллаха, нарушают их». Передал Ибн Маджа, достоверность подтвердил аль-Албани.
+- 🇫🇷 Thawban, qu'Allah l'agrée, a demandé : « Ô Messager d'Allah, décris-les-nous, pour que nous ne soyons pas parmi eux sans le savoir. » Le Prophète ﷺ a répondu : « Ce sont vos frères, de votre peuple. Ils prient la nuit comme vous priez. Mais ce sont des gens qui, lorsqu'ils se retrouvent seuls face aux interdits d'Allah, les transgressent. » Rapporté par Ibn Maja, authentifié par Al-Albani.
+- 🇷🇺 Саубан, да будет доволен им Аллах, спросил: «О Посланник Аллаха, опиши их нам, чтобы мы не оказались среди них, сами того не зная». Пророк ﷺ ответил: «Это ваши братья, из вашего народа. Они молятся ночью, как молитесь вы. Но это люди, которые, оставшись наедине с запретами Аллаха, нарушают их». Передал Ибн Маджа, достоверность подтвердил аль-Албани.
 - 🎬 scene-35 — ошибка 6: ночь, полумесяц, двор мечети с пустыми светящимися ковриками → scene-36 — тёмный коридор, закрытая дверь, из-под неё холодный синий свет экрана
 - 🔤 « DÉCRIS-LES-NOUS » (Опиши их нам) · « ILS PRIENT LA NUIT » (Они молятся ночью) · « SEULS » (Наедине)
 - 🔖 « sahih · al-Albânî » — Достоверный · аль-Албани
@@ -321,7 +329,7 @@
 
 **Перебивка (2 с).** Короткий кусок scene-04 (гора теряет кусок) + ряд из шести плиток, плитка этой ошибки краснеет (рисует код).
 
-### 8:26 — Повторение шести ошибок
+### 8:32 — Повторение шести ошибок
 
 **Б1 🆕.**
 - 🇫🇷 Récapitulons. Un : agir pour être vu. Deux : rappeler ce qu'on a donné. Trois : la langue et l'injustice envers les gens. Quatre : délaisser le 'Asr. Cinq : juger à la place d'Allah. Six : les péchés commis en secret.
@@ -329,7 +337,7 @@
 - 🎬 scene-38 — повторение: шесть светящихся плиток в ряд, фонарь пролетает над каждой
 - 🔤 « 1 · POUR ÊTRE VU » (1 · напоказ) · « 2 · RAPPELER SES DONS » (2 · попрекать дарами) · « 3 · LA LANGUE » (3 · язык) · « 4 · LE 'ASR » (4 · аср) · « 5 · JUGER » (5 · судить) · « 6 · EN SECRET » (6 · тайные грехи)
 
-### 8:44 — Лекарство · гора снова растёт
+### 8:49 — Лекарство · гора снова растёт
 
 **Б1.**
 - 🇫🇷 Alors, est-ce que tout est perdu ? Non. Écoute bien le remède.
@@ -368,16 +376,16 @@
 - 🔤 « 3 · REVIENS VERS ALLAH » (3 · вернись к Аллаху)
 - 🔖 « Coran · Az-Zumar · 39:53 » — Коран · «Толпы» · 39:53
 
-### 9:46 — Дуа против скрытого ширка
+### 9:51 — Дуа против скрытого ширка
 
 **Б1.**
-- 🇫🇷 Et chaque jour, dis cette invocation que le Prophète ﷺ a enseignée à Abou Bakr contre le shirk caché, celui qui se glisse plus discrètement que les pas d'une fourmi : Allâhumma innî a'ûdhu bika an ushrika bika wa anâ a'lam, wa astaghfiruka limâ lâ a'lam. « Ô Allah, je cherche refuge auprès de Toi contre le fait de T'associer quoi que ce soit en le sachant, et je Te demande pardon pour ce que je ne sais pas. »
-- 🇷🇺 И каждый день говори это дуа, которому Пророк ﷺ научил Абу Бакра против скрытого ширка — того, что подкрадывается тише шагов муравья: Аллахумма инни а'узу бика ан ушрика бика ва ана а'лям, ва астагфирука лима ля а'лям. «О Аллах, я прибегаю к Тебе от того, чтобы сознательно придавать Тебе сотоварищей, и прошу у Тебя прощения за то, чего я не знаю».
+- 🇫🇷 Et chaque jour, dis cette invocation que le Prophète ﷺ a enseignée à Abou Bakr, qu'Allah l'agrée, contre le shirk caché, celui qui se glisse plus discrètement que les pas d'une fourmi. Apprends-la en arabe : elle est écrite à l'écran. Son sens : « Ô Allah, je cherche refuge auprès de Toi contre le fait de T'associer quoi que ce soit en le sachant, et je Te demande pardon pour ce que je ne sais pas. »
+- 🇷🇺 И каждый день говори это дуа, которому Пророк ﷺ научил Абу Бакра, да будет доволен им Аллах, против скрытого ширка — того, что подкрадывается тише шагов муравья. Выучи его по-арабски: оно написано на экране. Его смысл: «О Аллах, я прибегаю к Тебе от того, чтобы сознательно придавать Тебе сотоварищей, и прошу у Тебя прощения за то, чего я не знаю».
 - 🎬 scene-43 — рассвет над куполами и минаретами мечети — фон для дуа и концовки
 - 🔖 « Al-Adab al-Mufrad · n°716 · sahih » — Аль-Адаб аль-Муфрад · № 716 · сахих
-- 🃏 Карточка дуа рисуется кодом: арабский текст اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ, транскрипция и французский перевод; строки загораются по мере чтения.
+- 🃏 Карточка дуа рисуется кодом: арабский текст اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ, транскрипция Allâhumma innî a'ûdhu bika an ushrika bika wa anâ a'lam, wa astaghfiruka limâ lâ a'lam и французский перевод. Арабские слова дуа голос ИИ не читает, чтобы не исказить произношение: они только на экране.
 
-### 10:18 — Призыв и концовка
+### 10:23 — Призыв и концовка
 
 **Б1.**
 - 🇫🇷 Laquelle de ces six erreurs vas-tu surveiller en premier ? Écris son numéro en commentaire.
@@ -391,7 +399,7 @@
 - 🎬 scene-06 — библиотека, фонарь слева, дугой появляются 7 золотых карточек с иконками (отсылка к серии 2)
 - 🔤 « PARTAGE-LA » (Поделись) · « UNE SCIENCE UTILE » (Полезное знание)
 
-### 10:36 — Заставка (15 с)
+### 10:41 — Заставка (15 с)
 
 - Фон scene-43 (рассвет над мечетью), фонарь. Название канала « Laisse une trace », кнопка « S'abonner » — 🇷🇺 «Подписаться».
 - Места под конечные заставки YouTube: серия 2 и следующее видео.

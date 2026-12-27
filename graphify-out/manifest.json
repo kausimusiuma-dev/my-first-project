@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "videos/ep03-erreurs-effacent.md": {
-    "mtime": 1798368206.9736023,
-    "seen": 1798368227.1619222,
-    "ast_hash": "e3b8835b9e534f07b0ad0413bdda6226",
+    "mtime": 1798368541.3602166,
+    "seen": 1798368545.0063238,
+    "ast_hash": "95d64239a317aa350fe284f2f31da8eb",
     "semantic_hash": ""
   },
   "videos/render3d/README.md": {
@@ -108,9 +108,9 @@
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep03_long_script.json": {
-    "mtime": 1798368206.9709425,
-    "seen": 1798368227.161908,
-    "ast_hash": "337c541de975ddea5f2c95f90b389476",
+    "mtime": 1798368467.3171365,
+    "seen": 1798368545.0062997,
+    "ast_hash": "944d46dac6a2aa4b86b23109d47b9e9e",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep03_scenes.py": {
@@ -129,6 +129,12 @@
     "mtime": 1798368159.1844804,
     "seen": 1798368227.1619234,
     "ast_hash": "aefcb81e1837b41d95c5d2d67cbfd2cf",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/script_md.py": {
+    "mtime": 1798368479.6668265,
+    "seen": 1798368545.006311,
+    "ast_hash": "3c9b5fff9951e94b19534e0ad99073d1",
     "semantic_hash": ""
   }
 }
