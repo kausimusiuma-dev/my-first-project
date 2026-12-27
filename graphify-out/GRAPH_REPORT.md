@@ -1,7 +1,7 @@
 # Graph Report - my-first-project  (2026-12-27)
 
 ## Corpus Check
-- 27 files · ~77,538 words
+- 27 files · ~77,665 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c52e6d48`
+- Built from commit: `0fd64157`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -49,16 +49,16 @@
 10. `smooth()` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `decode()` --calls--> `subprocess`  [EXTRACTED]
-  videos/render_cartoon/ep03_build.py →   _Bridges community 14 → community 13_
-- `long()` --calls--> `os`  [EXTRACTED]
-  videos/render_cartoon/ep03_build.py →   _Bridges community 14 → community 19_
-- `main()` --calls--> `json`  [EXTRACTED]
-  videos/render_cartoon/script_md.py →   _Bridges community 2 → community 14_
+- `init()` --calls--> `json`  [EXTRACTED]
+  videos/render_cartoon/cartoon.py →   _Bridges community 13 → community 14_
 - `init()` --calls--> `os`  [EXTRACTED]
   videos/render_cartoon/cartoon.py →   _Bridges community 13 → community 19_
 - `init()` --calls--> `caption_groups_meaning()`  [EXTRACTED]
   videos/render_cartoon/cartoon.py → videos/render_cartoon/cartoon.py  _Bridges community 13 → community 17_
+- `long()` --calls--> `os`  [EXTRACTED]
+  videos/render_cartoon/ep03_build.py →   _Bridges community 14 → community 19_
+- `main()` --calls--> `json`  [EXTRACTED]
+  videos/render_cartoon/script_md.py →   _Bridges community 2 → community 14_
 
 ## Import Cycles
 - None detected.

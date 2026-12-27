@@ -25,3 +25,5 @@ python3 thumb.py cover.png obloshka.jpg "POUSSIÈRE ?" "6 ERREURS"
 - `ep03_build.py hook SPEC.json CUES.json` — спека крючка из плана картинок (стыки посередине пауз, движение камеры чередуется).
 - `lgen.py OUTDIR ID PROMPT.txt [--ref REF.png]` — одна картинка через Lumean AI (`/v1/images/generations` или `/v1/images/edits` с образцом), GPT Image 2.6, 16:9.
 - `prep.py SRC DST [ID…]` — обрезает тёмные полосы, если модель их нарисовала, и приводит картинку к 1920×1080.
+- `ep03_build.py long OUTDIR HOOK.mp3 LONG.mp3` — весь лонг серии 3 (10:07,8): привязывает каждый бит сценария к озвучке, вставляет паузы 1 с после штампов, перебивки 3 с с рядом из шести плиток, затемнение 1 с под рекламу и заставку 20 с; пишет `spec.json`, `cues.json`, `words_video.json`, `voice.wav`, `dua_card.png`. Дальше: `cartoon.py spec.json FINAL_DIR words_video.json video.mp4`, `sfx.py cues.json sfx.wav 607.84`, смешать и выровнять громкость двумя проходами loudnorm до −14 LUFS.
+- В спеке `cartoon.py` теперь есть `stamps` (несколько штампов) и `overlays`: `tiles` (ряд плиток, плитка `turn` краснеет в момент `at`), `card` (картинка-карточка поверх кадра), `black` (затемнение).
