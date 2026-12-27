@@ -29,6 +29,7 @@ MOVES = [
 SPECIAL = {  # картинки, где важна точка: на неё и наезжаем
     'P07': dict(zoom=[1.0, 1.18], focus=[[0.5, 0.5], [0.8, 0.5]]),
     'P08': dict(zoom=[1.0, 1.12], focus=[[0.5, 0.5], [0.7, 0.5]]),
+    'P101': dict(zoom=[1.0, 1.03], focus=[0.5, 0.5]),  # пергамент: дуа пишется на нём, камера почти стоит
 }
 
 
@@ -153,22 +154,23 @@ def sentence_end(words, k, k1):
 
 
 def make_dua_card(path):
-    from PIL import Image, ImageDraw, ImageFont, ImageFilter
-    W, H = 1500, 360
-    img = Image.new('RGBA', (W + 80, H + 80), (0, 0, 0, 0))
-    sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle((40, 52, 40 + W, 52 + H), radius=40, fill=(0, 0, 0, 150))
-    img = Image.alpha_composite(img, sh.filter(ImageFilter.GaussianBlur(16)))
+    """Дуа «чернилами» на пустом пергаменте P101: арабский текст и транскрипция (голос их не читает)."""
+    from PIL import Image, ImageDraw, ImageFont
+    W, H = 1340, 600
+    img = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle((40, 40, 40 + W, 40 + H), radius=40, fill=(12, 16, 34, 222), outline=(232, 186, 82, 255), width=4)
-    d.rounded_rectangle((56, 56, 24 + W, 24 + H), radius=30, outline=(232, 186, 82, 110), width=2)
-    fa = ImageFont.truetype('/usr/share/fonts/opentype/fonts-hosny-amiri/Amiri-Bold.ttf', 62,
+    ink, ink2 = (74, 42, 14, 255), (112, 72, 30, 255)
+    fa = ImageFont.truetype('/usr/share/fonts/opentype/fonts-hosny-amiri/Amiri-Bold.ttf', 78,
                             layout_engine=ImageFont.Layout.RAQM)
     l1, l2 = DUA_AR.split('، ')
-    d.text((40 + W / 2, 150), l1 + '،', font=fa, fill=(255, 214, 110), anchor='mm', direction='rtl')
-    d.text((40 + W / 2, 250), l2, font=fa, fill=(255, 214, 110), anchor='mm', direction='rtl')
-    ft = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-SemiBoldItalic.otf', 30)
-    d.text((40 + W / 2, 340), DUA_TR, font=ft, fill=(236, 236, 240), anchor='mm')
+    d.text((W / 2, 150), l1 + '،', font=fa, fill=ink, anchor='mm', direction='rtl')
+    d.text((W / 2, 290), l2, font=fa, fill=ink, anchor='mm', direction='rtl')
+    d.line((W / 2 - 260, 395, W / 2 + 260, 395), fill=(176, 128, 52, 255), width=3)
+    d.ellipse((W / 2 - 8, 387, W / 2 + 8, 403), fill=(176, 128, 52, 255))
+    ft = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-SemiBoldItalic.otf', 34)
+    t1, t2 = DUA_TR.split(', ')
+    d.text((W / 2, 455), t1 + ',', font=ft, fill=ink2, anchor='mm')
+    d.text((W / 2, 505), t2, font=ft, fill=ink2, anchor='mm')
     img.save(path)
 
 
@@ -315,7 +317,7 @@ def long(outdir, hook_mp3, long_mp3):
     dua = next(bt for bt in beats if bt['part'] == 'doua')
     k = next(q for q in range(dua['w0'], dua['w1']) if norm(words[q][0]).startswith('apprends'))
     c0, c1 = V(words[k][1]) - 0.2, V(words[dua['w1'] - 1][2]) + 0.8
-    overlays.append(dict(type='card', img=card, t=[round(c0, 2), round(c1, 2)], center=[960, 470]))
+    overlays.append(dict(type='card', img=card, t=[round(c0, 2), round(c1, 2)], center=[957, 521]))
     cues.append(dict(t=round(c0, 2), type='chime', g=0.35))
     for st in stamps:  # штамп дуа уходит до карточки
         if st['t'][0] < c0 < st['t'][1]:
@@ -325,7 +327,7 @@ def long(outdir, hook_mp3, long_mp3):
     pills.append(dict(t=[round(end_start + 0.5, 2), round(total - 0.4, 2)], text='LAISSE UNE TRACE', x=960, anchor='C',
                       y=70, size=84, style='g'))
     pills.append(dict(t=[round(end_start + 1.2, 2), round(total - 0.4, 2)], text="S'ABONNER", x=960, anchor='C',
-                      y=196, size=58, style='r'))
+                      y=236, size=58, style='r'))
     cues += [dict(t=round(end_start + 0.5, 2), type='chime', g=0.4), dict(t=round(end_start + 1.2, 2), type='pop', g=0.35)]
 
     # звуки крючка и стыков картинок

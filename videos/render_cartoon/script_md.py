@@ -79,15 +79,15 @@ def build(d, desc, pics=None):
             t = 40.6
         if p['id'].startswith('e'):
             sec = int(v['transition_after_error']) if v else 2
-            out.append(f'**Перебивка ({sec} с).** Короткий кусок scene-04 (гора теряет кусок) + ряд из шести плиток, '
-                       'плитка этой ошибки краснеет (рисует код).\n')
+            out.append(f'**Перебивка ({sec} с).** Картинка P02 (золотые горы рассыпаются) + ряд из шести плиток с номерами 1–6: '
+                       'плитки прошлых ошибок уже красные, плитка этой ошибки краснеет и трескается (рисует код, звук удара).\n')
             t += tr if not v else 0
         if p['id'] == 'pause' and not v:
             t += 1.0
     card = v['end_card'] if v else d.get('end_card_sec', 15)
     out.append(f"### {tc(t)} — Заставка ({int(card)} с)\n")
-    out.append("- Фон scene-43 (рассвет над мечетью), фонарь. Название канала « Laisse une trace », "
-               "кнопка « S'abonner » — 🇷🇺 «Подписаться».")
+    out.append("- Фон P104 (рассвет над мечетью). Плашки: « LAISSE UNE TRACE » — 🇷🇺 «Оставь след» (название канала), "
+               "« S'ABONNER » — 🇷🇺 «Подписаться».")
     out.append('- Места под конечные заставки YouTube: серия 2 и следующее видео.\n')
     t += card
     return '\n'.join(out), tc(t)
