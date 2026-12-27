@@ -375,7 +375,7 @@ WEAK = {'et', 'mais', 'qui', 'que', "qu'il", "qu'Il", 'pour', 'parce', 'car', 'a
         'dans', 'devant', 'avant', 'après', 'contre', 'comme', 'à', 'au', 'aux', 'de', 'des', 'du', 'en', 'sur', 'vers'}
 
 
-def caption_groups_meaning(words, maxw=7):
+def caption_groups_meaning(words, maxw=7, maxc=None):
     """Субтитры по смыслу: целая фраза до знака препинания, без разрывов внутри
     «paix et salut sur lui», длинную фразу делим перед союзом."""
     ws = []
@@ -416,14 +416,26 @@ def caption_groups_meaning(words, maxw=7):
         clauses.append(cur)
 
     # 2) длинную фразу делим пополам по смыслу: перед союзом или предлогом ближе к середине
+    def chars(g):
+        return len(' '.join(x[0] for x in g))
+
     def split(g):
-        if size(g) <= maxw + 2 or len(g) < 6:
+        too_long = maxc and chars(g) > maxc and len(g) >= 2  # узкий кадр: делим и по ширине
+        if not too_long and (size(g) <= maxw + 2 or len(g) < 6):
             return [g]
         mid = len(g) / 2
         prep = {'à', 'de', 'des', 'du', 'au', 'aux', 'en', 'sur', 'vers', 'dans', 'le', 'la', 'les', 'un', 'une'}
         cands = [q for q in range(3, len(g) - 2)
                  if (g[q][0].lower() in WEAK or is_soft(g[q - 1])) and g[q - 1][0].lower() not in prep]
+        if too_long:  # по ширине: строка не кончается служебным словом, лучше рвать на запятой
+            glue = prep | {'ne', 'il', 'elle', 'je', 'tu', 'qui', 'que', 'et', 'sa', 'son', 'ses', 'ma', 'mon', 'tes',
+                           'ton', 'ta', 'ce', 'cet', 'cette', 'à', 'pas', 'plus'}
+            ok = [q for q in range(1, len(g)) if g[q - 1][0].lower().strip('«» ') not in glue]
+            q = min(ok or range(1, len(g)), key=lambda q: abs(chars(g[:q]) - chars(g[q:])) / 8
+                    - (1.5 if is_soft(g[q - 1]) else 0) - (1.0 if g[q][0].lower() in WEAK else 0))
+            return split(g[:q]) + split(g[q:])
         q = min(cands, key=lambda q: abs(q - mid)) if cands else int(round(mid))
+        q = min(max(q, 1), len(g) - 1)
         return split(g[:q]) + split(g[q:])
 
     groups = [p for c in clauses for p in split(c)]
@@ -529,7 +541,7 @@ def init(spec_path, frames, words_path):
         off = cs.get('voice_offset', t0)
         wl = [[w, a - off, b - off] for w, a, b in wl if a >= t0 - 0.01 and b <= t1 + 0.01]
     if cs.get('mode') == 'meaning':
-        G['groups'] = caption_groups_meaning(wl, cs.get('max_words', 7))
+        G['groups'] = caption_groups_meaning(wl, cs.get('max_words', 7), cs.get('max_chars'))
     else:
         G['groups'] = caption_groups(wl, cs.get('max_words', 5))
     G['pills'] = pill_layout()
@@ -556,28 +568,32 @@ def seg_worker(args):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('spec'); ap.add_argument('frames'); ap.add_argument('words'); ap.add_argument('out')
+    ap.add_argument('spec'); ap.add_argument('frames_dir'); ap.add_argument('words'); ap.add_argument('out')
     ap.add_argument('--stills'); ap.add_argument('--workers', type=int, default=4)
+    ap.add_argument('--frames', help='только кадры A:B (номера), чтобы заменить кусок готового ролика')
     a = ap.parse_args()
     if a.stills:
-        init(a.spec, a.frames, a.words)
+        init(a.spec, a.frames_dir, a.words)
         os.makedirs(a.out, exist_ok=True)
         for t in a.stills.split(','):
             frame(float(t)).save(os.path.join(a.out, 'still_%06.2f.jpg' % float(t)), quality=88)
         return
     sp = json.load(open(a.spec)); fps = sp.get('fps', 30)
     N = int(round(sp['total'] * fps))
-    step = math.ceil(N / a.workers)
+    F0, F1 = 0, N
+    if a.frames:
+        F0, F1 = (int(x) for x in a.frames.split(':'))
+    step = math.ceil((F1 - F0) / a.workers)
     tmp = a.out + '.parts'; os.makedirs(tmp, exist_ok=True)
-    jobs = [(a.spec, a.frames, a.words, os.path.join(tmp, 'p%02d.mp4' % k), k * step, min(N, (k + 1) * step))
-            for k in range(a.workers)]
+    jobs = [(a.spec, a.frames_dir, a.words, os.path.join(tmp, 'p%02d.mp4' % k), F0 + k * step, min(F1, F0 + (k + 1) * step))
+            for k in range(a.workers) if F0 + k * step < F1]
     with Pool(a.workers) as pool:
         parts = pool.map(seg_worker, jobs)
     lst = os.path.join(tmp, 'list.txt')
     with open(lst, 'w') as fh:
         fh.writelines("file '%s'\n" % os.path.abspath(x) for x in parts)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', a.out], check=True)
-    print('video', a.out, N, 'frames')
+    print('video', a.out, F1 - F0, 'frames')
 
 
 if __name__ == '__main__':

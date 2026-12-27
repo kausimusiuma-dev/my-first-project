@@ -216,8 +216,10 @@ P = [
     ('P97', 'Allah pardonne tous', 'восход, золотая гора из кубиков снова растёт',
      "a desert at sunrise, a golden mountain of glowing cubes growing again from its base, new cubes flying in and stacking up, sun rays"),
     # ---------- дуа ----------
-    ('P98', 'Et chaque jour,', 'деревянные чётки на резном столике у окна на рассвете',
-     "a string of wooden prayer beads on a carved table by an arched window at dawn, soft light"),
+    ('P98', 'Et chaque jour,', 'рассвет нового дня: солнце встаёт над куполами и минаретами за открытым арочным окном, на подоконнике мягко светится фонарь',
+     'the first light of a new day: the sun rising over a peaceful city of domes and minarets, seen through an open arched window '
+     'with carved wooden shutters in a quiet empty room; ' + LANTERN + ' glows softly on the stone windowsill, '
+     'warm golden rays fill the room, calm and hopeful'),
     ('P99', 'a enseignée à Abou', 'старая улица Медины на рассвете с пальмами, тихо и пусто',
      "an old street of white clay houses with palm trees at dawn, quiet and empty, soft golden light"),
     ('P100', 'celui qui se glisse', 'гладкий чёрный камень ночью, по нему едва заметная цепочка крошечных точек',

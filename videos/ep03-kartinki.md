@@ -801,12 +801,12 @@ a path leading to a tall open door of light standing in a field at sunrise 3D an
 a desert at sunrise, a golden mountain of glowing cubes growing again from its base, new cubes flying in and stacking up, sun rays 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Full-bleed picture that fills the whole frame edge to edge: no borders, no black bars, no letterbox. Keep the main subject in the middle, away from the very top and bottom edges.
 ```
 
-### P98 · 8:30.4–8:34.9 — деревянные чётки на резном столике у окна на рассвете
+### P98 · 8:30.4–8:34.9 — рассвет нового дня: солнце встаёт над куполами и минаретами за открытым арочным окном, на подоконнике мягко светится фонарь
 
 Фраза: « Et chaque jour, dis cette invocation que le Prophète, paix et salut sur lui, »
 
 ```
-a string of wooden prayer beads on a carved table by an arched window at dawn, soft light 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Full-bleed picture that fills the whole frame edge to edge: no borders, no black bars, no letterbox. Keep the main subject in the middle, away from the very top and bottom edges.
+the first light of a new day: the sun rising over a peaceful city of domes and minarets, seen through an open arched window with carved wooden shutters in a quiet empty room; a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) glows softly on the stone windowsill, warm golden rays fill the room, calm and hopeful 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail, 16:9 widescreen. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Full-bleed picture that fills the whole frame edge to edge: no borders, no black bars, no letterbox. Keep the main subject in the middle, away from the very top and bottom edges.
 ```
 
 ### P99 · 8:35.1–8:39.7 — старая улица Медины на рассвете с пальмами, тихо и пусто
