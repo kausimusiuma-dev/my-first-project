@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Обложка: картинка 1920x1080 + крупный текст с трещиной + плашка.
 
-usage: thumb.py IN.png OUT.jpg "POUSSIÈRE ?" ["6 ERREURS"]
+usage: thumb.py IN.png OUT.jpg "POUSSIÈRE ?" ["6 ERREURS"] ["СТРОКА НАД КРУПНЫМ ТЕКСТОМ"]
 """
 import random, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
@@ -23,13 +23,15 @@ def gold_fill(size):
 
 def main():
     src, out, text = sys.argv[1], sys.argv[2], sys.argv[3]
-    pill = sys.argv[4] if len(sys.argv) > 4 else None
+    pill = sys.argv[4] if len(sys.argv) > 4 and sys.argv[4] else None
+    line = sys.argv[5] if len(sys.argv) > 5 else None
     img = Image.open(src).convert('RGB').resize((1920, 1080))
     W, H = img.size
     # тёмная подложка снизу, чтобы текст читался поверх золотых кубиков
     grad = Image.new('L', (1, H), 0); p = grad.load()
     for y in range(H):
-        u = max(0, (y - 640) / (H - 640)); p[0, y] = int(200 * u ** 1.6)
+        top = 520 if line else 640
+        u = max(0, (y - top) / (H - top)); p[0, y] = int(205 * u ** 1.5)
     shade = Image.new('RGB', (W, H), (6, 10, 32))
     img = Image.composite(shade, img, grad.resize((W, H)))
 
@@ -70,6 +72,19 @@ def main():
         cx = x0 + tw + rnd.uniform(-40, 220); cy = base - size * rnd.uniform(0.1, 1.1)
         s = rnd.uniform(8, 26)
         d.rectangle((cx, cy, cx + s, cy + s), fill=(255, 205, 80, int(rnd.uniform(150, 255))), outline=(120, 70, 10, 255), width=2)
+
+    if line:
+        ls = 104
+        lf = ImageFont.truetype(INTER + 'InterDisplay-Black.otf', ls)
+        while lf.getlength(line) > W - 160:
+            ls -= 4; lf = ImageFont.truetype(INTER + 'InterDisplay-Black.otf', ls)
+        lb = base - size * 0.98 - 22
+        lm = Image.new('L', (W, H), 0)
+        ImageDraw.Draw(lm).text((W / 2, lb), line, font=lf, fill=255, anchor='ms')
+        lo = lm.filter(ImageFilter.MaxFilter(17))
+        canvas.alpha_composite(Image.merge('RGBA', [Image.new('L', (W, H), 0)] * 3 + [lo.filter(ImageFilter.GaussianBlur(14)).point(lambda v: int(v * 0.8))]))
+        canvas.alpha_composite(Image.merge('RGBA', [Image.new('L', (W, H), v) for v in (8, 14, 44)] + [lo]))
+        canvas.alpha_composite(Image.merge('RGBA', [Image.new('L', (W, H), 255)] * 3 + [lm]))
 
     if pill:
         pf = ImageFont.truetype(INTER + 'InterDisplay-Black.otf', 76)

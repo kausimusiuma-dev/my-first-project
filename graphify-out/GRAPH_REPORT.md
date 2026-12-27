@@ -1,7 +1,7 @@
 # Graph Report - my-first-project  (2026-12-27)
 
 ## Corpus Check
-- 17 files · ~25,851 words
+- 17 files · ~26,025 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `594d5d7d`
+- Built from commit: `c153b63c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -37,9 +37,9 @@
 2. `Длинное видео — сценарий` - 14 edges
 3. `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` - 12 edges
 4. `Сценарий лонга в 3D-стиле (FR + RU)` - 11 edges
-5. `init()` - 9 edges
-6. `main()` - 9 edges
-7. `Серия 3 — «6 ошибок, которые стирают твои благие дела»` - 9 edges
+5. `Серия 3 — «6 ошибок, которые стирают твои благие дела»` - 9 edges
+6. `init()` - 9 edges
+7. `main()` - 9 edges
 8. `8 Shorts + 8 TikTok` - 9 edges
 9. `Готовые тексты для загрузки Shorts и TikTok (копировать как есть)` - 9 edges
 10. `frame()` - 8 edges
