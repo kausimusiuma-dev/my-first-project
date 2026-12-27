@@ -1,0 +1,43 @@
+{
+  "W": 1920,
+  "H": 1080,
+  "fps": 30,
+  "src_fps": 30,
+  "total": 40.6,
+  "xfade": 0.5,
+  "fade_in": 0.25,
+  "fade_out": 0.45,
+  "shots": [
+    {"dir": "v1", "cut": [0, 3.3], "map": [[0, 0], [3.55, 3.55]], "zoom": [1.0, 1.06], "focus": [0.5, 0.3]},
+    {"dir": "v2", "cut": [3.3, 6.05], "map": [[3.05, 0.8], [6.3, 4.05]], "zoom": [1.0, 1.08], "focus": [0.5, 0.42]},
+    {"dir": "v3", "cut": [6.05, 9.2], "map": [[5.8, 0.5], [9.45, 4.15]], "zoom": [1.02, 1.08], "focus": [0.42, 0.45]},
+    {"dir": "v4", "cut": [9.2, 12.85], "map": [[8.95, 0.4], [13.1, 4.55]], "zoom": [1.09, 1.0], "focus": [0.5, 0.45]},
+    {"dir": "v5", "cut": [12.85, 21.2], "map": [[12.6, 0], [21.45, 4.97]], "zoom": [1.0, 1.12], "focus": [0.58, 0.5]},
+    {"dir": "v6", "cut": [21.2, 27.7], "map": [[20.95, 0], [23.0, 0.45], [26.3, 3.2], [27.95, 4.97]], "zoom": [1.0, 1.05], "focus": [0.6, 0.45]},
+    {"dir": "v7", "cut": [27.7, 36.3], "map": [[27.45, 0], [29.5, 0.42], [31.9, 2.3], [33.0, 3.15], [36.55, 4.97]], "zoom": [1.0, 1.12], "focus": [0.62, 0.52]},
+    {"dir": "v8", "cut": [36.3, 40.6], "map": [[36.05, 0.2], [40.6, 4.75]], "zoom": [1.0, 1.06], "focus": [0.62, 0.5]}
+  ],
+  "pills": [
+    {"t": [0.05, 1.38], "text": "IMAGINE…", "x": 80, "anchor": "L", "size": 64},
+    {"t": [1.45, 3.22], "text": "LE JOUR DU JUGEMENT", "x": 80, "anchor": "L", "size": 54},
+    {"t": [3.73, 5.98], "text": "TES BONNES ACTIONS", "x": 960, "anchor": "C", "size": 70, "style": "g"},
+    {"t": [6.29, 9.12], "text": "PRIÈRES", "x": 80, "anchor": "L", "size": 58},
+    {"t": [7.42, 9.12], "text": "JEÛNES", "x": "after", "size": 58},
+    {"t": [8.36, 9.12], "text": "AUMÔNES", "x": "after", "size": 58},
+    {"t": [9.29, 11.48], "text": "SOUS TES YEUX…", "x": 960, "anchor": "C", "size": 68},
+    {"t": [11.57, 12.8], "text": "POUSSIÈRE", "x": 960, "anchor": "C", "size": 92, "style": "g"},
+    {"t": [13.04, 15.12], "text": "CE N'EST PAS INVENTÉ", "x": 80, "anchor": "L", "size": 58},
+    {"t": [15.24, 21.0], "text": "LE PROPHÈTE ﷺ L'A DÉCRIT", "x": 80, "anchor": "L", "size": 58},
+    {"t": [21.43, 24.05], "text": "ÉPISODE 2", "x": 1840, "anchor": "R", "size": 66},
+    {"t": [24.15, 26.35], "text": "ELLES TRAVAILLENT POUR TOI", "x": 1840, "anchor": "R", "size": 54},
+    {"t": [26.41, 27.62], "text": "APRÈS TA MORT", "x": 1840, "anchor": "R", "size": 66, "style": "g"},
+    {"t": [27.84, 29.45], "text": "L'INVERSE", "x": 1840, "anchor": "R", "size": 70},
+    {"t": [29.56, 32.66], "text": "6 ERREURS", "x": 1840, "anchor": "R", "size": 86, "style": "g"},
+    {"t": [32.75, 34.58], "text": "LA DERNIÈRE…", "x": 1840, "anchor": "R", "size": 70, "style": "r"},
+    {"t": [34.64, 36.22], "text": "SANS LE SAVOIR", "x": 1840, "anchor": "R", "size": 64, "style": "r"},
+    {"t": [36.4, 38.96], "text": "RESTE JUSQU'AU BOUT", "x": 1080, "anchor": "C", "size": 62},
+    {"t": [39.04, 40.55], "text": "LE REMÈDE", "x": 1080, "anchor": "C", "size": 90, "style": "g"}
+  ],
+  "stamp": {"t": [15.3, 21.0], "center": [540, 470], "angle": -7, "line1": "HADITH AUTHENTIQUE", "line2": "Ibn Mâja n°4245", "line3": "authentifié par al-Albânî"},
+  "captions": {"size": 50, "max_words": 5, "baseline": 1012}
+}

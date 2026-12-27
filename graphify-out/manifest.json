@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "videos/README.md": {
-    "mtime": 1798175011.6073036,
-    "seen": 1798175016.2042353,
-    "ast_hash": "c52fc7c037ae976cbcc7b4032fa4572b",
+    "mtime": 1798366423.409301,
+    "seen": 1798366425.3645291,
+    "ast_hash": "0cf74f13a4c05bb49c5e3528e98c250d",
     "semantic_hash": ""
   },
   "videos/ep01-trois-notifications.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "videos/ep03-erreurs-effacent.md": {
-    "mtime": 1798174989.503257,
-    "seen": 1798175016.2042398,
-    "ast_hash": "c864bc4dd6d8d7f99ffb9b185e68c0d8",
+    "mtime": 1798366413.3427398,
+    "seen": 1798366425.3645334,
+    "ast_hash": "6acc88bc89e5b2ff67e2bc359e252dfb",
     "semantic_hash": ""
   },
   "videos/render3d/README.md": {
@@ -75,6 +75,36 @@
     "mtime": 1798175011.6144419,
     "seen": 1798175016.2042432,
     "ast_hash": "39b96dca04d4f73b77a7e7d15e1e01f7",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/cartoon.py": {
+    "mtime": 1798366272.5107477,
+    "seen": 1798366425.3645208,
+    "ast_hash": "95b9e7452124f93d07d7b6b88e0f35fc",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/ep03_crochet.json": {
+    "mtime": 1798366183.8852346,
+    "seen": 1798366425.3645222,
+    "ast_hash": "31511d705e835842845f70ad63c2c3f1",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/ep03_crochet_cues.json": {
+    "mtime": 1798366183.8854268,
+    "seen": 1798366425.3645232,
+    "ast_hash": "a60e4cdb08a27cefc0212b54d8b6e180",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/thumb.py": {
+    "mtime": 1798366374.6947513,
+    "seen": 1798366425.3645244,
+    "ast_hash": "67f7f21a6cc5772de4b9c6e400b1701d",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/README.md": {
+    "mtime": 1798366423.410753,
+    "seen": 1798366425.3645365,
+    "ast_hash": "4a6ebb1f9a0e976e1239389a9fcc8d59",
     "semantic_hash": ""
   }
 }
