@@ -18,7 +18,12 @@ const inHole=(cx,cy,scale,wl,W,rx,ry,u=1.2)=>`<ellipse cx="${cx}" cy="${wl+10}" 
 const face=(x,y,sc)=>`<g transform="translate(${x} ${y}) scale(${sc})">${timurBust('scared','#7fe0ff',-1,1)}</g>`;
 const bg=(w,h)=>`<defs><radialGradient id="cbg" cx=".35" cy=".45" r=".8"><stop offset="0" stop-color="#2fae5a"/><stop offset="1" stop-color="#062414"/></radialGradient></defs><rect width="${w}" height="${h}" fill="url(#cbg)"/>`;
 // Minimal covers (PREVIEW_RULES): only shocked Timur buried in snow + short text.
-const snowScene=(w,h,cx,cy,sc,sl)=>`${bg(w,h)}<svg x="0" y="0" width="${w}" height="${sl+30}" overflow="hidden">${face(cx,cy,sc)}</svg>
+const firC=(x,y,s,c,e)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-12" y="-30" width="24" height="40" fill="#2a1a0e"/><path d="M0 -330 L-70 -200 L-40 -200 L-105 -100 L-65 -100 L-130 0 L130 0 L65 -100 L105 -100 L40 -200 L70 -200Z" fill="${c}" stroke="${e}" stroke-width="6" stroke-linejoin="round"/></g>`;
+const forestBack=(w,h,sl)=>{const k=h/720;let s='';
+ for(let i=0;i<Math.ceil(w/(110*k))+2;i++) s+=firC(i*110*k-40,sl-40*k,(.9+((i*37)%5)/10)*k,'#0f4a26','#06240f');
+ for(let i=0;i<Math.ceil(w/(170*k))+2;i++) s+=firC(i*170*k+30,sl+10*k,(1.25+((i*53)%4)/10)*k,'#17683a','#06240f');
+ return `<g opacity=".85">${s}</g>`};
+const snowScene=(w,h,cx,cy,sc,sl)=>`${bg(w,h)}${forestBack(w,h,sl)}<svg x="0" y="0" width="${w}" height="${sl+30}" overflow="hidden">${face(cx,cy,sc)}</svg>
  <path d="M0 ${sl} Q${w*.15} ${sl-40} ${cx-sc*200} ${sl-30} Q${cx} ${sl-90} ${cx+sc*200} ${sl-30} Q${w*.85} ${sl-40} ${w} ${sl} V${h} H0Z" fill="#2a6a2e" stroke="#0e3a12" stroke-width="8"/>
  ${[[-150,-40,46],[-70,-70,38],[40,-80,44],[140,-50,40],[-210,-10,30],[210,-15,34]].map(([dx,dy,r])=>`<circle cx="${cx+dx*sc}" cy="${sl+dy}" r="${r*sc}" fill="#4fa83a" stroke="#0e3a12" stroke-width="5"/>`).join('')}`;
 const COVERS={
@@ -31,7 +36,7 @@ const V=[
 ];
 (async()=>{const b=await chromium.launch();
  const shot=async(name,w,h,fn)=>{const p=await b.newPage({viewport:{width:w/2,height:h/2},deviceScaleFactor:2});await p.goto(EP);await p.evaluate(()=>document.fonts.ready);
-  await p.addScriptTag({content:`const big=${big};const glass=${glass};const iceCrack=${iceCrack};const drops=${drops};const inHole=${inHole};const face=${face};const bg=${bg};const snowScene=${snowScene};`});
+  await p.addScriptTag({content:`const big=${big};const glass=${glass};const iceCrack=${iceCrack};const drops=${drops};const inHole=${inHole};const face=${face};const bg=${bg};const firC=${firC};const forestBack=${forestBack};const snowScene=${snowScene};`});
   await p.evaluate(([w,h,src])=>{const svg=eval('('+src+')')();const st=document.getElementById('stage');st.style.width=w/2+'px';st.style.height=h/2+'px';
    [...st.children].forEach(c=>{if(c.id!=='sv')c.style.display='none'});const sv=document.getElementById('sv');sv.setAttribute('viewBox',`0 0 ${w} ${h}`);sv.style.width=w/2+'px';sv.style.height=h/2+'px';sv.style.filter='';
    const cm=document.getElementById('cam');cm.setAttribute('transform','');cm.innerHTML=svg;},[w,h,fn.toString()]);
