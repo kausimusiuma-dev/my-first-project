@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """Генерация картинок через Lumean AI gateway (GPT Image 2.6), документированные ручки §14.
-usage: lgen.py OUTDIR ID PROMPT_FILE [--ref REF.png]
+usage: lgen.py OUTDIR ID PROMPT_FILE [--ref REF.png] [--aspect 16:9|1:1|9:16]
 Пишет OUTDIR/ID.png и OUTDIR/ID.json (ответ без данных картинки)."""
 import json, subprocess, sys, os, base64, time
 out, pid, pf = sys.argv[1], sys.argv[2], sys.argv[3]
 ref = sys.argv[sys.argv.index('--ref') + 1] if '--ref' in sys.argv else None
+asp = sys.argv[sys.argv.index('--aspect') + 1] if '--aspect' in sys.argv else '16:9'
 prompt = open(pf).read().strip()
 B = 'https://api.lumean.app/v1/images/'
 if ref:
     cmd = ['curl', '-sS', '-m', '300', B + 'edits', '-F', 'model=gpt-image-2.6', '--form-string', 'prompt=' + prompt,
-           '-F', 'aspect_ratio=16:9', '-F', 'image=@' + ref]
+           '-F', 'aspect_ratio=' + asp, '-F', 'image=@' + ref]
 else:
-    body = json.dumps({'model': 'gpt-image-2.6', 'prompt': prompt, 'aspect_ratio': '16:9'})
+    body = json.dumps({'model': 'gpt-image-2.6', 'prompt': prompt, 'aspect_ratio': asp})
     cmd = ['curl', '-sS', '-m', '300', B + 'generations', '-H', 'Content-Type: application/json', '--data-binary', body]
 r = subprocess.run(cmd + ['-w', '\n%{http_code}'], capture_output=True, text=True)
 txt, code = r.stdout.rsplit('\n', 1) if '\n' in r.stdout else (r.stdout, '000')
