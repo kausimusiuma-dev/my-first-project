@@ -7,4 +7,3 @@ series/**/*.part*.mp4
 series/**/episode-silent.mp4
 series/**/sound/*.wav
 series/**/episode/silent.mp4
-series/**/voice/audio/*.mp3
