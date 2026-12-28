@@ -43,7 +43,7 @@ SC.forest=(u,p,o)=>{let s=LES_DEFS;
  if(o.bed){s+=woods('night',0,u)+branchBed(640,590,1.4)+smallB(timurBust,u,640,470,.42,'think')+breath(u,690,470,1,.4);return s}
  if(o.night){s+=woods('night',0,u)+[[260,250],[1000,300]].map(([x,y],i)=>{const bl=Math.sin(u*2+i*2)>.9?.1:1;return `<g transform="translate(${x} ${y})"><ellipse cx="-16" rx="12" ry="${12*bl}" fill="#ffd23f"/><ellipse cx="16" rx="12" ry="${12*bl}" fill="#ffd23f"/></g>`}).join('')+branchBed(640,600,1.2)+smallB(timurBust,u,640,490,.4,'scared')+pop(u,1,T(260,200,'УХ-УХ',44,'#9fd3ff'),260,190);return s}
  if(o.search){const tone=o.dog?'dawn':'night';s+=woods(tone,-u*40,u);
-  if(o.dog){s+=dog(mix(200,560,ease(u/3)),600,.9,Math.abs(Math.sin(u*4)))+smallB(rescuerBust,u,mix(-60,300,ease(u/3)),540,.38,'think')+Array.from({length:6},(_,i)=>`<ellipse cx="${640+i*90}" cy="${640-i*6}" rx="14" ry="8" fill="#3a2a1a" opacity=".5"/>`).join('')}
+  if(o.dog){s+=dog(mix(200,560,ease(u/3)),520,.8,Math.abs(Math.sin(u*4)))+smallB(rescuerBust,u,mix(-60,300,ease(u/3)),480,.38,'think')+Array.from({length:6},(_,i)=>`<ellipse cx="${640+i*90}" cy="${640-i*6}" rx="14" ry="8" fill="#3a2a1a" opacity=".5"/>`).join('')}
   else s+=[[160,'#ff6a10'],[640,'#ff6a10'],[1120,'#ff6a10']].map(([x],i)=>torch(x,420,-30+i*30+Math.sin(u*1.5+i)*10,600)).join('')+[160,640,1120].map((x,i)=>smallB(i===1?grandmaBust:rescuerBust,u,x,560,.3,'think')).join('')+pop(u,.6,T(640,160,'ТИМУ-У-УР!',80,'#ffd23f'),640,140);
   return s}
  if(o.found){s+=woods('dawn',0,u)+branchBed(500,620,.9)+smallB(rescuerBust,u,880,500,.42,'happy')+smallB(timurBust,u,500,500,.46,'happy')+dog(1120,610,.6,0)+pop(u,.4,T(640,140,'НАШЛИ!',120,'#2ad46a','middle',14),640,110);return s}

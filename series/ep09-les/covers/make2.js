@@ -16,18 +16,18 @@ const inHole=(cx,cy,scale,wl,W,rx,ry,u=1.2)=>`<ellipse cx="${cx}" cy="${wl+10}" 
  <svg x="0" y="0" width="${W}" height="${wl+6}" overflow="hidden"><g transform="translate(${cx} ${cy}) scale(${scale})">${timurBust('scared','#7fe0ff',-1,1)}</g></svg>
  ${ripples(u,cx,wl+12,rx*.9,ry*.6,3,.9)}<ellipse cx="${cx}" cy="${wl+8}" rx="${rx*.62}" ry="${ry*.28}" fill="#062448" opacity=".55"/>`;
 const face=(x,y,sc)=>`<g transform="translate(${x} ${y}) scale(${sc})">${timurBust('scared','#7fe0ff',-1,1)}</g>`;
-const bg=(w,h)=>`<defs><radialGradient id="cbg" cx=".35" cy=".45" r=".8"><stop offset="0" stop-color="#2a7ae8"/><stop offset="1" stop-color="#061634"/></radialGradient></defs><rect width="${w}" height="${h}" fill="url(#cbg)"/>`;
+const bg=(w,h)=>`<defs><radialGradient id="cbg" cx=".35" cy=".45" r=".8"><stop offset="0" stop-color="#2fae5a"/><stop offset="1" stop-color="#062414"/></radialGradient></defs><rect width="${w}" height="${h}" fill="url(#cbg)"/>`;
 // Minimal covers (PREVIEW_RULES): only shocked Timur buried in snow + short text.
 const snowScene=(w,h,cx,cy,sc,sl)=>`${bg(w,h)}<svg x="0" y="0" width="${w}" height="${sl+30}" overflow="hidden">${face(cx,cy,sc)}</svg>
- <path d="M0 ${sl} Q${w*.15} ${sl-40} ${cx-sc*200} ${sl-30} Q${cx} ${sl-90} ${cx+sc*200} ${sl-30} Q${w*.85} ${sl-40} ${w} ${sl} V${h} H0Z" fill="#f4f9ff" stroke="#9fc6ea" stroke-width="8"/>
- ${[[-150,-40,46],[-70,-70,38],[40,-80,44],[140,-50,40],[-210,-10,30],[210,-15,34]].map(([dx,dy,r])=>`<circle cx="${cx+dx*sc}" cy="${sl+dy}" r="${r*sc}" fill="#fff" stroke="#9fc6ea" stroke-width="5"/>`).join('')}`;
+ <path d="M0 ${sl} Q${w*.15} ${sl-40} ${cx-sc*200} ${sl-30} Q${cx} ${sl-90} ${cx+sc*200} ${sl-30} Q${w*.85} ${sl-40} ${w} ${sl} V${h} H0Z" fill="#2a6a2e" stroke="#0e3a12" stroke-width="8"/>
+ ${[[-150,-40,46],[-70,-70,38],[40,-80,44],[140,-50,40],[-210,-10,30],[210,-15,34]].map(([dx,dy,r])=>`<circle cx="${cx+dx*sc}" cy="${sl+dy}" r="${r*sc}" fill="#4fa83a" stroke="#0e3a12" stroke-width="5"/>`).join('')}`;
 const COVERS={
- 'cover-A-1280x720':[1280,720,()=>`${snowScene(1280,720,400,380,1.15,590)}${big(955,330,125,'#fff','ЛАВИНА!','middle',22)}${big(950,480,80,'#ffd23f','ЧТО ДЕЛАТЬ?','middle',14)}`],
- 'cover-B-1280x720':[1280,720,()=>`${snowScene(1280,720,400,380,1.15,590)}${big(950,310,190,'#ffd23f','15','middle',30)}${big(950,450,110,'#fff','МИНУТ','middle',18)}`],
+ 'cover-A-1280x720':[1280,720,()=>`${snowScene(1280,720,400,380,1.15,590)}${big(930,320,82,'#fff','ЗАБЛУДИЛСЯ','middle',16)}${big(940,460,110,'#ffd23f','В ЛЕСУ!','middle',20)}`],
+ 'cover-B-1280x720':[1280,720,()=>`${snowScene(1280,720,400,380,1.15,590)}${big(950,320,190,'#ffd23f','3','middle',30)}${big(950,460,100,'#fff','СВИСТКА','middle',18)}`],
 };
 const V=[
- ['cover-short1-1080x1920',()=>`${snowScene(1080,1920,540,1000,2.0,1400)}${big(540,330,150,'#fff','ЛАВИНА?','middle',24)}${big(540,1720,120,'#ffd23f','УХОДИ ВБОК!','middle',22)}`],
- ['cover-short2-1080x1920',()=>`${snowScene(1080,1920,540,1000,2.0,1400)}${big(540,330,150,'#ffd23f','15 МИНУТ','middle',24)}${big(540,480,90,'#fff','ЧТОБЫ СПАСТИ','middle',16)}${big(540,1700,76,'#ff2a2a','ДАТЧИК·ЩУП·ЛОПАТА','middle',14)}`],
+ ['cover-short1-1080x1920',()=>`${snowScene(1080,1920,540,1000,2.0,1400)}${big(540,330,140,'#fff','ПОТЕРЯЛСЯ?','middle',24)}${big(540,1720,170,'#ff2a2a','СТОП!','middle',26)}`],
+ ['cover-short2-1080x1920',()=>`${snowScene(1080,1920,540,1000,2.0,1400)}${big(540,330,150,'#ffd23f','3 СВИСТКА','middle',24)}${big(540,1720,110,'#fff','СИГНАЛ SOS','middle',20)}`],
 ];
 (async()=>{const b=await chromium.launch();
  const shot=async(name,w,h,fn)=>{const p=await b.newPage({viewport:{width:w/2,height:h/2},deviceScaleFactor:2});await p.goto(EP);await p.evaluate(()=>document.fonts.ready);

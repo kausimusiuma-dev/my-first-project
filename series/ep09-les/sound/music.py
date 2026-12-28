@@ -1,12 +1,12 @@
-# Original background track for ep08 (avalanche), synthesized from scratch (no samples):
-# celesta arpeggios, cold pad, sub bass, brush pulse and mountain wind. 90 BPM.
-# From the «Что было дальше» part (Timur warm in the lodge) the music moves to the relative major.
+# Original background track for ep09 (lost in the forest), synthesized from scratch (no samples):
+# celesta arpeggios, soft pad, sub bass, brush pulse and a quiet forest air bed. 84 BPM.
+# From the rescue part the music moves to the relative major.
 import numpy as np, sys, wave
-SR=44100; BPM=90; TR=1; B=60/BPM
+SR=44100; BPM=84; TR=0; B=60/BPM
 dur=float(sys.argv[1]) if len(sys.argv)>1 else 200; out=sys.argv[2] if len(sys.argv)>2 else 'music.wav'
 warm_at=float(sys.argv[3]) if len(sys.argv)>3 else dur*.8
 N=int(SR*(dur+3)); L=np.zeros(N); R=np.zeros(N)
-rng=np.random.default_rng(38)
+rng=np.random.default_rng(39)
 def f(m): return 440*2**((m+TR-69)/12)
 def add(sig,t,pan=0.0,g=1.0):
     i=int(t*SR); j=min(N,i+len(sig))
@@ -31,12 +31,12 @@ def brush(g=1):
 # wind bed
 n=int(SR*(dur+3)); w=rng.uniform(-1,1,n); 
 for k in (200,60): w=np.convolve(w,np.ones(k)/k,'same')
-lfo=.5+.5*np.sin(np.arange(n)/SR*2*np.pi*.07); L+=w*lfo*1.6; R+=np.roll(w,4000)*lfo*1.6
-COLD=[[64,67,71],[60,64,67],[62,66,69],[59,62,66]]   # Em C D Bm
-WARM=[[67,71,74],[62,66,69],[64,67,71],[60,64,67]]   # G D Em C
+lfo=.5+.5*np.sin(np.arange(n)/SR*2*np.pi*.07); L+=w*lfo*.7; R+=np.roll(w,4000)*lfo*.7
+COLD=[[69,72,76],[65,69,72],[67,71,74],[64,67,71]]   # Am F G Em
+WARM=[[72,76,79],[67,71,74],[69,72,76],[65,69,72]]   # C G Am F
 ARP=[0,1,2,1,2,1,0,1]
-MELC=[[76,None,74,None,71,None,None,None],[72,None,71,None,67,None,None,None],[74,None,76,None,78,None,74,None],[74,None,None,None,71,None,None,None]]
-MELW=[[79,None,78,None,74,None,None,None],[74,None,76,None,78,None,None,None],[79,None,81,None,83,None,79,None],[76,None,None,None,74,None,None,None]]
+MELC=[[76,None,74,None,72,None,None,None],[72,None,74,None,69,None,None,None],[74,None,76,None,79,None,74,None],[76,None,None,None,71,None,None,None]]
+MELW=[[79,None,77,None,76,None,None,None],[74,None,76,None,79,None,None,None],[81,None,79,None,76,None,72,None],[77,None,None,None,76,None,None,None]]
 bars=int(dur/(4*B))+1
 for b in range(bars):
     t0=b*4*B; c=b%4; warm=t0>=warm_at; CH=WARM if warm else COLD; MEL=MELW if warm else MELC; sec=(b//8)%2
