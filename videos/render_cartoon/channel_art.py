@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Оформление канала «Laisse une trace»: шапка 2560×1440 и значок 800×800 из картинок Lumean.
 usage: channel_art.py BANNER.png AVATAR.png OUT_DIR
-Пишет banner_2560x1440.jpg (до 6 МБ), avatar_800.png и preview.jpg — как шапка выглядит на ТВ, компьютере и телефоне.
+Пишет шапку (jpg до 6 МБ), значок 800×800 с именем канала по нижней дуге и preview.jpg — как шапка выглядит на ТВ, компьютере и телефоне.
 Надписи рисует код (на сгенерированных картинках текста нет)."""
 import os, sys
 import numpy as np
@@ -18,8 +18,30 @@ def gold_text(canvas, xy, text, font, anchor='mm', glow=18):
     """Золотой текст с вертикальным градиентом, тёмной тенью и тёплым свечением."""
     m = Image.new('L', canvas.size, 0)
     ImageDraw.Draw(m).text(xy, text, font=font, fill=255, anchor=anchor)
+    return gold_mask(canvas, m, glow)
+
+
+def arc_mask(size, text, font, cx, cy, R, mid_deg=90):
+    """Маска текста по дуге снизу круга: читается слева направо, верх букв смотрит в центр."""
+    import math
+    m = Image.new('L', size, 0)
+    ws = [font.getlength(ch) for ch in text]
+    phi = math.radians(mid_deg) + sum(ws) / R / 2
+    T = int(font.size * 2.2)
+    for ch, w in zip(text, ws):
+        pc = phi - w / 2 / R
+        tile = Image.new('L', (T, T), 0)
+        ImageDraw.Draw(tile).text((T / 2, T / 2), ch, font=font, fill=255, anchor='ms')
+        tile = tile.rotate(90 - math.degrees(pc), resample=Image.BICUBIC)
+        x, y = cx + R * math.cos(pc), cy + R * math.sin(pc)
+        m.paste(255, (round(x - T / 2), round(y - T / 2)), tile)
+        phi -= w / R
+    return m
+
+
+def gold_mask(canvas, m, glow=18, shadow_blur=14):
     box = m.getbbox()
-    shadow = m.filter(ImageFilter.GaussianBlur(14)).point(lambda v: int(v * 0.85))
+    shadow = m.filter(ImageFilter.GaussianBlur(shadow_blur)).point(lambda v: int(v * 0.85))
     canvas.paste((8, 10, 30), (0, 0), shadow)
     halo = m.filter(ImageFilter.GaussianBlur(glow)).point(lambda v: int(v * 0.55))
     canvas.paste((255, 196, 90), (0, 0), halo)
@@ -88,7 +110,7 @@ def avatar(src, out):
     im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2))
     im = im.resize((800, 800), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=50, threshold=2))
     # чуть уменьшаем, чтобы полумесяц не срезало круглой маской; края — размытый фон той же картинки
-    z = 0.88
+    z = 0.86
     inner = im.resize((round(800 * z), round(800 * z)), Image.LANCZOS)
     bg = im.resize((1000, 1000), Image.LANCZOS).crop((100, 100, 900, 900)).filter(ImageFilter.GaussianBlur(24))
     o = (800 - inner.width) // 2
@@ -98,6 +120,9 @@ def avatar(src, out):
     im = bg
     d = ImageDraw.Draw(im)
     d.ellipse((14, 14, 786, 786), outline=(232, 182, 88), width=10)   # золотое кольцо, как у прежнего значка
+    # имя канала по нижней дуге внутри кольца, как на прежнем значке
+    name = arc_mask(im.size, 'Laisse une trace', ImageFont.truetype(SERIF, 62), 400, 400, 346)
+    gold_mask(im, name, glow=10, shadow_blur=7)
     path = os.path.join(out, 'laisse-une-trace_znachok_800.png')
     im.save(path)
     return im, path
