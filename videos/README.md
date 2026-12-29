@@ -47,3 +47,18 @@
 Промпты картинок:
 - шапка: A very wide panoramic night scene inside a cozy empty Islamic library, 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail. Composition for a YouTube channel banner: everything important sits in a horizontal band across the vertical middle of the image. On the far left of that band: a small ornate golden brass lantern (Moroccan style, star-shaped cutouts, warm flame inside, floating in the air by itself, no face, no eyes, no mouth) glowing above a stack of old leather books. In the center of the band: calm empty space with a soft warm golden glow and blurred wooden bookshelves far behind, left free for a title. On the far right of the band: a tall arched window with carved wooden frame, a big golden crescent moon in a deep blue starry sky and the silhouette of mosque domes and a minaret outside; below the window an open old book on a carved wooden stand, glowing, with tiny golden light particles rising from its pages and drifting across the whole image toward the moon. Deep navy blue and warm gold colors. The top and bottom parts of the image are simple: a dark blue vaulted ceiling with tiny stars of light and a dark wooden floor, nothing important there. No people, no human figures, no faces, no hands, no silhouettes of people, no animals. No text, no letters, no numbers, no logos, no watermark. Full-bleed picture that fills the whole frame edge to edge: no borders, no black bars, no letterbox.
 - значок: A channel icon in 3D animated feature film style, soft rounded shapes, warm cinematic lighting, rich detail: an open old book with cream pages and a golden cover, floating and glowing in the center, tiny golden light particles rising from its pages like a trail toward a small shining golden crescent moon at the upper right, deep navy blue starry night background with a soft golden glow behind the book. Simple, bold and readable at a very small size, the book and moon fill the middle of the square and stay well inside a central circle. No people, no human figures, no faces, no hands, no animals. No text, no letters, no numbers, no logos, no watermark, no frame, no border.
+
+## Идеи следующих серий (29.12.2026, ждут выбора пользователя)
+
+1. **Предложено главным:** 🇫🇷 « 7 petites actions qui pèsent des montagnes » — 🇷🇺 «7 маленьких дел, которые весят как горы». Продолжение серии 3 наоборот: там горы благих дел превращались в пыль, здесь дела на несколько секунд весят как горы. Дела и источники:
+   - «Subhân Allah wa bihamdihi, Subhân Allah al-'Azîm» — два слова, лёгкие на языке и тяжёлые на весах (аль-Бухари № 6406, Муслим № 2694);
+   - «Al-hamdu lillah» наполняет весы (Муслим № 223);
+   - сура «Аль-Ихлас» равна трети Корана (аль-Бухари № 5013);
+   - «Lâ hawla wa lâ quwwata illâ billâh» — сокровище из сокровищ рая (аль-Бухари № 4205, Муслим № 2704);
+   - хороший нрав — самое тяжёлое на весах (ат-Тирмизи № 2002, Абу Дауд № 4799);
+   - убрать с дороги то, что мешает людям (Муслим № 1914, аль-Бухари № 652);
+   - финал: молитва над умершим — награда «кират», как гора Ухуд (аль-Бухари № 1325, Муслим № 945).
+2. 🇫🇷 « Les 7 qu'Allah abritera à Son ombre » — 🇷🇺 «Семеро, которых Аллах укроет в Своей тени» в день, когда не будет другой тени (аль-Бухари № 660, Муслим № 1031).
+3. 🇫🇷 « Le dernier à entrer au Paradis » — 🇷🇺 «Последний, кто войдёт в рай»: история от рассказчика (Муслим № 186–187).
+
+Перед публикацией тексты хадисов показать знающему человеку.
