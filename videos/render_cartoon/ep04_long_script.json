@@ -5,49 +5,55 @@
  "parts": [
   {
    "id": "hook",
-   "title": "Крючок",
+   "title": "Крючок (v2, 29.12: сразу с удерживающей фразы, без отсылки к прошлому видео)",
    "beats": [
     {
-     "fr": "Dans la vidéo précédente, on a vu des montagnes de bonnes actions… devenir poussière. Aujourd'hui, je te montre l'inverse.",
-     "ru": "В прошлом видео горы благих дел… превращались в пыль. Сегодня покажу обратное.",
+     "fr": "Trois secondes.",
+     "ru": "Три секунды.",
      "pills": [
       [
-       "L'INVERSE",
-       "Наоборот"
+       "3 SECONDES",
+       "3 секунды"
       ]
      ]
     },
     {
-     "fr": "Des actions qui prennent quelques secondes… et qui pèsent des montagnes sur ta balance, le Jour du Jugement.",
-     "ru": "Дела, которые занимают несколько секунд… и весят как горы на твоих весах в Судный день.",
+     "fr": "C'est le temps qu'il te faut pour dire deux mots que le Prophète ﷺ a décrits comme lourds dans la balance.",
+     "ru": "Столько нужно, чтобы сказать два слова, которые Пророк ﷺ назвал тяжёлыми на весах.",
      "pills": [
       [
-       "QUELQUES SECONDES",
-       "Несколько секунд"
-      ],
-      [
-       "DES MONTAGNES",
-       "Горы"
+       "LOURDS DANS LA BALANCE",
+       "Тяжёлые на весах"
       ]
      ]
     },
     {
-     "fr": "Ce ne sont pas des astuces que j'invente. Chacune vient d'un hadith authentique, et la source est écrite à l'écran.",
-     "ru": "Это не мои придумки. Каждое — из достоверного хадиса, источник написан на экране.",
+     "fr": "Et ce n'est que la première de sept actions.",
+     "ru": "И это лишь первое из семи дел.",
+     "pills": [
+      [
+       "1 / 7",
+       "1 из 7"
+      ]
+     ]
+    },
+    {
+     "fr": "La septième vaut une montagne qui porte un nom… et beaucoup la laissent passer sans le savoir.",
+     "ru": "Седьмое стоит горы, у которой есть имя… и многие упускают его, даже не зная об этом.",
+     "pills": [
+      [
+       "UNE MONTAGNE QUI PORTE UN NOM",
+       "Гора, у которой есть имя"
+      ]
+     ]
+    },
+    {
+     "fr": "Chacune vient d'un hadith authentique, avec la source à l'écran. Reste jusqu'au bout : à la fin, je te propose un défi de sept jours.",
+     "ru": "Каждое — из достоверного хадиса, источник на экране. Досмотри до конца: в конце я предложу тебе вызов на семь дней.",
      "pills": [
       [
        "HADITHS AUTHENTIQUES",
        "Достоверные хадисы"
-      ]
-     ]
-    },
-    {
-     "fr": "Sept actions. La septième vaut une vraie montagne, une montagne qui porte un nom. Et à la fin, je te propose un défi de sept jours.",
-     "ru": "Семь дел. Седьмое стоит настоящей горы — горы, у которой есть имя. А в конце — вызов на семь дней.",
-     "pills": [
-      [
-       "7 ACTIONS",
-       "7 дел"
       ],
       [
        "DÉFI DE 7 JOURS",
@@ -705,5 +711,148 @@
     }
    ]
   }
- ]
+ ],
+ "hook_v1_unused": [
+  {
+   "fr": "Dans la vidéo précédente, on a vu des montagnes de bonnes actions… devenir poussière. Aujourd'hui, je te montre l'inverse.",
+   "ru": "В прошлом видео горы благих дел… превращались в пыль. Сегодня покажу обратное.",
+   "pills": [
+    [
+     "L'INVERSE",
+     "Наоборот"
+    ]
+   ]
+  },
+  {
+   "fr": "Des actions qui prennent quelques secondes… et qui pèsent des montagnes sur ta balance, le Jour du Jugement.",
+   "ru": "Дела, которые занимают несколько секунд… и весят как горы на твоих весах в Судный день.",
+   "pills": [
+    [
+     "QUELQUES SECONDES",
+     "Несколько секунд"
+    ],
+    [
+     "DES MONTAGNES",
+     "Горы"
+    ]
+   ]
+  },
+  {
+   "fr": "Ce ne sont pas des astuces que j'invente. Chacune vient d'un hadith authentique, et la source est écrite à l'écran.",
+   "ru": "Это не мои придумки. Каждое — из достоверного хадиса, источник написан на экране.",
+   "pills": [
+    [
+     "HADITHS AUTHENTIQUES",
+     "Достоверные хадисы"
+    ]
+   ]
+  },
+  {
+   "fr": "Sept actions. La septième vaut une vraie montagne, une montagne qui porte un nom. Et à la fin, je te propose un défi de sept jours.",
+   "ru": "Семь дел. Седьмое стоит настоящей горы — горы, у которой есть имя. А в конце — вызов на семь дней.",
+   "pills": [
+    [
+     "7 ACTIONS",
+     "7 дел"
+    ],
+    [
+     "DÉFI DE 7 JOURS",
+     "Вызов на 7 дней"
+    ]
+   ]
+  }
+ ],
+ "shorts": {
+  "rule": "25 с: крючок (озвучен отдельно) → суть из лонга → фраза-переход на лонг + плашка « VIDÉO COMPLÈTE ↓ ».",
+  "ending": {
+   "fr": "Les six autres actions sont dans la vidéo complète : le lien est juste en dessous.",
+   "ru": "Остальные шесть дел — в полном видео: ссылка прямо под этим роликом."
+  },
+  "items": [
+   {
+    "n": 1,
+    "title": [
+     "3 secondes qui pèsent une montagne",
+     "3 секунды, которые весят как гора"
+    ],
+    "hook": {
+     "fr": "Deux mots. Trois secondes. Et ta balance penche.",
+     "ru": "Два слова. Три секунды. И твои весы склоняются."
+    },
+    "from": "a1"
+   },
+   {
+    "n": 2,
+    "title": [
+     "Une phrase qui remplit la balance",
+     "Фраза, которая наполняет весы"
+    ],
+    "hook": {
+     "fr": "Une phrase que tu dis déjà… remplit toute ta balance.",
+     "ru": "Фраза, которую ты и так говоришь… наполняет все твои весы."
+    },
+    "from": "a2"
+   },
+   {
+    "n": 3,
+    "title": [
+     "Le tiers du Coran en quelques secondes",
+     "Треть Корана за несколько секунд"
+    ],
+    "hook": {
+     "fr": "Le tiers du Coran… en quelques secondes ?",
+     "ru": "Треть Корана… за несколько секунд?"
+    },
+    "from": "a3"
+   },
+   {
+    "n": 4,
+    "title": [
+     "Un trésor du Paradis que personne ne peut voler",
+     "Сокровище рая, которое никто не украдёт"
+    ],
+    "hook": {
+     "fr": "Un trésor du Paradis que personne ne peut te voler.",
+     "ru": "Сокровище рая, которое никто не сможет у тебя украсть."
+    },
+    "from": "a4"
+   },
+   {
+    "n": 5,
+    "title": [
+     "Le plus lourd sur la balance",
+     "Самое тяжёлое на весах"
+    ],
+    "hook": {
+     "fr": "Le plus lourd sur ta balance ? Ce n'est pas ce que tu crois.",
+     "ru": "Самое тяжёлое на твоих весах? Совсем не то, что ты думаешь."
+    },
+    "from": "a5"
+   },
+   {
+    "n": 6,
+    "title": [
+     "Le geste que personne ne voit",
+     "Поступок, которого никто не видит"
+    ],
+    "hook": {
+     "fr": "Un geste de deux secondes… et un homme se promène au Paradis.",
+     "ru": "Жест на две секунды… и человек расхаживает по раю."
+    },
+    "from": "a6"
+   },
+   {
+    "n": 7,
+    "title": [
+     "Une montagne comme Ouhoud",
+     "Гора, как Ухуд"
+    ],
+    "hook": {
+     "fr": "Quelques minutes de prière… une montagne comme Ouhoud.",
+     "ru": "Несколько минут молитвы… гора, как Ухуд."
+    },
+    "from": "a7"
+   }
+  ]
+ }
 }

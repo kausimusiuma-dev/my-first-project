@@ -60,13 +60,13 @@ P = [
 
 # Порядок показа (проба 29.12: крючок и «весы»; дальше допишу после утверждения пробы)
 PLACE = [
-    ("Dans la vidéo précédente", 'file:R01'),          # картинка из серии 3: горы рассыпаются
-    ("Aujourd'hui, je te montre", 'Q01'),
-    ("Des actions qui prennent", 'Q02'),
-    ("et qui pèsent des montagnes", 'clip:c1'),        # клип vidIQ из Q03: зёрнышко разгорается, чаша опускается
-    ("Ce ne sont pas des astuces", 'Q04'),
-    ("Sept actions. La septième", 'Q05'),
-    ("Et à la fin, je te propose", 'Q06'),
+    # крючок v2 (29.12): с первой секунды — песочные часы и плашка «3 SECONDES», без затемнения
+    ("Trois secondes.", 'Q02'),
+    ("C'est le temps qu'il te faut", 'clip:c1'),      # клип vidIQ из Q03: зёрнышко разгорается, весы качаются
+    ("Et ce n'est que la première", 'Q06'),
+    ("La septième vaut une montagne", 'Q05'),
+    ("Chacune vient d'un hadith", 'Q04'),
+    ("Reste jusqu'au bout", 'Q01'),
     ("D'abord, une vérité", 'Q07'),
     ("Allah dit, traduction du sens", 'Q04'),
     ("Nulle âme ne sera lésée", 'Q03'),

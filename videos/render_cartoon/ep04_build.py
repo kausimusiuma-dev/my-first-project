@@ -200,6 +200,11 @@ def main():
             nx = pills[i + 1]['start'] - 0.05 if i + 1 < len(pills) else total
             o['end'] = max(o['end'], min(o['start'] + 1.8, nx))
 
+    # первый кадр ролика — сразу с плашкой крючка, без проявления
+    for o in pills:
+        if o['start'] < 0.3:
+            o['start'] = -1.0
+
     # ---- обрезка для пробы ----
     if until is not None:
         if until == 0:

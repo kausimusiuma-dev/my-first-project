@@ -19,17 +19,16 @@
 | Q07 | « D'abord, une vérité… » | огромные латунные весы одиноко стоят на золотых дюнах на рассвете, лучи света | an antique polished brass balance scale with two round pans hanging on fine chains, engraved geometric Islamic patterns on the beam, monumental and standing alone on golden sand dunes at dawn, perfectly balanced, wide sky with soft clouds and gentle light rays, sense of calm and justice. |
 | Q08 | « Un grain de moutarde… » | макро: одно крошечное горчичное зёрнышко светится золотом на светлом мраморе | Macro close-up of one single tiny round mustard seed glowing softly gold on a pale cream marble surface, very shallow depth of field, warm creamy bokeh, minimal and calm. |
 
-## Порядок показа в пробе начала ролика
+## Порядок показа в начале ролика (крючок v2 от 29.12 — без отсылки к серии 3)
 
 | Фраза (начало) | Картинка |
 |---|---|
-| « Dans la vidéo précédente… » | R01 — картинка из серии 3 (горы рассыпаются), отсылка к прошлому видео |
-| « Aujourd'hui, je te montre… » | Q01 |
-| « Des actions qui prennent… » | Q02 |
-| « et qui pèsent des montagnes… » | клип c1 (vidIQ, из Q03: зёрнышко разгорается, весы качаются) |
-| « Ce ne sont pas des astuces… » | Q04 |
-| « Sept actions. La septième… » | Q05 |
-| « Et à la fin, je te propose… » | Q06 |
+| « Trois secondes.… » | Q02 |
+| « C'est le temps qu'il te faut… » | клип c1 (vidIQ, из Q03: зёрнышко разгорается, весы качаются) |
+| « Et ce n'est que la première… » | Q06 |
+| « La septième vaut une montagne… » | Q05 |
+| « Chacune vient d'un hadith… » | Q04 |
+| « Reste jusqu'au bout… » | Q01 |
 | « D'abord, une vérité… » | Q07 |
 | « Allah dit, traduction du sens… » | Q04 |
 | « Nulle âme ne sera lésée… » | Q03 |
@@ -38,5 +37,7 @@
 | « Un grain de moutarde… » | Q08 |
 | « Alors imagine ce que pèse… » | клип c1 (vidIQ, из Q03: зёрнышко разгорается, весы качаются) |
 | « Et la bonne nouvelle… » | Q01 |
+
+Проба 29.12 (`laisse-une-trace_ep4_proba_nachalo.mp4`) собрана ещё со старым началом: первым кадром шла картинка R01 из серии 3.
 
 Остальные картинки (≈ 100) распишу после того, как пользователь одобрит пробу.

@@ -1,7 +1,7 @@
 # Graph Report - my-first-project  (2026-12-29)
 
 ## Corpus Check
-- 39 files · ~103,042 words
+- 39 files · ~104,304 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7546aec3`
+- Built from commit: `b11f7965`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -49,18 +49,18 @@
 7. `Длинное видео — сценарий` - 14 edges
 8. `Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — без людей, картинка под каждую фразу` - 14 edges
 9. `action_card()` - 13 edges
-10. `env()` - 12 edges
+10. `long()` - 12 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `draw_stamps()` --calls--> `back_out()`  [EXTRACTED]
   videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
-- `init()` --calls--> `sand_bg()`  [EXTRACTED]
+- `draw_caption()` --calls--> `caption_layer()`  [EXTRACTED]
   videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
-- `draw_pills()` --calls--> `pill_layer()`  [EXTRACTED]
+- `draw_dhikr()` --calls--> `dhikr_layer()`  [EXTRACTED]
   videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
 - `draw_stamps()` --calls--> `medallion_layer()`  [EXTRACTED]
   videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
-- `draw_dhikr()` --calls--> `dhikr_layer()`  [EXTRACTED]
+- `draw_pills()` --calls--> `pill_layer()`  [EXTRACTED]
   videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
 
 ## Import Cycles
@@ -122,7 +122,7 @@ Nodes (5): caption_groups_meaning(), chars(), is_soft(), size(), split()
 
 ### Community 18 - "Сценарий лонга (FR + RU, тайминги по прикидке до озвучки)"
 Cohesion: 0.09
-Nodes (23): 7 Shorts 9:16 (нарезка из лонга, 25–30 с), Адаб (нормы шариата), Весы Судного дня, Все источники, Вызов на 7 дней, Дело 1/7 — два лёгких слова, Дело 2/7 — хвала, которая наполняет весы, Дело 3/7 — сура «Аль-Ихлас» (+15 more)
+Nodes (23): 7 Shorts 9:16 — по 25 с, каждый начинается с крючка и ведёт на лонг, Адаб (нормы шариата), Весы Судного дня, Все источники, Вызов на 7 дней, Дело 1/7 — два лёгких слова, Дело 2/7 — хвала, которая наполняет весы, Дело 3/7 — сура «Аль-Ихлас» (+15 more)
 
 ### Community 19 - "os"
 Cohesion: 0.15

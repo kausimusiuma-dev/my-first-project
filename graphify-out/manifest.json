@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1797432092.3868096,
-    "seen": 1798175016.2042327,
-    "ast_hash": "4ae3b043d08b851cc6aa1a76949a1814",
+    "mtime": 1798530913.863528,
+    "seen": 1798530992.4078093,
+    "ast_hash": "22ad0b977b516a29078e0806ef96bb27",
     "semantic_hash": ""
   },
   "README.md": {
@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "videos/README.md": {
-    "mtime": 1798530308.8943324,
-    "seen": 1798530309.7714055,
-    "ast_hash": "ffd137bb479be4c0ba71af27d4281d4e",
+    "mtime": 1798530913.881618,
+    "seen": 1798530992.4078112,
+    "ast_hash": "9bdf4f988362cb5c501fa568a0e6d585",
     "semantic_hash": ""
   },
   "videos/ep01-trois-notifications.md": {
@@ -192,27 +192,27 @@
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_long_script.json": {
-    "mtime": 1798527937.9722462,
-    "seen": 1798528461.07345,
-    "ast_hash": "3db589811e61f80ef3fbd36bc6b189ad",
+    "mtime": 1798530931.658669,
+    "seen": 1798530992.407798,
+    "ast_hash": "ea309993020b76da8e9ad26d212f3ccf",
     "semantic_hash": ""
   },
   "videos/ep04-7-petites-actions.md": {
-    "mtime": 1798530294.1810122,
-    "seen": 1798530309.771413,
-    "ast_hash": "f82d0e69fd97fc8873e769dd12c45a4d",
+    "mtime": 1798530983.2049425,
+    "seen": 1798530992.4078166,
+    "ast_hash": "8254e1ff3762d7056de16d1da67033da",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_build.py": {
-    "mtime": 1798530126.5413013,
-    "seen": 1798530309.771386,
-    "ast_hash": "ea3455a3ae58d08c7bb0fdaf9e7c96ea",
+    "mtime": 1798530983.205769,
+    "seen": 1798530992.4077952,
+    "ast_hash": "8b21a1983bce036eb1c73bad6d5b3736",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_pictures.py": {
-    "mtime": 1798529902.172573,
-    "seen": 1798530309.7713904,
-    "ast_hash": "c8f971c3f810dfc9d0e2f03323e8dc71",
+    "mtime": 1798530983.2054567,
+    "seen": 1798530992.4077992,
+    "ast_hash": "e388dee18d0c97a719791d4a9564765e",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_render.py": {
@@ -234,9 +234,9 @@
     "semantic_hash": ""
   },
   "videos/ep04-kartinki.md": {
-    "mtime": 1798530308.8806522,
-    "seen": 1798530309.7714138,
-    "ast_hash": "4c84607ebd6a3057a6d6d8b85b99d8de",
+    "mtime": 1798530991.5471308,
+    "seen": 1798530992.4078178,
+    "ast_hash": "75fa62e59c96c03489f15d88beef3fa6",
     "semantic_hash": ""
   }
 }
