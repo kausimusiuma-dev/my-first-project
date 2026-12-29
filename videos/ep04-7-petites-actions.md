@@ -1,0 +1,545 @@
+# Серия 4 — «7 маленьких дел, которые весят как горы»
+
+🇫🇷 **7 petites actions qui pèsent des montagnes** — 🇷🇺 **7 маленьких дел, которые весят как горы**
+
+Статус: **сценарий на утверждении (29.12.2026)**. Ничего платного ещё не заказано: сделана только бесплатная проверка цены озвучки.
+
+Задание пользователя 29.12: «делаем 7 дел с нормами шариата и тот же анимация чуть отличается от пред видео, нужно обходить на однотипные видео правила от ютуба, делай дольше от 10 мин с картинками и можно видео поставить».
+
+## Идея
+
+Серия 3 показала, как горы благих дел превращаются в пыль. Серия 4 — наоборот: дела на несколько секунд, которые весят как горы на весах в Судный день. Каждое дело — из достоверного хадиса, номер источника на экране.
+
+Сквозной образ — **золотое горчичное зёрнышко** из аята 21:47 («даже если [дело] будет весом с горчичное зерно…»): маленькое светящееся зёрнышко катится по сценам, падает на чашу весов, и в финале из него вырастает гора, как Ухуд. В конце — **вызов на 7 дней**: по одному делу в день.
+
+## Чем серия отличается от серии 3 (чтобы YouTube не счёл ролики однотипными)
+
+YouTube снимает с монетизации «повторяющийся» контент — ролики, сделанные по одному шаблону с минимальными отличиями. Поэтому серию 4 меняю заметно, но оставляю узнаваемость канала (тот же голос, мультяшный 3D-мир без людей, субтитры по смыслу):
+
+| | Серия 3 | Серия 4 |
+|---|---|---|
+| Время и свет | ночь, тёмно-синий | день и рассвет: песочный, изумрудный, тёплое золото |
+| Места | ночная библиотека, тёмные равнины | андалусский дворик с фонтаном, сад, пустыня, рынок с латунными весами, горы у Медины |
+| Сквозной предмет | золотой фонарь | светящееся золотое зёрнышко + латунные весы (фонаря нет) |
+| Главный образ | гора из кубиков рассыпается | зёрнышко ложится на чашу — чаша опускается, растёт гора |
+| Перебивки | 6 плиток | карточка с номером дела: зёрнышко падает на чашу весов, сверху полоска из 7 зёрнышек заполняется 1/7 → 7/7 |
+| Плашки и субтитры | тёмные плашки, золотая подсветка слова | изумрудные плашки с золотой каймой, кремовые субтитры, текущее слово подсвечено изумрудным |
+| Штамп источника | прямоугольный штамп | круглая печать-медальон |
+| Новое | — | карточки с арабским текстом зикров и транскрипцией (голос читает только смысл); итоговая таблица из 7 значков; вызов на 7 дней; световые частицы и блики, панорамы вбок вместо наездов |
+| Строение | крючок → 6 ошибок → лекарство → дуа | крючок → весы (аят) → 7 дел → повторение → вызов на 7 дней |
+| Обложка | тёмная, «в пыль?!» | светлая, «3 секунды = гора?!» |
+
+**Эскиз нового оформления (29.12, без затрат, рисует код `render_cartoon/ep04_gfx.py`)**: `laisse-une-trace_ep4_oformlenie_proba.mp4` (9,5 с: перебивка «ACTION 1/7» с весами, затем кадр с карточкой зикра, плашкой, печатью и субтитрами) и сравнение `ep3_vs_ep4.jpg`. Фон в эскизе — временная заглушка, в ролике там будут картинки Lumean.
+
+Ещё одно отличие: в серии 4 можно поставить **1 короткий видеоклип** (5 с) в крючок — зёрнышко падает на чашу, чаша опускается, за ней поднимается золотая гора. Это по желанию, цена ниже.
+
+## Адаб (нормы шариата)
+
+- Людей, лиц, рук, животных нет; у предметов лиц нет. Пророков и сподвижников не рисуем.
+- Рай и сам Судный день буквально не рисуем: только символы — свет за аркой, обычные латунные весы как образ.
+- Аяты — только французский перевод смысла (Хамидулла), без чтения на арабском голосом ИИ.
+- Арабский текст зикров и дуа — только на экране; голос говорит «написано на экране» и читает смысл по-французски.
+- После имён сподвижников — « qu'Allah l'agrée » («да будет доволен им Аллах»), после Ибн Умара — « qu'Allah les agrée » (им и его отцом). Вместо «он ﷺ» — «Пророк ﷺ», голос читает « paix et salut sur lui ».
+- Чёток нет. Музыки нет, только тихие звуки.
+- В деле 7 — уточнение по Сунне для женщин: молитва над умершим для всех; провожать процессию до кладбища — для мужчин (хадис Умм Атыйи).
+- Перед публикацией тексты хадисов показать знающему человеку.
+
+## Форматы и план
+
+| Формат | Что | Длина |
+|---|---|---|
+| YouTube лонг 16:9 | крючок + весы + 7 дел + повторение + вызов на 7 дней + призыв | ≈ 10:40 (по прикидке), 2 места под рекламу: ≈ 4:23 и ≈ 7:22 |
+| 7 YouTube Shorts 9:16 | по одному делу: хадис + что сделать сегодня | 25–30 с |
+
+Шортсы нарезаются из озвучки лонга, отдельно ничего не озвучивается. Публикация: лонг + 2 шортса в первый день, дальше по 2 шортса в день.
+
+## Расходы
+
+| Что | Сколько | Чем платим |
+|---|---|---|
+| Озвучка всего лонга (голос Khalid, как в сериях 2–3) | 9 338 символов → **8 083 токена ≈ 0,43 LUMC ≈ 4,3 ₽ ≈ $0,05** (бесплатная проверка цены 29.12) | подписка Lumean |
+| Проба картинок нового вида | 8 картинок ≈ 0,13 LUMC ≈ $0,02 | баланс Lumean (GPT Image 2.6) |
+| Остальные картинки + обложка | ≈ 100 картинок ≈ 1,7 LUMC ≈ $0,20 | баланс Lumean |
+| Видеоклип в крючок (по желанию) | 1 клип 5 с — 30 кредитов vidIQ из 42 на аккаунте islam1000 | vidIQ (MiniMax H3) |
+| Сборка, плашки, карточки, субтитры, печати, звуки, шортсы | — | **бесплатно** (код) |
+
+Других кредитов на клипы почти нет: на остальных аккаунтах vidIQ 1, 1 и 10 кредитов, в Higgsfield 0,55. Поэтому больше одного клипа не получится; остальное «оживление» — бесплатно кодом (движение камеры, частицы света, блики).
+
+## Название, описание, теги
+
+**Название лонга**
+- 🇫🇷 7 petites actions qui pèsent des MONTAGNES (la 7e vaut le mont Ouhoud)
+- 🇷🇺 7 маленьких дел, которые весят как ГОРЫ (седьмое стоит горы Ухуд)
+
+**Обложка**: светлое небо на рассвете, латунные весы; на одной чаше — крошечное светящееся золотое зёрнышко, и эта чаша опущена вниз; за весами поднимается огромная золотая гора. Текст: 🇫🇷 « 3 SECONDES » / « = UNE MONTAGNE ?! » — 🇷🇺 «3 секунды» / «= гора?!».
+
+**Описание** (главы — по прикидке, уточню после сборки)
+
+🇫🇷
+> Quelques secondes… et ta balance penche. Voici 7 petites actions qui pèsent des montagnes le Jour du Jugement, chacune tirée d'un hadith authentique, avec la source à l'écran. À la fin : un défi de 7 jours.
+>
+> ⏱ Chapitres
+> 0:00 L'inverse de la vidéo précédente
+> 0:33 La balance du Jour de la Résurrection
+> 1:11 Action 1 — deux paroles légères et lourdes
+> 2:10 Action 2 — la louange qui remplit la balance
+> 3:03 Action 3 — le tiers du Coran
+> 4:24 Action 4 — un trésor du Paradis
+> 5:25 Action 5 — le bon caractère
+> 6:20 Action 6 — la route
+> 7:23 Action 7 — une montagne comme Ouhoud
+> 8:50 Récapitulatif
+> 9:08 Le défi de 7 jours
+>
+> 📚 Sources : Coran 21:47 et 112:1-4 (traduction du sens) ; al-Boukhari 6406, 6405, 5013, 7375, 4205, 652, 1325, 1278, 6464 ; Muslim 2694, 2691, 223, 813, 2704, 1914, 35, 945, 938, 783, 2626, 1893 ; at-Tirmidhi 2002, 1956, 3426 ; Abou Dawoud 5095.
+>
+> ▶ Vidéo précédente : 6 erreurs qui effacent tes bonnes actions — https://www.youtube.com/watch?v=TbNtFj4rE48
+>
+> Relève le défi : écris « Je relève le défi » en commentaire, et garde le reste entre toi et Allah.
+>
+> #islam #hadith #rappel
+
+🇷🇺
+> Несколько секунд… и твои весы склоняются. Вот 7 маленьких дел, которые весят как горы в Судный день, — каждое из достоверного хадиса, источник на экране. В конце — вызов на 7 дней.
+>
+> ⏱ Главы: 0:00 Обратное прошлому видео · 0:33 Весы Дня воскресения · 1:11 Дело 1 — два слова, лёгкие и тяжёлые · 2:10 Дело 2 — хвала, наполняющая весы · 3:03 Дело 3 — треть Корана · 4:24 Дело 4 — сокровище рая · 5:25 Дело 5 — благой нрав · 6:20 Дело 6 — дорога · 7:23 Дело 7 — гора, как Ухуд · 8:50 Повторение · 9:08 Вызов на 7 дней
+>
+> 📚 Источники: Коран 21:47 и 112:1–4 (перевод смысла); аль-Бухари 6406, 6405, 5013, 7375, 4205, 652, 1325, 1278, 6464; Муслим 2694, 2691, 223, 813, 2704, 1914, 35, 945, 938, 783, 2626, 1893; ат-Тирмизи 2002, 1956, 3426; Абу Дауд 5095.
+>
+> ▶ Прошлое видео: 6 ошибок, которые стирают твои благие дела — https://www.youtube.com/watch?v=TbNtFj4rE48
+>
+> Прими вызов: напиши в комментариях «Я принимаю вызов», а остальное пусть останется между тобой и Аллахом.
+
+**Хэштеги**: #islam #hadith #rappel — (#ислам #хадис #напоминание)
+
+**Теги** (через запятую): islam, hadith, rappel islam, bonnes actions, balance jour du jugement, dhikr, subhanallah wa bihamdihi, alhamdulillah, sourate al ikhlas, la hawla wa la quwwata illa billah, bon caractère islam, prière funéraire, mont ouhoud, sunna, muslim, coran, islam en français, petites actions grandes récompenses
+
+**Закреплённый комментарий**
+
+🇫🇷
+> 🌙 Défi de 7 jours — une action par jour :
+> Jour 1 : Subhâna-llâhi wa bi-hamdihi, subhâna-llâhi-l-'azîm (100 fois dans la journée)
+> Jour 2 : Al-hamdu li-llâh — une fois en pensant vraiment à ce que tu as
+> Jour 3 : Sourate Al-Ikhlâs
+> Jour 4 : Lâ hawla wa lâ quwwata illâ bi-llâh en sortant de chez toi
+> Jour 5 : Un sourire, une parole douce, un « pardon »
+> Jour 6 : Écarter un obstacle de la route
+> Jour 7 : À la prochaine prière sur un mort, reste jusqu'au bout
+> Écris « Je relève le défi » 👇 et garde le reste entre toi et Allah.
+
+🇷🇺
+> 🌙 Вызов на 7 дней — по одному делу в день:
+> День 1: «Субхана-Ллахи ва би-хамдихи, субхана-Ллахи-ль-азым» (100 раз за день)
+> День 2: «Аль-хамду ли-Ллях» — хотя бы раз, по-настоящему думая обо всём, что у тебя есть
+> День 3: сура «Аль-Ихлас»
+> День 4: «Ля хауля ва ля куввата илля би-Ллях», выходя из дома
+> День 5: улыбка, мягкое слово, «прости»
+> День 6: убрать препятствие с дороги
+> День 7: на ближайшей молитве над умершим — остаться до конца
+> Напиши «Я принимаю вызов» 👇, а остальное пусть останется между тобой и Аллахом.
+
+## 7 Shorts 9:16 (нарезка из лонга, 25–30 с)
+
+| № | 🇫🇷 Название | 🇷🇺 Перевод | Из какого дела |
+|---|---|---|---|
+| 1 | 3 secondes qui pèsent une montagne | 3 секунды, которые весят как гора | дело 1 |
+| 2 | Une phrase qui remplit la balance | Фраза, которая наполняет весы | дело 2 |
+| 3 | Le tiers du Coran en quelques secondes | Треть Корана за несколько секунд | дело 3 |
+| 4 | Un trésor du Paradis que personne ne peut voler | Сокровище рая, которое никто не украдёт | дело 4 |
+| 5 | Le plus lourd sur la balance | Самое тяжёлое на весах | дело 5 |
+| 6 | Le geste que personne ne voit | Поступок, которого никто не видит | дело 6 |
+| 7 | Une montagne comme Ouhoud | Гора, как Ухуд | дело 7 |
+
+В конце каждого шортса плашка « VIDÉO COMPLÈTE SUR LA CHAÎNE » — «Полное видео на канале»; в описании — ссылка на лонг. Точные тексты шортсов запишу после озвучки.
+
+## Сценарий лонга (FR + RU, тайминги по прикидке до озвучки)
+
+Обозначения: 🔤 — плашки сверху; 🔖 — печать с источником; 🕌 — карточка с арабским текстом (голос его не читает); 🆕 — биты, добавленные, чтобы ролик был дольше 10 минут. Картинки под каждую фразу распишу в `ep04-kartinki.md` после утверждения сценария.
+
+### Крючок
+
+**0:00–0:07**
+- 🇫🇷 Dans la vidéo précédente, on a vu des montagnes de bonnes actions… devenir poussière. Aujourd'hui, je te montre l'inverse.
+- 🇷🇺 В прошлом видео горы благих дел… превращались в пыль. Сегодня покажу обратное.
+- 🔤 « L'INVERSE » — «Наоборот»
+
+**0:07–0:14**
+- 🇫🇷 Des actions qui prennent quelques secondes… et qui pèsent des montagnes sur ta balance, le Jour du Jugement.
+- 🇷🇺 Дела, которые занимают несколько секунд… и весят как горы на твоих весах в Судный день.
+- 🔤 « QUELQUES SECONDES » — «Несколько секунд»
+- 🔤 « DES MONTAGNES » — «Горы»
+
+**0:14–0:21**
+- 🇫🇷 Ce ne sont pas des astuces que j'invente. Chacune vient d'un hadith authentique, et la source est écrite à l'écran.
+- 🇷🇺 Это не мои придумки. Каждое — из достоверного хадиса, источник написан на экране.
+- 🔤 « HADITHS AUTHENTIQUES » — «Достоверные хадисы»
+
+**0:21–0:29**
+- 🇫🇷 Sept actions. La septième vaut une vraie montagne, une montagne qui porte un nom. Et à la fin, je te propose un défi de sept jours.
+- 🇷🇺 Семь дел. Седьмое стоит настоящей горы — горы, у которой есть имя. А в конце — вызов на семь дней.
+- 🔤 « 7 ACTIONS » — «7 дел»
+- 🔤 « DÉFI DE 7 JOURS » — «Вызов на 7 дней»
+
+🎬 *0:29 — заставка 4 с: « 7 PETITES ACTIONS QUI PÈSENT DES MONTAGNES » — «7 маленьких дел, которые весят как горы».*
+
+
+### Весы Судного дня
+
+**0:33–0:54**
+- 🇫🇷 D'abord, une vérité. Le Jour de la Résurrection, chaque action sera pesée. Allah dit, traduction du sens : « Au Jour de la Résurrection, Nous placerons les balances exactes. Nulle âme ne sera lésée en rien, fût-ce du poids d'un grain de moutarde que Nous ferons venir. Et Nous suffisons largement pour dresser les comptes. »
+- 🇷🇺 Сначала — истина. В День воскресения каждое дело будет взвешено. Аллах говорит (перевод смысла): «В День воскресения Мы установим справедливые весы, и ни с одной душой не поступят несправедливо ни в чём. Даже если [дело] будет весом с горчичное зерно, Мы принесём его. Довольно того, что Мы ведём счёт».
+- 🔤 « LA BALANCE » — «Весы»
+- 🔖 « CORAN · Al-Anbiyâ' 21:47 · traduction du sens » — «Коран · «Пророки» 21:47 · перевод смысла»
+
+**0:55–1:04**
+- 🇫🇷 Un grain de moutarde. C'est minuscule. Alors imagine ce que pèse une action que le Prophète ﷺ lui-même a décrite comme lourde.
+- 🇷🇺 Горчичное зерно — крошечное. Представь же, сколько весит дело, которое сам Пророк ﷺ назвал тяжёлым.
+- 🔤 « UN GRAIN DE MOUTARDE » — «Горчичное зерно»
+
+**1:04–1:11**
+- 🇫🇷 Et la bonne nouvelle : ces actions sont faciles. Tu peux en faire la plupart aujourd'hui, avant même la fin de cette vidéo.
+- 🇷🇺 И хорошая новость: эти дела лёгкие. Большинство из них ты можешь сделать сегодня, ещё до конца этого видео.
+- 🔤 « FACILES » — «Лёгкие»
+
+
+### Дело 1/7 — два лёгких слова
+
+🎬 *1:11 — перебивка 3.5 с: карточка «ACTION 1/7 — Дело 1/7», золотое зёрнышко падает на чашу весов, полоска из 7 зёрнышек сверху заполняется.*
+
+**1:15–1:28**
+- 🇫🇷 Action numéro un : deux paroles. Le Prophète ﷺ a dit : « Deux paroles légères sur la langue, lourdes dans la balance, aimées du Tout-Miséricordieux. » Rapporté par al-Boukhari et Muslim.
+- 🇷🇺 Дело номер один: два слова. Пророк ﷺ сказал: «Два слова лёгкие для языка, тяжёлые на весах, любимые Милостивым». Передали аль-Бухари и Муслим.
+- 🔤 « ACTION 1/7 » — «Дело 1/7»
+- 🔤 « LÉGÈRES · LOURDES » — «Лёгкие · тяжёлые»
+- 🔖 « Al-Boukhari n°6406 · Muslim n°2694 » — «аль-Бухари № 6406 · Муслим № 2694»
+
+**1:29–1:38**
+- 🇫🇷 Ces deux paroles sont écrites à l'écran, en arabe. Apprends-les par cœur. Leur sens : « Gloire et louange à Allah. Gloire à Allah, l'Immense. »
+- 🇷🇺 Эти два слова написаны на экране по-арабски. Выучи их наизусть. Их смысл: «Пречист Аллах и хвала Ему. Пречист Аллах Великий».
+- 🕌 карточка на экране (голос не читает): سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ — *Subhâna-llâhi wa bi-hamdihi, subhâna-llâhi-l-'azîm*
+
+**1:38–1:43**
+- 🇫🇷 Combien de temps ça prend ? Trois secondes. Trois secondes… et la balance penche.
+- 🇷🇺 Сколько времени это занимает? Три секунды. Три секунды… и весы склоняются.
+- 🔤 « 3 SECONDES » — «3 секунды»
+
+**1:43–1:58**
+- 🇫🇷 Et il y a plus encore. Le Prophète ﷺ a dit que celui qui dit la première de ces deux paroles cent fois dans la journée, ses péchés sont effacés, même s'ils étaient comme l'écume de la mer. Rapporté par al-Boukhari et Muslim.
+- 🇷🇺 И это ещё не всё. Пророк ﷺ сказал: кто скажет первое из этих слов сто раз за день, тому простятся грехи, даже если их было столько, сколько пены на море. Передали аль-Бухари и Муслим.
+- 🔤 « 100 FOIS » — «100 раз»
+- 🔤 « L'ÉCUME DE LA MER » — «Пена морская»
+- 🔖 « Al-Boukhari n°6405 · Muslim n°2691 » — «аль-Бухари № 6405 · Муслим № 2691»
+
+**1:59–2:10**
+- 🇫🇷 Cent fois, c'est à peine deux minutes. Dans les transports, en marchant, en attendant que l'eau chauffe. Le temps que tu perds de toute façon… peut devenir une montagne.
+- 🇷🇺 Сто раз — это меньше двух минут. В транспорте, на ходу, пока греется вода. Время, которое ты всё равно теряешь… может стать горой.
+- 🔤 « 2 MINUTES » — «2 минуты»
+
+
+### Дело 2/7 — хвала, которая наполняет весы
+
+🎬 *2:10 — перебивка 3.5 с: карточка «ACTION 2/7 — Дело 2/7», золотое зёрнышко падает на чашу весов, полоска из 7 зёрнышек сверху заполняется.*
+
+**2:13–2:27**
+- 🇫🇷 Action numéro deux : une seule phrase, que tu connais déjà. Le Prophète ﷺ a dit : « La purification est la moitié de la foi, et la louange à Allah remplit la balance. » Rapporté par Muslim.
+- 🇷🇺 Дело номер два: одна фраза, которую ты уже знаешь. Пророк ﷺ сказал: «Чистота — половина веры, а „хвала Аллаху“ наполняет весы». Передал Муслим.
+- 🔤 « ACTION 2/7 » — «Дело 2/7»
+- 🔤 « ELLE REMPLIT LA BALANCE » — «Она наполняет весы»
+- 🔖 « Sahih Muslim n°223 » — «Сахих Муслим № 223»
+
+**2:28–2:32**
+- 🇫🇷 Cette phrase est écrite à l'écran. Son sens : la louange est à Allah.
+- 🇷🇺 Эта фраза написана на экране. Её смысл: хвала Аллаху.
+- 🕌 карточка на экране (голос не читает): الْحَمْدُ لِلَّهِ — *Al-hamdu li-llâh*
+
+**2:32–2:35**
+- 🇫🇷 Pas une partie de la balance. Toute la balance. Remplie.
+- 🇷🇺 Не часть весов. Все весы. Полностью.
+- 🔤 « TOUTE LA BALANCE » — «Все весы»
+
+**2:35–2:43**
+- 🇫🇷 Et dans le même hadith : la glorification et la louange, ensemble, remplissent ce qu'il y a entre les cieux et la terre.
+- 🇷🇺 И в том же хадисе: прославление и хвала вместе наполняют то, что между небесами и землёй.
+- 🔤 « ENTRE LES CIEUX ET LA TERRE » — «Между небесами и землёй»
+
+**2:43–2:53**
+- 🇫🇷 Quand la dire ? Après avoir mangé. Au réveil. Quand une bonne nouvelle arrive. Et aussi quand une épreuve arrive, car Allah reste digne de louange dans tous les cas.
+- 🇷🇺 Когда её говорить? После еды. Проснувшись. Когда приходит хорошая новость. И когда приходит испытание — ведь Аллах достоин хвалы в любом случае.
+- 🔤 « DANS TOUS LES CAS » — «В любом случае»
+
+**2:53–3:03**
+- 🇫🇷 Le problème, ce n'est pas que c'est difficile. C'est qu'on la dit sans y penser. Aujourd'hui, dis-la une fois en pensant vraiment à tout ce que tu as.
+- 🇷🇺 Проблема не в том, что это трудно. А в том, что мы говорим её не задумываясь. Сегодня скажи её хотя бы раз, по-настоящему думая обо всём, что у тебя есть.
+
+
+### Дело 3/7 — сура «Аль-Ихлас»
+
+🎬 *3:03 — перебивка 3.5 с: карточка «ACTION 3/7 — Дело 3/7», золотое зёрнышко падает на чашу весов, полоска из 7 зёрнышек сверху заполняется.*
+
+**3:06–3:14**
+- 🇫🇷 Action numéro trois : une petite sourate, que presque tout le monde connaît. La sourate Al-Ikhlâs, « le Monothéisme pur ».
+- 🇷🇺 Дело номер три: короткая сура, которую знают почти все. Сура «Аль-Ихлас» — «Очищение веры».
+- 🔤 « ACTION 3/7 » — «Дело 3/7»
+- 🔤 « SOURATE AL-IKHLÂS » — «Сура «Аль-Ихлас»»
+
+**3:14–3:28**
+- 🇫🇷 Un homme entendait un autre la réciter encore et encore, et trouvait que c'était peu. Le Prophète ﷺ a dit : « Par Celui qui tient mon âme dans Sa main, elle équivaut au tiers du Coran. » Rapporté par al-Boukhari.
+- 🇷🇺 Один человек слышал, как другой читает её снова и снова, и счёл это малым. Пророк ﷺ сказал: «Клянусь Тем, в Чьей руке моя душа, она равна трети Корана». Передал аль-Бухари.
+- 🔤 « LE TIERS DU CORAN » — «Треть Корана»
+- 🔖 « Al-Boukhari n°5013 » — «аль-Бухари № 5013»
+
+**3:29–3:44**
+- 🇫🇷 Le tiers du Coran, en quelques secondes. Son sens, en français : « Dis : Il est Allah, Unique. Allah, le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. »
+- 🇷🇺 Треть Корана — за несколько секунд. Её смысл: «Скажи: Он — Аллах Единый. Аллах Самодостаточный, к Нему обращаются с нуждами. Он не родил и не был рождён, и нет никого, равного Ему».
+- 🔖 « CORAN · Al-Ikhlâs 112:1-4 · traduction du sens » — «Коран · «Аль-Ихлас» 112:1–4 · перевод смысла»
+
+**3:45–3:54**
+- 🇫🇷 Attention : cela ne veut pas dire que la réciter trois fois remplace la lecture du Coran. Les savants précisent qu'elle ne te dispense pas du reste.
+- 🇷🇺 Внимание: это не значит, что прочитать её трижды — то же, что прочитать Коран. Учёные уточняют: она не освобождает от остального.
+- 🔤 « ELLE NE REMPLACE PAS LE CORAN » — «Она не заменяет Коран»
+
+**3:54–4:15**
+- 🇫🇷 Et un compagnon, qu'Allah l'agrée, qui dirigeait la prière terminait chaque récitation par cette sourate. On lui a demandé pourquoi. Il a répondu : « Parce qu'elle décrit le Tout-Miséricordieux, et j'aime la réciter. » Le Prophète ﷺ a dit : « Dites-lui qu'Allah l'aime. » Rapporté par al-Boukhari et Muslim.
+- 🇷🇺 А один сподвижник, да будет доволен им Аллах, когда вёл молитву, заканчивал каждое чтение этой сурой. Его спросили почему. Он ответил: «Потому что она описывает Милостивого, и я люблю её читать». Пророк ﷺ сказал: «Скажите ему, что Аллах любит его». Передали аль-Бухари и Муслим.
+- 🔤 « ALLAH L'AIME » — «Аллах любит его»
+- 🔖 « Al-Boukhari n°7375 · Muslim n°813 » — «аль-Бухари № 7375 · Муслим № 813»
+
+
+### Пауза — место для рекламы в середине
+
+**4:16–4:23**
+- 🇫🇷 Trois actions sur sept. Avant de continuer, écris en commentaire celle que tu vas faire aujourd'hui. On continue.
+- 🇷🇺 Три дела из семи. Прежде чем продолжить, напиши в комментариях, какое ты сделаешь сегодня. Продолжаем.
+- 🔤 « 3/7 » — «3 из 7»
+
+⬛ *4:23 — затемнение 1 с: первое место под рекламу.*
+
+
+### Дело 4/7 — сокровище рая
+
+🎬 *4:24 — перебивка 3.5 с: карточка «ACTION 4/7 — Дело 4/7», золотое зёрнышко падает на чашу весов, полоска из 7 зёрнышек сверху заполняется.*
+
+**4:27–4:40**
+- 🇫🇷 Action numéro quatre : un trésor. Abou Moussa al-Ach'ari, qu'Allah l'agrée, raconte que le Prophète ﷺ lui a dit : « Veux-tu que je t'indique un trésor parmi les trésors du Paradis ? »
+- 🇷🇺 Дело номер четыре: сокровище. Абу Муса аль-Ашари, да будет доволен им Аллах, рассказывает, что Пророк ﷺ сказал ему: «Указать ли тебе на одно из сокровищ рая?»
+- 🔤 « ACTION 4/7 » — «Дело 4/7»
+- 🔤 « UN TRÉSOR DU PARADIS » — «Сокровище рая»
+
+**4:40–4:50**
+- 🇫🇷 Et il lui a appris une phrase. Elle est écrite à l'écran. Son sens : « Il n'y a de force ni de puissance qu'en Allah. » Rapporté par al-Boukhari et Muslim.
+- 🇷🇺 И научил его фразе. Она написана на экране. Её смысл: «Нет силы и мощи, кроме как у Аллаха». Передали аль-Бухари и Муслим.
+- 🕌 карточка на экране (голос не читает): لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ — *Lâ hawla wa lâ quwwata illâ bi-llâh*
+- 🔖 « Al-Boukhari n°4205 · Muslim n°2704 » — «аль-Бухари № 4205 · Муслим № 2704»
+
+**4:51–4:58**
+- 🇫🇷 Pourquoi un trésor ? Parce que c'est une phrase d'humilité. Tu reconnais que sans Allah, tu ne peux même pas te lever.
+- 🇷🇺 Почему сокровище? Потому что это фраза смирения. Ты признаёшь, что без Аллаха не сможешь даже встать.
+- 🔤 « L'HUMILITÉ » — «Смирение»
+
+**4:58–5:16** 🆕
+- 🇫🇷 Et le Prophète ﷺ a dit que celui qui sort de chez lui en disant : « Au nom d'Allah, je place ma confiance en Allah, il n'y a de force ni de puissance qu'en Allah », il lui est dit : « Tu es guidé, tu es suffi, tu es protégé. » Rapporté par Abou Dawoud et at-Tirmidhi.
+- 🇷🇺 И Пророк ﷺ сказал: тому, кто выходит из дома со словами «Именем Аллаха, уповаю на Аллаха, нет силы и мощи, кроме как у Аллаха», говорят: «Ты направлен, ты обеспечен, ты защищён». Передали Абу Дауд и ат-Тирмизи.
+- 🔤 « EN SORTANT DE CHEZ TOI » — «Выходя из дома»
+- 🔤 « GUIDÉ · SUFFI · PROTÉGÉ » — «Направлен · обеспечен · защищён»
+- 🕌 карточка на экране (голос не читает): بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ — *Bismi-llâh, tawakkaltu 'ala-llâh, lâ hawla wa lâ quwwata illâ bi-llâh*
+- 🔖 « Abou Dawoud n°5095 · at-Tirmidhi n°3426 » — «Абу Дауд № 5095 · ат-Тирмизи № 3426»
+
+**5:17–5:25**
+- 🇫🇷 Dis-la quand une tâche te paraît trop lourde. Quand tu te sens dépassé. Un trésor… qu'on ne peut ni voler, ni perdre.
+- 🇷🇺 Говори её, когда дело кажется слишком тяжёлым. Когда чувствуешь, что не справляешься. Сокровище… которое нельзя ни украсть, ни потерять.
+
+
+### Дело 5/7 — благой нрав
+
+🎬 *5:25 — перебивка 3.5 с: карточка «ACTION 5/7 — Дело 5/7», золотое зёрнышко падает на чашу весов, полоска из 7 зёрнышек сверху заполняется.*
+
+**5:28–5:36**
+- 🇫🇷 Action numéro cinq. Celle-là ne prend pas trois secondes : elle prend toute la journée. Mais c'est la plus lourde de toutes.
+- 🇷🇺 Дело номер пять. Оно занимает не три секунды, а весь день. Но оно — самое тяжёлое из всех.
+- 🔤 « ACTION 5/7 » — «Дело 5/7»
+- 🔤 « LA PLUS LOURDE » — «Самое тяжёлое»
+
+**5:36–5:49**
+- 🇫🇷 Le Prophète ﷺ a dit : « Il n'y a rien de plus lourd dans la balance du croyant, le Jour de la Résurrection, qu'un bon caractère. » Rapporté par at-Tirmidhi, qui l'a jugé authentique.
+- 🇷🇺 Пророк ﷺ сказал: «Нет ничего тяжелее на весах верующего в День воскресения, чем благой нрав». Передал ат-Тирмизи и назвал хадис достоверным.
+- 🔤 « LE BON CARACTÈRE » — «Благой нрав»
+- 🔖 « At-Tirmidhi n°2002 · hasan sahih » — «ат-Тирмизи № 2002 · хасан сахих»
+
+**5:50–6:01**
+- 🇫🇷 Ce n'est pas seulement ce que tu fais pour Allah dans ta prière. C'est aussi comment tu traites Ses créatures. Comment tu parles à ta mère. Comment tu réponds à quelqu'un qui t'énerve.
+- 🇷🇺 Это не только то, что ты делаешь ради Аллаха в молитве. Это и то, как ты относишься к Его творениям. Как ты говоришь с матерью. Как отвечаешь тому, кто тебя раздражает.
+
+**6:01–6:09**
+- 🇫🇷 Et ça commence petit. Le Prophète ﷺ a dit : « Ton sourire à ton frère est une aumône. » Rapporté par at-Tirmidhi.
+- 🇷🇺 И начинается это с малого. Пророк ﷺ сказал: «Твоя улыбка брату — милостыня». Передал ат-Тирмизи.
+- 🔤 « UN SOURIRE = UNE AUMÔNE » — «Улыбка = милостыня»
+- 🔖 « At-Tirmidhi n°1956 » — «ат-Тирмизи № 1956»
+
+**6:10–6:20**
+- 🇫🇷 Aujourd'hui : un sourire, une parole douce, un « pardon » que tu repoussais depuis longtemps. Le plus lourd sur la balance commence par le plus léger.
+- 🇷🇺 Сегодня: улыбка, мягкое слово, «прости», которое ты давно откладывал. Самое тяжёлое на весах начинается с самого лёгкого.
+
+
+### Дело 6/7 — убрать помеху с дороги
+
+🎬 *6:20 — перебивка 3.5 с: карточка «ACTION 6/7 — Дело 6/7», золотое зёрнышко падает на чашу весов, полоска из 7 зёрнышек сверху заполняется.*
+
+**6:23–6:39**
+- 🇫🇷 Action numéro six : un geste que personne ne remarquera. Le Prophète ﷺ a dit : « J'ai vu un homme se promener au Paradis grâce à un arbre qu'il avait coupé au milieu de la route, parce qu'il gênait les gens. » Rapporté par Muslim.
+- 🇷🇺 Дело номер шесть: поступок, которого никто не заметит. Пророк ﷺ сказал: «Я видел человека, который расхаживал в раю благодаря дереву, которое он срубил посреди дороги, потому что оно мешало людям». Передал Муслим.
+- 🔤 « ACTION 6/7 » — «Дело 6/7»
+- 🔤 « LA ROUTE » — «Дорога»
+- 🔖 « Sahih Muslim n°1914 » — «Сахих Муслим № 1914»
+
+**6:40–6:45**
+- 🇫🇷 Un simple arbre sur une route. Un obstacle, enlevé pour que personne ne se blesse.
+- 🇷🇺 Простое дерево на дороге. Препятствие, убранное, чтобы никто не поранился.
+
+**6:45–6:54**
+- 🇫🇷 Et dans un autre récit, un homme a écarté une branche d'épines du chemin : Allah l'en a remercié et lui a pardonné. Rapporté par al-Boukhari.
+- 🇷🇺 А в другом хадисе человек убрал с пути колючую ветку — и Аллах отблагодарил его за это и простил ему. Передал аль-Бухари.
+- 🔤 « UNE BRANCHE D'ÉPINES » — «Колючая ветка»
+- 🔖 « Al-Boukhari n°652 » — «аль-Бухари № 652»
+
+**6:55–7:10** 🆕
+- 🇫🇷 Et le Prophète ﷺ a dit : « La foi comporte soixante-dix et quelques branches. La meilleure est de dire : il n'y a de divinité qu'Allah. Et la plus petite est d'écarter ce qui gêne sur la route. » Rapporté par Muslim.
+- 🇷🇺 И Пророк ﷺ сказал: «Вера — это семьдесят с лишним ветвей. Лучшая из них — слова „нет божества, кроме Аллаха“. А наименьшая — убрать с дороги то, что мешает». Передал Муслим.
+- 🔤 « UNE BRANCHE DE LA FOI » — «Ветвь веры»
+- 🔖 « Sahih Muslim n°35 » — «Сахих Муслим № 35»
+
+**7:11–7:22**
+- 🇫🇷 Aujourd'hui, c'est une bouteille sur le trottoir. Un éclat de verre. Une trottinette qui bloque le passage. Tu te baisses, tu l'enlèves… et personne ne le sait. Sauf Allah.
+- 🇷🇺 Сегодня это бутылка на тротуаре. Осколок стекла. Самокат, который перегородил проход. Ты наклоняешься, убираешь… и никто не знает. Кроме Аллаха.
+- 🔤 « PERSONNE NE LE SAIT » — «Никто не знает»
+- 🔤 « …SAUF ALLAH » — «…кроме Аллаха»
+
+
+⬛ *7:22 — затемнение 1 с: второе место под рекламу.*
+
+### Дело 7/7 — гора Ухуд
+
+🎬 *7:23 — перебивка 3.5 с: карточка «ACTION 7/7 — Дело 7/7», золотое зёрнышко падает на чашу весов, полоска из 7 зёрнышек сверху заполняется.*
+
+**7:26–7:30**
+- 🇫🇷 Et voici la septième. Celle qui vaut une montagne qui porte un nom.
+- 🇷🇺 И вот седьмое. То, что стоит горы, у которой есть имя.
+- 🔤 « ACTION 7/7 » — «Дело 7/7»
+
+**7:30–7:45**
+- 🇫🇷 Abou Hourayra, qu'Allah l'agrée, rapporte que le Prophète ﷺ a dit : « Celui qui assiste à un enterrement jusqu'à ce que la prière soit faite aura un qirât. Et celui qui y reste jusqu'à l'enterrement aura deux qirâts. »
+- 🇷🇺 Абу Хурайра, да будет доволен им Аллах, передаёт, что Пророк ﷺ сказал: «Кто присутствует при похоронах, пока не совершат молитву [над умершим], тому — кират. А кто остаётся до погребения, тому — два кирата».
+- 🔤 « UN QIRÂT » — «Один кират»
+- 🔤 « DEUX QIRÂTS » — «Два кирата»
+
+**7:45–7:59**
+- 🇫🇷 On lui a demandé : « Et que sont les deux qirâts ? » Il a répondu : « Comme deux immenses montagnes. » Et dans une version de Muslim : « Le plus petit des deux est comme le mont Ouhoud. » Rapporté par al-Boukhari et Muslim.
+- 🇷🇺 Его спросили: «А что такое два кирата?» Он ответил: «Как две огромные горы». А в версии Муслима: «Меньший из них — как гора Ухуд». Передали аль-Бухари и Муслим.
+- 🔤 « LE MONT OUHOUD » — «Гора Ухуд»
+- 🔖 « Al-Boukhari n°1325 · Muslim n°945 » — «аль-Бухари № 1325 · Муслим № 945»
+
+**8:00–8:07**
+- 🇫🇷 Ouhoud. Une montagne près de Médine, longue de plusieurs kilomètres. Pour une prière de quelques minutes.
+- 🇷🇺 Ухуд. Гора возле Медины длиной в несколько километров. За молитву в несколько минут.
+- 🔤 « QUELQUES MINUTES » — «Несколько минут»
+
+**8:07–8:15**
+- 🇫🇷 Quand Ibn 'Oumar, qu'Allah les agrée, a entendu ce hadith, il a dit : « Nous avons perdu beaucoup de qirâts ! » Rapporté par Muslim.
+- 🇷🇺 Когда Ибн Умар, да будет доволен Аллах им и его отцом, услышал этот хадис, он сказал: «Сколько же киратов мы упустили!» Передал Муслим.
+- 🔖 « Sahih Muslim n°945 » — «Сахих Муслим № 945»
+
+**8:16–8:38**
+- 🇫🇷 Une précision, selon la Sunna : la prière sur le mort est pour tous, hommes et femmes, même à la mosquée après la prière obligatoire. Accompagner le cortège jusqu'au cimetière concerne les hommes : Oumm 'Atiyya, qu'Allah l'agrée, a dit : « Il nous a été interdit de suivre les cortèges funèbres, mais sans insistance. » Rapporté par al-Boukhari et Muslim.
+- 🇷🇺 Уточнение по Сунне: молитва над умершим — для всех, мужчин и женщин, в том числе в мечети после обязательной молитвы. Сопровождать процессию до кладбища — для мужчин: Умм Атыйя, да будет доволен ею Аллах, сказала: «Нам запретили следовать за похоронной процессией, но не строго». Передали аль-Бухари и Муслим.
+- 🔤 « POUR TOUS » — «Для всех»
+- 🔖 « Al-Boukhari n°1278 · Muslim n°938 » — «аль-Бухари № 1278 · Муслим № 938»
+
+**8:39–8:49**
+- 🇫🇷 Alors la prochaine fois qu'on annonce une prière sur un mort, ne pars pas. Reste. C'est peut-être la plus grande montagne que tu gagneras cette semaine.
+- 🇷🇺 Так что в следующий раз, когда объявят молитву над умершим, не уходи. Останься. Возможно, это самая большая гора, которую ты получишь на этой неделе.
+- 🔤 « RESTE » — «Останься»
+
+
+### Повторение семи дел
+
+**8:49–9:07**
+- 🇫🇷 Récapitulons. Un : les deux paroles légères et lourdes. Deux : la louange qui remplit la balance. Trois : la sourate qui vaut le tiers du Coran. Quatre : le trésor du Paradis. Cinq : le bon caractère. Six : enlever ce qui gêne sur la route. Sept : la prière sur le mort, une montagne comme Ouhoud.
+- 🇷🇺 Повторим. Одно: два слова, лёгкие и тяжёлые. Два: хвала, наполняющая весы. Три: сура, равная трети Корана. Четыре: сокровище рая. Пять: благой нрав. Шесть: убрать с дороги то, что мешает. Семь: молитва над умершим — гора, как Ухуд.
+
+
+### Вызов на 7 дней
+
+**9:07–9:13**
+- 🇫🇷 Maintenant, le défi. Sept jours, sept actions. Une par jour, en plus de ce que tu fais déjà.
+- 🇷🇺 А теперь вызов. Семь дней — семь дел. По одному в день, в дополнение к тому, что ты уже делаешь.
+- 🔤 « DÉFI DE 7 JOURS » — «Вызов на 7 дней»
+
+**9:13–9:27**
+- 🇫🇷 Pourquoi une par jour, et pas tout d'un coup ? Parce que le Prophète ﷺ a dit : « L'action la plus aimée d'Allah est la plus régulière, même si elle est petite. » Rapporté par al-Boukhari et Muslim.
+- 🇷🇺 Почему по одному в день, а не всё сразу? Потому что Пророк ﷺ сказал: «Самое любимое Аллахом дело — самое постоянное, даже если оно малое». Передали аль-Бухари и Муслим.
+- 🔤 « LA RÉGULARITÉ » — «Постоянство»
+- 🔖 « Al-Boukhari n°6464 · Muslim n°783 » — «аль-Бухари № 6464 · Муслим № 783»
+
+**9:28–9:42**
+- 🇫🇷 Et tu n'as besoin de dire à personne ce que tu as fait : souviens-toi de l'erreur numéro un de la vidéo précédente. Garde-le entre toi et Allah. Écris seulement en commentaire « Je relève le défi », pour encourager les autres.
+- 🇷🇺 И никому не нужно рассказывать, что ты сделал: вспомни ошибку номер один из прошлого видео. Пусть это останется между тобой и Аллахом. Напиши в комментариях только «Я принимаю вызов» — чтобы вдохновить других.
+- 🔤 « ENTRE TOI ET ALLAH » — «Между тобой и Аллахом»
+
+**9:42–9:54**
+- 🇫🇷 Et souviens-toi de cette parole du Prophète ﷺ : « Ne méprise aucune bonne action, même le fait de rencontrer ton frère avec un visage souriant. » Rapporté par Muslim.
+- 🇷🇺 И помни слова Пророка ﷺ: «Не пренебрегай ничем из благого, даже тем, чтобы встретить брата с приветливым лицом». Передал Муслим.
+- 🔤 « AUCUNE BONNE ACTION N'EST PETITE » — «Нет малых благих дел»
+- 🔖 « Sahih Muslim n°2626 » — «Сахих Муслим № 2626»
+
+**9:55–10:01**
+- 🇫🇷 Une petite action, faite pour Allah, peut peser plus lourd que tout ce que tu imagines. Laisse une trace.
+- 🇷🇺 Маленькое дело, сделанное ради Аллаха, может весить больше, чем ты представляешь. Оставь след.
+- 🔤 « LAISSE UNE TRACE » — «Оставь след»
+
+
+### Призыв и концовка
+
+**10:01–10:12**
+- 🇫🇷 Si cette vidéo t'a été utile, partage-la. Le Prophète ﷺ a dit : « Celui qui indique un bien a la même récompense que celui qui le fait. » Rapporté par Muslim.
+- 🇷🇺 Если это видео было полезным — поделись им. Пророк ﷺ сказал: «Кто указал на благо, тому награда, как тому, кто его совершил». Передал Муслим.
+- 🔤 « PARTAGE » — «Поделись»
+- 🔖 « Sahih Muslim n°1893 » — «Сахих Муслим № 1893»
+
+**10:13–10:22**
+- 🇫🇷 Abonne-toi pour ne pas rater la prochaine vidéo : les sept qu'Allah abritera à Son ombre, le Jour où il n'y aura pas d'autre ombre que la Sienne.
+- 🇷🇺 Подпишись, чтобы не пропустить следующее видео: семеро, кого Аллах укроет в Своей тени в День, когда не будет иной тени, кроме Его.
+- 🔤 « PROCHAINE VIDÉO » — «Следующее видео»
+
+**10:22–10:27**
+- 🇫🇷 Qu'Allah accepte nos actions, petites et grandes. Que la paix soit sur toi.
+- 🇷🇺 Пусть Аллах примет наши дела, малые и большие. Мир тебе.
+
+🎬 *10:27 — конечная заставка 15 с: подписка + ссылка на серию 3 и следующую серию.*
+
+
+**Итого по прикидке ≈ 10:42** (голос ≈ 16 символов в секунду, как в серии 3; точные тайминги — после озвучки).
+
+## Все источники
+
+| Где в ролике | Источник | Что |
+|---|---|---|
+| Весы | Коран 21:47 (перевод смысла, Хамидулла) | справедливые весы, горчичное зерно |
+| Дело 1 | аль-Бухари № 6406, Муслим № 2694 | два слова, лёгкие на языке и тяжёлые на весах |
+| Дело 1 | аль-Бухари № 6405, Муслим № 2691 | «Субхана-Ллахи ва би-хамдихи» 100 раз — грехи прощаются, даже как пена морская |
+| Дело 2 | Муслим № 223 | «аль-хамду ли-Ллях» наполняет весы |
+| Дело 3 | аль-Бухари № 5013 | «Аль-Ихлас» равна трети Корана |
+| Дело 3 | Коран 112:1–4 (перевод смысла) | смысл суры «Аль-Ихлас» |
+| Дело 3 | аль-Бухари № 7375, Муслим № 813 | «Скажите ему, что Аллах любит его» |
+| Дело 4 | аль-Бухари № 4205, Муслим № 2704 | «Ля хауля ва ля куввата илля би-Ллях» — сокровище рая |
+| Дело 4 | Абу Дауд № 5095, ат-Тирмизи № 3426 | слова при выходе из дома |
+| Дело 5 | ат-Тирмизи № 2002 (хасан сахих), Абу Дауд № 4799 | нет ничего тяжелее на весах, чем благой нрав |
+| Дело 5 | ат-Тирмизи № 1956 | улыбка брату — милостыня |
+| Дело 6 | Муслим № 1914 | человек в раю за срубленное на дороге дерево |
+| Дело 6 | аль-Бухари № 652 | колючая ветка убрана с пути — Аллах простил |
+| Дело 6 | Муслим № 35 | вера — семьдесят с лишним ветвей, наименьшая — убрать помеху с дороги |
+| Дело 7 | аль-Бухари № 1325, Муслим № 945 | кират и два кирата, меньший — как Ухуд; слова Ибн Умара |
+| Дело 7 | аль-Бухари № 1278, Муслим № 938 | Умм Атыйя: женщинам запретили провожать процессию, но не строго |
+| Вызов | аль-Бухари № 6464, Муслим № 783 | самое любимое Аллахом дело — постоянное, даже малое |
+| Вызов | Муслим № 2626 | не пренебрегай ничем из благого |
+| Призыв | Муслим № 1893 | кто указал на благо — награда, как у совершившего |
+
+Анонс в конце: следующая серия — «Семеро, кого Аллах укроет в Своей тени» (аль-Бухари № 660, Муслим № 1031); если тема будет другая, фразу поменяю до озвучки.

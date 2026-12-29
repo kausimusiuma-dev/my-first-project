@@ -1,0 +1,709 @@
+{
+ "title": "7 petites actions qui pèsent des montagnes / 7 маленьких дел, которые весят как горы",
+ "voice": "Khalid (Lumean, template 01a27f2c-982c-7337-b41b-c60bac5a7e63), как в сериях 2–3",
+ "adab": "Людей, лиц, рук, животных нет; у предметов лиц нет. Арабский текст зикров только на экране, голос ИИ его не читает — говорит смысл по-французски. Аяты — только перевод смысла. Музыки нет. После имён сподвижников — «qu'Allah l'agrée».",
+ "parts": [
+  {
+   "id": "hook",
+   "title": "Крючок",
+   "beats": [
+    {
+     "fr": "Dans la vidéo précédente, on a vu des montagnes de bonnes actions… devenir poussière. Aujourd'hui, je te montre l'inverse.",
+     "ru": "В прошлом видео горы благих дел… превращались в пыль. Сегодня покажу обратное.",
+     "pills": [
+      [
+       "L'INVERSE",
+       "Наоборот"
+      ]
+     ]
+    },
+    {
+     "fr": "Des actions qui prennent quelques secondes… et qui pèsent des montagnes sur ta balance, le Jour du Jugement.",
+     "ru": "Дела, которые занимают несколько секунд… и весят как горы на твоих весах в Судный день.",
+     "pills": [
+      [
+       "QUELQUES SECONDES",
+       "Несколько секунд"
+      ],
+      [
+       "DES MONTAGNES",
+       "Горы"
+      ]
+     ]
+    },
+    {
+     "fr": "Ce ne sont pas des astuces que j'invente. Chacune vient d'un hadith authentique, et la source est écrite à l'écran.",
+     "ru": "Это не мои придумки. Каждое — из достоверного хадиса, источник написан на экране.",
+     "pills": [
+      [
+       "HADITHS AUTHENTIQUES",
+       "Достоверные хадисы"
+      ]
+     ]
+    },
+    {
+     "fr": "Sept actions. La septième vaut une vraie montagne, une montagne qui porte un nom. Et à la fin, je te propose un défi de sept jours.",
+     "ru": "Семь дел. Седьмое стоит настоящей горы — горы, у которой есть имя. А в конце — вызов на семь дней.",
+     "pills": [
+      [
+       "7 ACTIONS",
+       "7 дел"
+      ],
+      [
+       "DÉFI DE 7 JOURS",
+       "Вызов на 7 дней"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "title": "Весы Судного дня",
+   "beats": [
+    {
+     "fr": "D'abord, une vérité. Le Jour de la Résurrection, chaque action sera pesée. Allah dit, traduction du sens : « Au Jour de la Résurrection, Nous placerons les balances exactes. Nulle âme ne sera lésée en rien, fût-ce du poids d'un grain de moutarde que Nous ferons venir. Et Nous suffisons largement pour dresser les comptes. »",
+     "ru": "Сначала — истина. В День воскресения каждое дело будет взвешено. Аллах говорит (перевод смысла): «В День воскресения Мы установим справедливые весы, и ни с одной душой не поступят несправедливо ни в чём. Даже если [дело] будет весом с горчичное зерно, Мы принесём его. Довольно того, что Мы ведём счёт».",
+     "pills": [
+      [
+       "LA BALANCE",
+       "Весы"
+      ]
+     ],
+     "stamp": [
+      "CORAN · Al-Anbiyâ' 21:47 · traduction du sens",
+      "Коран · «Пророки» 21:47 · перевод смысла"
+     ]
+    },
+    {
+     "fr": "Un grain de moutarde. C'est minuscule. Alors imagine ce que pèse une action que le Prophète ﷺ lui-même a décrite comme lourde.",
+     "ru": "Горчичное зерно — крошечное. Представь же, сколько весит дело, которое сам Пророк ﷺ назвал тяжёлым.",
+     "pills": [
+      [
+       "UN GRAIN DE MOUTARDE",
+       "Горчичное зерно"
+      ]
+     ]
+    },
+    {
+     "fr": "Et la bonne nouvelle : ces actions sont faciles. Tu peux en faire la plupart aujourd'hui, avant même la fin de cette vidéo.",
+     "ru": "И хорошая новость: эти дела лёгкие. Большинство из них ты можешь сделать сегодня, ещё до конца этого видео.",
+     "pills": [
+      [
+       "FACILES",
+       "Лёгкие"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "title": "Дело 1/7 — два лёгких слова",
+   "beats": [
+    {
+     "fr": "Action numéro un : deux paroles. Le Prophète ﷺ a dit : « Deux paroles légères sur la langue, lourdes dans la balance, aimées du Tout-Miséricordieux. » Rapporté par al-Boukhari et Muslim.",
+     "ru": "Дело номер один: два слова. Пророк ﷺ сказал: «Два слова лёгкие для языка, тяжёлые на весах, любимые Милостивым». Передали аль-Бухари и Муслим.",
+     "pills": [
+      [
+       "ACTION 1/7",
+       "Дело 1/7"
+      ],
+      [
+       "LÉGÈRES · LOURDES",
+       "Лёгкие · тяжёлые"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°6406 · Muslim n°2694",
+      "аль-Бухари № 6406 · Муслим № 2694"
+     ]
+    },
+    {
+     "fr": "Ces deux paroles sont écrites à l'écran, en arabe. Apprends-les par cœur. Leur sens : « Gloire et louange à Allah. Gloire à Allah, l'Immense. »",
+     "ru": "Эти два слова написаны на экране по-арабски. Выучи их наизусть. Их смысл: «Пречист Аллах и хвала Ему. Пречист Аллах Великий».",
+     "card": {
+      "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+      "tr": "Subhâna-llâhi wa bi-hamdihi, subhâna-llâhi-l-'azîm"
+     }
+    },
+    {
+     "fr": "Combien de temps ça prend ? Trois secondes. Trois secondes… et la balance penche.",
+     "ru": "Сколько времени это занимает? Три секунды. Три секунды… и весы склоняются.",
+     "pills": [
+      [
+       "3 SECONDES",
+       "3 секунды"
+      ]
+     ]
+    },
+    {
+     "fr": "Et il y a plus encore. Le Prophète ﷺ a dit que celui qui dit la première de ces deux paroles cent fois dans la journée, ses péchés sont effacés, même s'ils étaient comme l'écume de la mer. Rapporté par al-Boukhari et Muslim.",
+     "ru": "И это ещё не всё. Пророк ﷺ сказал: кто скажет первое из этих слов сто раз за день, тому простятся грехи, даже если их было столько, сколько пены на море. Передали аль-Бухари и Муслим.",
+     "pills": [
+      [
+       "100 FOIS",
+       "100 раз"
+      ],
+      [
+       "L'ÉCUME DE LA MER",
+       "Пена морская"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°6405 · Muslim n°2691",
+      "аль-Бухари № 6405 · Муслим № 2691"
+     ]
+    },
+    {
+     "fr": "Cent fois, c'est à peine deux minutes. Dans les transports, en marchant, en attendant que l'eau chauffe. Le temps que tu perds de toute façon… peut devenir une montagne.",
+     "ru": "Сто раз — это меньше двух минут. В транспорте, на ходу, пока греется вода. Время, которое ты всё равно теряешь… может стать горой.",
+     "pills": [
+      [
+       "2 MINUTES",
+       "2 минуты"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Дело 2/7 — хвала, которая наполняет весы",
+   "beats": [
+    {
+     "fr": "Action numéro deux : une seule phrase, que tu connais déjà. Le Prophète ﷺ a dit : « La purification est la moitié de la foi, et la louange à Allah remplit la balance. » Rapporté par Muslim.",
+     "ru": "Дело номер два: одна фраза, которую ты уже знаешь. Пророк ﷺ сказал: «Чистота — половина веры, а „хвала Аллаху“ наполняет весы». Передал Муслим.",
+     "pills": [
+      [
+       "ACTION 2/7",
+       "Дело 2/7"
+      ],
+      [
+       "ELLE REMPLIT LA BALANCE",
+       "Она наполняет весы"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim n°223",
+      "Сахих Муслим № 223"
+     ]
+    },
+    {
+     "fr": "Cette phrase est écrite à l'écran. Son sens : la louange est à Allah.",
+     "ru": "Эта фраза написана на экране. Её смысл: хвала Аллаху.",
+     "card": {
+      "ar": "الْحَمْدُ لِلَّهِ",
+      "tr": "Al-hamdu li-llâh"
+     }
+    },
+    {
+     "fr": "Pas une partie de la balance. Toute la balance. Remplie.",
+     "ru": "Не часть весов. Все весы. Полностью.",
+     "pills": [
+      [
+       "TOUTE LA BALANCE",
+       "Все весы"
+      ]
+     ]
+    },
+    {
+     "fr": "Et dans le même hadith : la glorification et la louange, ensemble, remplissent ce qu'il y a entre les cieux et la terre.",
+     "ru": "И в том же хадисе: прославление и хвала вместе наполняют то, что между небесами и землёй.",
+     "pills": [
+      [
+       "ENTRE LES CIEUX ET LA TERRE",
+       "Между небесами и землёй"
+      ]
+     ]
+    },
+    {
+     "fr": "Quand la dire ? Après avoir mangé. Au réveil. Quand une bonne nouvelle arrive. Et aussi quand une épreuve arrive, car Allah reste digne de louange dans tous les cas.",
+     "ru": "Когда её говорить? После еды. Проснувшись. Когда приходит хорошая новость. И когда приходит испытание — ведь Аллах достоин хвалы в любом случае.",
+     "pills": [
+      [
+       "DANS TOUS LES CAS",
+       "В любом случае"
+      ]
+     ]
+    },
+    {
+     "fr": "Le problème, ce n'est pas que c'est difficile. C'est qu'on la dit sans y penser. Aujourd'hui, dis-la une fois en pensant vraiment à tout ce que tu as.",
+     "ru": "Проблема не в том, что это трудно. А в том, что мы говорим её не задумываясь. Сегодня скажи её хотя бы раз, по-настоящему думая обо всём, что у тебя есть."
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Дело 3/7 — сура «Аль-Ихлас»",
+   "beats": [
+    {
+     "fr": "Action numéro trois : une petite sourate, que presque tout le monde connaît. La sourate Al-Ikhlâs, « le Monothéisme pur ».",
+     "ru": "Дело номер три: короткая сура, которую знают почти все. Сура «Аль-Ихлас» — «Очищение веры».",
+     "pills": [
+      [
+       "ACTION 3/7",
+       "Дело 3/7"
+      ],
+      [
+       "SOURATE AL-IKHLÂS",
+       "Сура «Аль-Ихлас»"
+      ]
+     ]
+    },
+    {
+     "fr": "Un homme entendait un autre la réciter encore et encore, et trouvait que c'était peu. Le Prophète ﷺ a dit : « Par Celui qui tient mon âme dans Sa main, elle équivaut au tiers du Coran. » Rapporté par al-Boukhari.",
+     "ru": "Один человек слышал, как другой читает её снова и снова, и счёл это малым. Пророк ﷺ сказал: «Клянусь Тем, в Чьей руке моя душа, она равна трети Корана». Передал аль-Бухари.",
+     "pills": [
+      [
+       "LE TIERS DU CORAN",
+       "Треть Корана"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°5013",
+      "аль-Бухари № 5013"
+     ]
+    },
+    {
+     "fr": "Le tiers du Coran, en quelques secondes. Son sens, en français : « Dis : Il est Allah, Unique. Allah, le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui. »",
+     "ru": "Треть Корана — за несколько секунд. Её смысл: «Скажи: Он — Аллах Единый. Аллах Самодостаточный, к Нему обращаются с нуждами. Он не родил и не был рождён, и нет никого, равного Ему».",
+     "stamp": [
+      "CORAN · Al-Ikhlâs 112:1-4 · traduction du sens",
+      "Коран · «Аль-Ихлас» 112:1–4 · перевод смысла"
+     ]
+    },
+    {
+     "fr": "Attention : cela ne veut pas dire que la réciter trois fois remplace la lecture du Coran. Les savants précisent qu'elle ne te dispense pas du reste.",
+     "ru": "Внимание: это не значит, что прочитать её трижды — то же, что прочитать Коран. Учёные уточняют: она не освобождает от остального.",
+     "pills": [
+      [
+       "ELLE NE REMPLACE PAS LE CORAN",
+       "Она не заменяет Коран"
+      ]
+     ]
+    },
+    {
+     "fr": "Et un compagnon, qu'Allah l'agrée, qui dirigeait la prière terminait chaque récitation par cette sourate. On lui a demandé pourquoi. Il a répondu : « Parce qu'elle décrit le Tout-Miséricordieux, et j'aime la réciter. » Le Prophète ﷺ a dit : « Dites-lui qu'Allah l'aime. » Rapporté par al-Boukhari et Muslim.",
+     "ru": "А один сподвижник, да будет доволен им Аллах, когда вёл молитву, заканчивал каждое чтение этой сурой. Его спросили почему. Он ответил: «Потому что она описывает Милостивого, и я люблю её читать». Пророк ﷺ сказал: «Скажите ему, что Аллах любит его». Передали аль-Бухари и Муслим.",
+     "pills": [
+      [
+       "ALLAH L'AIME",
+       "Аллах любит его"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°7375 · Muslim n°813",
+      "аль-Бухари № 7375 · Муслим № 813"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pause",
+   "title": "Пауза — место для рекламы в середине",
+   "beats": [
+    {
+     "fr": "Trois actions sur sept. Avant de continuer, écris en commentaire celle que tu vas faire aujourd'hui. On continue.",
+     "ru": "Три дела из семи. Прежде чем продолжить, напиши в комментариях, какое ты сделаешь сегодня. Продолжаем.",
+     "pills": [
+      [
+       "3/7",
+       "3 из 7"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Дело 4/7 — сокровище рая",
+   "beats": [
+    {
+     "fr": "Action numéro quatre : un trésor. Abou Moussa al-Ach'ari, qu'Allah l'agrée, raconte que le Prophète ﷺ lui a dit : « Veux-tu que je t'indique un trésor parmi les trésors du Paradis ? »",
+     "ru": "Дело номер четыре: сокровище. Абу Муса аль-Ашари, да будет доволен им Аллах, рассказывает, что Пророк ﷺ сказал ему: «Указать ли тебе на одно из сокровищ рая?»",
+     "pills": [
+      [
+       "ACTION 4/7",
+       "Дело 4/7"
+      ],
+      [
+       "UN TRÉSOR DU PARADIS",
+       "Сокровище рая"
+      ]
+     ]
+    },
+    {
+     "fr": "Et il lui a appris une phrase. Elle est écrite à l'écran. Son sens : « Il n'y a de force ni de puissance qu'en Allah. » Rapporté par al-Boukhari et Muslim.",
+     "ru": "И научил его фразе. Она написана на экране. Её смысл: «Нет силы и мощи, кроме как у Аллаха». Передали аль-Бухари и Муслим.",
+     "card": {
+      "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "tr": "Lâ hawla wa lâ quwwata illâ bi-llâh"
+     },
+     "stamp": [
+      "Al-Boukhari n°4205 · Muslim n°2704",
+      "аль-Бухари № 4205 · Муслим № 2704"
+     ]
+    },
+    {
+     "fr": "Pourquoi un trésor ? Parce que c'est une phrase d'humilité. Tu reconnais que sans Allah, tu ne peux même pas te lever.",
+     "ru": "Почему сокровище? Потому что это фраза смирения. Ты признаёшь, что без Аллаха не сможешь даже встать.",
+     "pills": [
+      [
+       "L'HUMILITÉ",
+       "Смирение"
+      ]
+     ]
+    },
+    {
+     "new": true,
+     "fr": "Et le Prophète ﷺ a dit que celui qui sort de chez lui en disant : « Au nom d'Allah, je place ma confiance en Allah, il n'y a de force ni de puissance qu'en Allah », il lui est dit : « Tu es guidé, tu es suffi, tu es protégé. » Rapporté par Abou Dawoud et at-Tirmidhi.",
+     "ru": "И Пророк ﷺ сказал: тому, кто выходит из дома со словами «Именем Аллаха, уповаю на Аллаха, нет силы и мощи, кроме как у Аллаха», говорят: «Ты направлен, ты обеспечен, ты защищён». Передали Абу Дауд и ат-Тирмизи.",
+     "pills": [
+      [
+       "EN SORTANT DE CHEZ TOI",
+       "Выходя из дома"
+      ],
+      [
+       "GUIDÉ · SUFFI · PROTÉGÉ",
+       "Направлен · обеспечен · защищён"
+      ]
+     ],
+     "card": {
+      "ar": "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "tr": "Bismi-llâh, tawakkaltu 'ala-llâh, lâ hawla wa lâ quwwata illâ bi-llâh"
+     },
+     "stamp": [
+      "Abou Dawoud n°5095 · at-Tirmidhi n°3426",
+      "Абу Дауд № 5095 · ат-Тирмизи № 3426"
+     ]
+    },
+    {
+     "fr": "Dis-la quand une tâche te paraît trop lourde. Quand tu te sens dépassé. Un trésor… qu'on ne peut ni voler, ni perdre.",
+     "ru": "Говори её, когда дело кажется слишком тяжёлым. Когда чувствуешь, что не справляешься. Сокровище… которое нельзя ни украсть, ни потерять."
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "title": "Дело 5/7 — благой нрав",
+   "beats": [
+    {
+     "fr": "Action numéro cinq. Celle-là ne prend pas trois secondes : elle prend toute la journée. Mais c'est la plus lourde de toutes.",
+     "ru": "Дело номер пять. Оно занимает не три секунды, а весь день. Но оно — самое тяжёлое из всех.",
+     "pills": [
+      [
+       "ACTION 5/7",
+       "Дело 5/7"
+      ],
+      [
+       "LA PLUS LOURDE",
+       "Самое тяжёлое"
+      ]
+     ]
+    },
+    {
+     "fr": "Le Prophète ﷺ a dit : « Il n'y a rien de plus lourd dans la balance du croyant, le Jour de la Résurrection, qu'un bon caractère. » Rapporté par at-Tirmidhi, qui l'a jugé authentique.",
+     "ru": "Пророк ﷺ сказал: «Нет ничего тяжелее на весах верующего в День воскресения, чем благой нрав». Передал ат-Тирмизи и назвал хадис достоверным.",
+     "pills": [
+      [
+       "LE BON CARACTÈRE",
+       "Благой нрав"
+      ]
+     ],
+     "stamp": [
+      "At-Tirmidhi n°2002 · hasan sahih",
+      "ат-Тирмизи № 2002 · хасан сахих"
+     ]
+    },
+    {
+     "fr": "Ce n'est pas seulement ce que tu fais pour Allah dans ta prière. C'est aussi comment tu traites Ses créatures. Comment tu parles à ta mère. Comment tu réponds à quelqu'un qui t'énerve.",
+     "ru": "Это не только то, что ты делаешь ради Аллаха в молитве. Это и то, как ты относишься к Его творениям. Как ты говоришь с матерью. Как отвечаешь тому, кто тебя раздражает."
+    },
+    {
+     "fr": "Et ça commence petit. Le Prophète ﷺ a dit : « Ton sourire à ton frère est une aumône. » Rapporté par at-Tirmidhi.",
+     "ru": "И начинается это с малого. Пророк ﷺ сказал: «Твоя улыбка брату — милостыня». Передал ат-Тирмизи.",
+     "pills": [
+      [
+       "UN SOURIRE = UNE AUMÔNE",
+       "Улыбка = милостыня"
+      ]
+     ],
+     "stamp": [
+      "At-Tirmidhi n°1956",
+      "ат-Тирмизи № 1956"
+     ]
+    },
+    {
+     "fr": "Aujourd'hui : un sourire, une parole douce, un « pardon » que tu repoussais depuis longtemps. Le plus lourd sur la balance commence par le plus léger.",
+     "ru": "Сегодня: улыбка, мягкое слово, «прости», которое ты давно откладывал. Самое тяжёлое на весах начинается с самого лёгкого."
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "title": "Дело 6/7 — убрать помеху с дороги",
+   "beats": [
+    {
+     "fr": "Action numéro six : un geste que personne ne remarquera. Le Prophète ﷺ a dit : « J'ai vu un homme se promener au Paradis grâce à un arbre qu'il avait coupé au milieu de la route, parce qu'il gênait les gens. » Rapporté par Muslim.",
+     "ru": "Дело номер шесть: поступок, которого никто не заметит. Пророк ﷺ сказал: «Я видел человека, который расхаживал в раю благодаря дереву, которое он срубил посреди дороги, потому что оно мешало людям». Передал Муслим.",
+     "pills": [
+      [
+       "ACTION 6/7",
+       "Дело 6/7"
+      ],
+      [
+       "LA ROUTE",
+       "Дорога"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim n°1914",
+      "Сахих Муслим № 1914"
+     ]
+    },
+    {
+     "fr": "Un simple arbre sur une route. Un obstacle, enlevé pour que personne ne se blesse.",
+     "ru": "Простое дерево на дороге. Препятствие, убранное, чтобы никто не поранился."
+    },
+    {
+     "fr": "Et dans un autre récit, un homme a écarté une branche d'épines du chemin : Allah l'en a remercié et lui a pardonné. Rapporté par al-Boukhari.",
+     "ru": "А в другом хадисе человек убрал с пути колючую ветку — и Аллах отблагодарил его за это и простил ему. Передал аль-Бухари.",
+     "pills": [
+      [
+       "UNE BRANCHE D'ÉPINES",
+       "Колючая ветка"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°652",
+      "аль-Бухари № 652"
+     ]
+    },
+    {
+     "new": true,
+     "fr": "Et le Prophète ﷺ a dit : « La foi comporte soixante-dix et quelques branches. La meilleure est de dire : il n'y a de divinité qu'Allah. Et la plus petite est d'écarter ce qui gêne sur la route. » Rapporté par Muslim.",
+     "ru": "И Пророк ﷺ сказал: «Вера — это семьдесят с лишним ветвей. Лучшая из них — слова „нет божества, кроме Аллаха“. А наименьшая — убрать с дороги то, что мешает». Передал Муслим.",
+     "pills": [
+      [
+       "UNE BRANCHE DE LA FOI",
+       "Ветвь веры"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim n°35",
+      "Сахих Муслим № 35"
+     ]
+    },
+    {
+     "fr": "Aujourd'hui, c'est une bouteille sur le trottoir. Un éclat de verre. Une trottinette qui bloque le passage. Tu te baisses, tu l'enlèves… et personne ne le sait. Sauf Allah.",
+     "ru": "Сегодня это бутылка на тротуаре. Осколок стекла. Самокат, который перегородил проход. Ты наклоняешься, убираешь… и никто не знает. Кроме Аллаха.",
+     "pills": [
+      [
+       "PERSONNE NE LE SAIT",
+       "Никто не знает"
+      ],
+      [
+       "…SAUF ALLAH",
+       "…кроме Аллаха"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a7",
+   "title": "Дело 7/7 — гора Ухуд",
+   "beats": [
+    {
+     "fr": "Et voici la septième. Celle qui vaut une montagne qui porte un nom.",
+     "ru": "И вот седьмое. То, что стоит горы, у которой есть имя.",
+     "pills": [
+      [
+       "ACTION 7/7",
+       "Дело 7/7"
+      ]
+     ]
+    },
+    {
+     "fr": "Abou Hourayra, qu'Allah l'agrée, rapporte que le Prophète ﷺ a dit : « Celui qui assiste à un enterrement jusqu'à ce que la prière soit faite aura un qirât. Et celui qui y reste jusqu'à l'enterrement aura deux qirâts. »",
+     "ru": "Абу Хурайра, да будет доволен им Аллах, передаёт, что Пророк ﷺ сказал: «Кто присутствует при похоронах, пока не совершат молитву [над умершим], тому — кират. А кто остаётся до погребения, тому — два кирата».",
+     "pills": [
+      [
+       "UN QIRÂT",
+       "Один кират"
+      ],
+      [
+       "DEUX QIRÂTS",
+       "Два кирата"
+      ]
+     ]
+    },
+    {
+     "fr": "On lui a demandé : « Et que sont les deux qirâts ? » Il a répondu : « Comme deux immenses montagnes. » Et dans une version de Muslim : « Le plus petit des deux est comme le mont Ouhoud. » Rapporté par al-Boukhari et Muslim.",
+     "ru": "Его спросили: «А что такое два кирата?» Он ответил: «Как две огромные горы». А в версии Муслима: «Меньший из них — как гора Ухуд». Передали аль-Бухари и Муслим.",
+     "pills": [
+      [
+       "LE MONT OUHOUD",
+       "Гора Ухуд"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°1325 · Muslim n°945",
+      "аль-Бухари № 1325 · Муслим № 945"
+     ]
+    },
+    {
+     "fr": "Ouhoud. Une montagne près de Médine, longue de plusieurs kilomètres. Pour une prière de quelques minutes.",
+     "ru": "Ухуд. Гора возле Медины длиной в несколько километров. За молитву в несколько минут.",
+     "pills": [
+      [
+       "QUELQUES MINUTES",
+       "Несколько минут"
+      ]
+     ]
+    },
+    {
+     "fr": "Quand Ibn 'Oumar, qu'Allah les agrée, a entendu ce hadith, il a dit : « Nous avons perdu beaucoup de qirâts ! » Rapporté par Muslim.",
+     "ru": "Когда Ибн Умар, да будет доволен Аллах им и его отцом, услышал этот хадис, он сказал: «Сколько же киратов мы упустили!» Передал Муслим.",
+     "stamp": [
+      "Sahih Muslim n°945",
+      "Сахих Муслим № 945"
+     ]
+    },
+    {
+     "fr": "Une précision, selon la Sunna : la prière sur le mort est pour tous, hommes et femmes, même à la mosquée après la prière obligatoire. Accompagner le cortège jusqu'au cimetière concerne les hommes : Oumm 'Atiyya, qu'Allah l'agrée, a dit : « Il nous a été interdit de suivre les cortèges funèbres, mais sans insistance. » Rapporté par al-Boukhari et Muslim.",
+     "ru": "Уточнение по Сунне: молитва над умершим — для всех, мужчин и женщин, в том числе в мечети после обязательной молитвы. Сопровождать процессию до кладбища — для мужчин: Умм Атыйя, да будет доволен ею Аллах, сказала: «Нам запретили следовать за похоронной процессией, но не строго». Передали аль-Бухари и Муслим.",
+     "pills": [
+      [
+       "POUR TOUS",
+       "Для всех"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°1278 · Muslim n°938",
+      "аль-Бухари № 1278 · Муслим № 938"
+     ]
+    },
+    {
+     "fr": "Alors la prochaine fois qu'on annonce une prière sur un mort, ne pars pas. Reste. C'est peut-être la plus grande montagne que tu gagneras cette semaine.",
+     "ru": "Так что в следующий раз, когда объявят молитву над умершим, не уходи. Останься. Возможно, это самая большая гора, которую ты получишь на этой неделе.",
+     "pills": [
+      [
+       "RESTE",
+       "Останься"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Повторение семи дел",
+   "beats": [
+    {
+     "fr": "Récapitulons. Un : les deux paroles légères et lourdes. Deux : la louange qui remplit la balance. Trois : la sourate qui vaut le tiers du Coran. Quatre : le trésor du Paradis. Cinq : le bon caractère. Six : enlever ce qui gêne sur la route. Sept : la prière sur le mort, une montagne comme Ouhoud.",
+     "ru": "Повторим. Одно: два слова, лёгкие и тяжёлые. Два: хвала, наполняющая весы. Три: сура, равная трети Корана. Четыре: сокровище рая. Пять: благой нрав. Шесть: убрать с дороги то, что мешает. Семь: молитва над умершим — гора, как Ухуд."
+    }
+   ]
+  },
+  {
+   "id": "defi",
+   "title": "Вызов на 7 дней",
+   "beats": [
+    {
+     "fr": "Maintenant, le défi. Sept jours, sept actions. Une par jour, en plus de ce que tu fais déjà.",
+     "ru": "А теперь вызов. Семь дней — семь дел. По одному в день, в дополнение к тому, что ты уже делаешь.",
+     "pills": [
+      [
+       "DÉFI DE 7 JOURS",
+       "Вызов на 7 дней"
+      ]
+     ]
+    },
+    {
+     "fr": "Pourquoi une par jour, et pas tout d'un coup ? Parce que le Prophète ﷺ a dit : « L'action la plus aimée d'Allah est la plus régulière, même si elle est petite. » Rapporté par al-Boukhari et Muslim.",
+     "ru": "Почему по одному в день, а не всё сразу? Потому что Пророк ﷺ сказал: «Самое любимое Аллахом дело — самое постоянное, даже если оно малое». Передали аль-Бухари и Муслим.",
+     "pills": [
+      [
+       "LA RÉGULARITÉ",
+       "Постоянство"
+      ]
+     ],
+     "stamp": [
+      "Al-Boukhari n°6464 · Muslim n°783",
+      "аль-Бухари № 6464 · Муслим № 783"
+     ]
+    },
+    {
+     "fr": "Et tu n'as besoin de dire à personne ce que tu as fait : souviens-toi de l'erreur numéro un de la vidéo précédente. Garde-le entre toi et Allah. Écris seulement en commentaire « Je relève le défi », pour encourager les autres.",
+     "ru": "И никому не нужно рассказывать, что ты сделал: вспомни ошибку номер один из прошлого видео. Пусть это останется между тобой и Аллахом. Напиши в комментариях только «Я принимаю вызов» — чтобы вдохновить других.",
+     "pills": [
+      [
+       "ENTRE TOI ET ALLAH",
+       "Между тобой и Аллахом"
+      ]
+     ]
+    },
+    {
+     "fr": "Et souviens-toi de cette parole du Prophète ﷺ : « Ne méprise aucune bonne action, même le fait de rencontrer ton frère avec un visage souriant. » Rapporté par Muslim.",
+     "ru": "И помни слова Пророка ﷺ: «Не пренебрегай ничем из благого, даже тем, чтобы встретить брата с приветливым лицом». Передал Муслим.",
+     "pills": [
+      [
+       "AUCUNE BONNE ACTION N'EST PETITE",
+       "Нет малых благих дел"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim n°2626",
+      "Сахих Муслим № 2626"
+     ]
+    },
+    {
+     "fr": "Une petite action, faite pour Allah, peut peser plus lourd que tout ce que tu imagines. Laisse une trace.",
+     "ru": "Маленькое дело, сделанное ради Аллаха, может весить больше, чем ты представляешь. Оставь след.",
+     "pills": [
+      [
+       "LAISSE UNE TRACE",
+       "Оставь след"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "title": "Призыв и концовка",
+   "beats": [
+    {
+     "fr": "Si cette vidéo t'a été utile, partage-la. Le Prophète ﷺ a dit : « Celui qui indique un bien a la même récompense que celui qui le fait. » Rapporté par Muslim.",
+     "ru": "Если это видео было полезным — поделись им. Пророк ﷺ сказал: «Кто указал на благо, тому награда, как тому, кто его совершил». Передал Муслим.",
+     "pills": [
+      [
+       "PARTAGE",
+       "Поделись"
+      ]
+     ],
+     "stamp": [
+      "Sahih Muslim n°1893",
+      "Сахих Муслим № 1893"
+     ]
+    },
+    {
+     "fr": "Abonne-toi pour ne pas rater la prochaine vidéo : les sept qu'Allah abritera à Son ombre, le Jour où il n'y aura pas d'autre ombre que la Sienne.",
+     "ru": "Подпишись, чтобы не пропустить следующее видео: семеро, кого Аллах укроет в Своей тени в День, когда не будет иной тени, кроме Его.",
+     "pills": [
+      [
+       "PROCHAINE VIDÉO",
+       "Следующее видео"
+      ]
+     ]
+    },
+    {
+     "fr": "Qu'Allah accepte nos actions, petites et grandes. Que la paix soit sur toi.",
+     "ru": "Пусть Аллах примет наши дела, малые и большие. Мир тебе."
+    }
+   ]
+  }
+ ]
+}
