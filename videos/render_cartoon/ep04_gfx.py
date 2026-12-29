@@ -416,6 +416,31 @@ def motes_fast(img, t, n=22, seed_val=7):
         img.alpha_composite(spr, (int(x) - sz // 2, int(y) - sz // 2))
 
 
+def plate_layer(text, size=86, sub=None):
+    """Крупная плашка крючка: кремовый текст на изумруде с золотой рамкой, 2–3 строки."""
+    f = font('InterDisplay-Black.otf', size)
+    lines = text.split('\n')
+    tw = max(f.getlength(x) for x in lines)
+    while tw > 900 and size > 50:
+        size -= 4; f = font('InterDisplay-Black.otf', size); tw = max(f.getlength(x) for x in lines)
+    lh = int(size * 1.16)
+    fs = font('Inter-SemiBold.otf', 40) if sub else None
+    bw = int(tw + 110); bh = int(lh * len(lines) + 80 + (60 if sub else 0))
+    lay = Image.new('RGBA', (bw + 60, bh + 70), (0, 0, 0, 0))
+    sh = Image.new('RGBA', lay.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((30, 44, 30 + bw, 44 + bh), 44, fill=(0, 0, 0, 120))
+    lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((30, 30, 30 + bw, 30 + bh), 44, fill=EMERALD_D + (238,), outline=GOLD + (255,), width=6)
+    d.rounded_rectangle((46, 46, 14 + bw, 14 + bh), 32, outline=GOLD + (110,), width=2)
+    y = 30 + 40
+    for ln in lines:
+        d.text((30 + bw / 2, y + lh / 2), ln, font=f, fill=CREAM, anchor='mm'); y += lh
+    if sub:
+        d.text((30 + bw / 2, y + 30), sub, font=fs, fill=GOLD_L, anchor='mm')
+    return lay
+
+
 def title_card(t, dur=4.0, bg=None, fr='7 PETITES ACTIONS\nQUI PÈSENT DES MONTAGNES', ru='7 маленьких дел, которые весят как горы'):
     """Заставка после крючка: полоска из 7 пустых зёрнышек, название поднимается."""
     img = (bg or sand_bg()).copy()

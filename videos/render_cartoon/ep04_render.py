@@ -191,6 +191,13 @@ def frame(t):
         return c.convert('RGB')
     img = background(t)
     img.alpha_composite(G['grad'], (0, G['H'] - 300))
+    p = G['spec'].get('plate')
+    if p and p['start'] <= t < p['end']:  # крупная плашка крючка — сразу с первого кадра
+        lay = cache_get(('plate', p['text']), lambda: gx.plate_layer(p['text']))
+        a = smooth((p['end'] - t) / 0.3)
+        if a < 0.999:
+            lay = lay.copy(); lay.putalpha(lay.getchannel('A').point(lambda v: int(v * a)))
+        img.alpha_composite(lay, ((G['W'] - lay.width) // 2, 70))
     draw_pills(img, t)
     draw_dhikr(img, t)
     draw_stamps(img, t)

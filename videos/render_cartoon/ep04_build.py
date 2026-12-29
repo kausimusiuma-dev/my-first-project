@@ -14,6 +14,7 @@ sys.path.insert(0, HERE)
 import ep04_pictures as PIC
 
 SR = 48000
+HOOK_PLATE = '3 SECONDES\n= UNE MONTAGNE ?'
 TITLE, CARD, HOLD, BLACK, END = 4.0, 3.5, 1.0, 1.0, 15.0
 CARD_TITLES = {
     'a1': ('DEUX PAROLES\nLÉGÈRES ET LOURDES', 'Два слова: лёгкие и тяжёлые'),
@@ -200,10 +201,11 @@ def main():
             nx = pills[i + 1]['start'] - 0.05 if i + 1 < len(pills) else total
             o['end'] = max(o['end'], min(o['start'] + 1.8, nx))
 
-    # первый кадр ролика — сразу с плашкой крючка, без проявления
-    for o in pills:
-        if o['start'] < 0.3:
-            o['start'] = -1.0
+    # первый кадр ролика — сразу крупная плашка крючка (вместо первой маленькой плашки)
+    plate = None
+    if pills and pills[0]['start'] < 0.3:
+        plate = dict(text=HOOK_PLATE, start=-1.0, end=shots[0]['cut'][1] - 0.1)
+        pills = pills[1:]
 
     # ---- обрезка для пробы ----
     if until is not None:
@@ -253,7 +255,7 @@ def main():
     json.dump(dict(cues=cues), open(os.path.join(out, 'cues.json'), 'w'))
 
     spec = dict(W=1920, H=1080, fps=30, total=round(total, 3), xfade=0.6, shots=shots, cards=cards,
-                pills=pills, stamps=stamps, dhikr=dhikr, captions=dict(max_words=7, max_chars=46))
+                pills=pills, stamps=stamps, dhikr=dhikr, plate=plate, captions=dict(max_words=7, max_chars=46))
     json.dump(spec, open(os.path.join(out, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 
     def tc(x):
