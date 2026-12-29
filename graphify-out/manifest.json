@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "videos/README.md": {
-    "mtime": 1798528449.5339947,
-    "seen": 1798528461.0734613,
-    "ast_hash": "4d119740cb3d9a85924f9be47a7b502a",
+    "mtime": 1798530308.8943324,
+    "seen": 1798530309.7714055,
+    "ast_hash": "ffd137bb479be4c0ba71af27d4281d4e",
     "semantic_hash": ""
   },
   "videos/ep01-trois-notifications.md": {
@@ -102,9 +102,9 @@
     "semantic_hash": ""
   },
   "videos/render_cartoon/README.md": {
-    "mtime": 1798528458.7920346,
-    "seen": 1798528461.0734715,
-    "ast_hash": "9990f6ad1ccbca7ddb16445ce1f4d7f3",
+    "mtime": 1798530308.8943324,
+    "seen": 1798530309.7714174,
+    "ast_hash": "ded6de062bd25cd563edebe000d83c6c",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep03_long_script.json": {
@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_gfx.py": {
-    "mtime": 1798528324.6878476,
-    "seen": 1798528461.0734482,
-    "ast_hash": "45e63a54f972dc3963185331a09f130f",
+    "mtime": 1798529928.700747,
+    "seen": 1798530309.771388,
+    "ast_hash": "d379098607bbfa4ac50b49d4e2c6d27d",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_long_script.json": {
@@ -198,9 +198,45 @@
     "semantic_hash": ""
   },
   "videos/ep04-7-petites-actions.md": {
-    "mtime": 1798528458.8064706,
-    "seen": 1798528461.073468,
-    "ast_hash": "02d2802a7bfd3ef2e0bc5afbf0f64ba0",
+    "mtime": 1798530294.1810122,
+    "seen": 1798530309.771413,
+    "ast_hash": "f82d0e69fd97fc8873e769dd12c45a4d",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/ep04_build.py": {
+    "mtime": 1798530126.5413013,
+    "seen": 1798530309.771386,
+    "ast_hash": "ea3455a3ae58d08c7bb0fdaf9e7c96ea",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/ep04_pictures.py": {
+    "mtime": 1798529902.172573,
+    "seen": 1798530309.7713904,
+    "ast_hash": "c8f971c3f810dfc9d0e2f03323e8dc71",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/ep04_render.py": {
+    "mtime": 1798529928.7009993,
+    "seen": 1798530309.771392,
+    "ast_hash": "1355c0e37ae93bf373040d41d73d5fdd",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/mix.py": {
+    "mtime": 1798530090.27258,
+    "seen": 1798530309.7713945,
+    "ast_hash": "32956e94439c0d6704195b0942e9607d",
+    "semantic_hash": ""
+  },
+  "videos/render_cartoon/sfx.py": {
+    "mtime": 1798529685.903872,
+    "seen": 1798530309.771398,
+    "ast_hash": "1467c415f5105806ec60c1c8594529b8",
+    "semantic_hash": ""
+  },
+  "videos/ep04-kartinki.md": {
+    "mtime": 1798530308.8806522,
+    "seen": 1798530309.7714138,
+    "ast_hash": "4c84607ebd6a3057a6d6d8b85b99d8de",
     "semantic_hash": ""
   }
 }

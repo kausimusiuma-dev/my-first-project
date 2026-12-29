@@ -270,16 +270,24 @@ def medallion(img, lines, cx, cy, r=170, t=1.0):
         aa = 2 * math.pi * k / 36
         x, y = c + (2 * R - 13) * math.cos(aa), c + (2 * R - 13) * math.sin(aa)
         d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=GOLD + (255,))
+    head = 'SOURCE'
+    if lines and lines[0].upper() in ('CORAN', 'HADITH', 'HADITH QUDSI'):
+        head, lines = lines[0].upper(), lines[1:]
     fs = int(R * 0.30)
-    f_small = font('Inter-Bold.otf', int(fs * 0.85))
-    d.text((c, c - 2 * R * 0.52), 'SOURCE', font=f_small, fill=BRASS_D + (255,), anchor='mm')
+    d.text((c, c - 2 * R * 0.56), head, font=font('Inter-Bold.otf', int(fs * 1.1)), fill=BRASS_D + (255,), anchor='mm')
     n = len(lines)
-    y = c - (n - 1) * fs * 1.25
-    for ln in lines:
-        ff = font('InterDisplay-Black.otf', fs * 2)
-        while ff.getlength(ln) > 2 * R * 1.55 and ff.size > 20:
-            ff = font('InterDisplay-Black.otf', ff.size - 4)
-        d.text((c, y), ln, font=ff, fill=EMERALD_D + (255,), anchor='mm'); y += fs * 2.5
+    big = font('InterDisplay-Black.otf', int(fs * 2.1))
+    small = font('Inter-SemiBold.otf', int(fs * 1.45))
+    fonts_ = [big if (k == 0 or ('n°' in ln)) else small for k, ln in enumerate(lines)]
+    fitted = []
+    for ln, ff in zip(lines, fonts_):
+        while ff.getlength(ln) > 2 * R * 1.5 and ff.size > 20:
+            ff = font(ff.path, ff.size - 4)
+        fitted.append(ff)
+    hs = [ff.size * 1.18 for ff in fitted]
+    y = c + 2 * R * 0.08 - sum(hs) / 2
+    for ln, ff, hh in zip(lines, fitted, hs):
+        d.text((c, y + hh / 2), ln, font=ff, fill=EMERALD_D + (255,), anchor='mm'); y += hh
     lay = lay.resize((size, size), Image.LANCZOS).rotate(-8, resample=Image.BICUBIC)
     if a < 1:
         al = lay.getchannel('A').point(lambda v: int(v * a)); lay.putalpha(al)
@@ -353,6 +361,107 @@ def light_motes(img, t, n=26, seed_val=7):
     lay.putalpha(m.filter(ImageFilter.GaussianBlur(1.6)))
     img.alpha_composite(lay)
 
+
+
+# ---------- готовые слои для сборки (рисуются один раз и кэшируются) ----------
+
+def _crop_layer(draw_fn, w=W, h=H):
+    """Рисует на прозрачном кадре и возвращает (слой, x, y) по границам нарисованного."""
+    lay = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    draw_fn(lay)
+    bb = lay.getchannel('A').getbbox() or (0, 0, 1, 1)
+    return lay.crop(bb), bb[0], bb[1]
+
+
+def pill_layer(text, cx, cy, size=58):
+    return _crop_layer(lambda im: pill(im, text, cx, cy, size))
+
+
+def medallion_layer(lines, r=118):
+    lay, x, y = _crop_layer(lambda im: medallion(im, lines, W / 2, H / 2, r=r, t=1.0))
+    return lay
+
+
+def dhikr_layer(ar, tr, cy=440):
+    return _crop_layer(lambda im: dhikr_card(im, ar, tr, cy=cy))
+
+
+def caption_layer(words, cur, baseline=985, size=56):
+    return _crop_layer(lambda im: caption(im, words, cur, baseline, size))
+
+
+_MOTE = None
+
+
+def motes_fast(img, t, n=22, seed_val=7):
+    """Дешёвые светящиеся пылинки: готовый мягкий спрайт вместо размытия всего кадра."""
+    global _MOTE
+    import random
+    if _MOTE is None:
+        m = Image.new('L', (24, 24), 0)
+        ImageDraw.Draw(m).ellipse((7, 7, 17, 17), fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(2.4))
+        _MOTE = m
+    rnd = random.Random(seed_val)
+    w, h = img.size
+    for _ in range(n):
+        x0, y0 = rnd.uniform(0, w), rnd.uniform(0, h)
+        vx, vy = rnd.uniform(-14, 14), rnd.uniform(-26, -8)
+        sc = rnd.uniform(0.5, 1.0); ph = rnd.uniform(0, 6.28)
+        x = (x0 + vx * t) % w; y = (y0 + vy * t) % h
+        al = 0.55 * (0.5 + 0.5 * math.sin(ph + t * 1.3))
+        sz = max(6, int(24 * sc))
+        a = _MOTE.resize((sz, sz)).point(lambda v: int(v * al))
+        spr = Image.new('RGBA', (sz, sz), GOLD_L + (0,)); spr.putalpha(a)
+        img.alpha_composite(spr, (int(x) - sz // 2, int(y) - sz // 2))
+
+
+def title_card(t, dur=4.0, bg=None, fr='7 PETITES ACTIONS\nQUI PÈSENT DES MONTAGNES', ru='7 маленьких дел, которые весят как горы'):
+    """Заставка после крючка: полоска из 7 пустых зёрнышек, название поднимается."""
+    img = (bg or sand_bg()).copy()
+    d = ImageDraw.Draw(img)
+    # зёрнышки появляются по одному
+    ss = 2
+    lay = Image.new('RGBA', (W * ss, H * ss), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
+    gap = 84; x0 = W / 2 - gap * 3
+    for i in range(7):
+        k = back_out((t - 0.2 - i * 0.12) / 0.35)
+        if t > 0.2 + i * 0.12:
+            seed(dl, x0 + gap * i, 300, 20 * max(0.05, k), ss=ss)
+    img.alpha_composite(lay.resize((W, H), Image.LANCZOS))
+    a = ease_out((t - 0.5) / 0.6)
+    f = font('InterDisplay-Black.otf', 104)
+    y = 470 + (1 - a) * 40
+    for line in fr.split('\n'):
+        d.text((W / 2, y), line, font=f, fill=EMERALD_D + (int(255 * a),), anchor='mm'); y += 124
+    b = ease_out((t - 1.0) / 0.6)
+    d.text((W / 2, y + 24), ru, font=font('Inter-SemiBold.otf', 42), fill=BRASS_D + (int(230 * b),), anchor='mm')
+    if t < 0.25:
+        img = Image.blend(Image.new('RGBA', img.size, GOLD_L + (255,)), img, ease_out(t / 0.25))
+    if t > dur - 0.35:
+        img = Image.blend(img, Image.new('RGBA', img.size, (255, 244, 220, 255)), ease_in_out((t - (dur - 0.35)) / 0.35))
+    return img
+
+
+def end_card(t, dur=15.0, bg=None):
+    """Конечная заставка: название канала, «Abonne-toi», места под элементы конечной заставки YouTube."""
+    img = (bg or sand_bg()).copy()
+    d = ImageDraw.Draw(img)
+    a = ease_out(t / 0.8)
+    d.text((W / 2, 150), 'Laisse une trace', font=font('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf', 92),
+           fill=EMERALD_D + (int(255 * a),), anchor='mm')
+    d.text((W / 2, 240), 'Abonne-toi · Partage · Relève le défi', font=font('Inter-SemiBold.otf', 44),
+           fill=BRASS_D + (int(230 * a),), anchor='mm')
+    # две рамки под видео (YouTube ставит туда свои элементы)
+    for x0 in (250, 1010):
+        d.rounded_rectangle((x0, 400, x0 + 660, 400 + 372), 28, outline=GOLD + (int(200 * a),), width=5)
+        d.rounded_rectangle((x0 + 10, 410, x0 + 650, 762), 22, fill=EMERALD + (int(40 * a),))
+    d.text((580, 820), 'Vidéo précédente', font=font('Inter-Bold.otf', 38), fill=EMERALD + (int(255 * a),), anchor='mm')
+    d.text((1340, 820), 'À voir aussi', font=font('Inter-Bold.otf', 38), fill=EMERALD + (int(255 * a),), anchor='mm')
+    seed_bar(img, 7, pop=1.0, y=960)
+    if t > dur - 0.6:
+        img = Image.blend(img, Image.new('RGBA', img.size, (0, 0, 0, 255)), ease_in_out((t - (dur - 0.6)) / 0.6))
+    return img
 
 # ---------- проба оформления ----------
 
