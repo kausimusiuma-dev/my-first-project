@@ -318,7 +318,7 @@ YouTube снимает с монетизации «повторяющийся» 
 
 🇷🇺 «Абу Муса аль-Ашари, да будет доволен им Аллах, рассказывает, что Пророк, мир ему и благословение, сказал ему: «Указать ли тебе на одно из сокровищ рая? Говори: ля хауля ва ля куввата илля би-Ллях». Её смысл: «Нет силы и мощи ни у кого, кроме Аллаха». Дело 4 из 7 серии «7 маленьких дел, которые весят как горы». Источник: аль-Бухари № 4205, Муслим № 2704. ▶ Полное видео: https://www.youtube.com/watch?v=uxJSi1E3x8o».
 
-Под вышедшей версией QWiT6PIDz_k 30.12 зритель @laurentchenebert написал «Ça veux rien dire» («Это ничего не значит»): в нарезке не было слов, кому Пророк ﷺ сказал и что сокровище — это сама фраза. Новая версия выходит 02.01.2027, если пользователь согласится заменить ею старую (старую тогда скрыть).
+Под вышедшей версией QWiT6PIDz_k 30.12 зритель @laurentchenebert написал «Ça veux rien dire» («Это ничего не значит»): в нарезке не было слов, кому Пророк ﷺ сказал и что сокровище — это сама фраза. Пользователь 30.12 согласился на замену: новая версия выходит 02.01.2027, старая QWiT6PIDz_k в тот же день становится приватной. Ответ зрителю (FR: «Merci pour ta remarque, tu as raison : le Short est trop court ici 🙏 …» — RU: «Спасибо за замечание, ты прав: здесь Short слишком короткий…») одобрен; ждёт разрешения YouTube на ответы в комментариях.
 
 #### Short 5 (30,0 с, исправлен 30.12) · `laisse-une-trace_ep4_short5.mp4`
 
@@ -435,7 +435,7 @@ YouTube снимает с монетизации «повторяющийся» 
 | Short 1 « 3 secondes qui pèsent une montagne » | 29.12.2026 | https://www.youtube.com/watch?v=-Q9EAkd7Nsk |
 | Short 2 « Une phrase qui remplit la balance » | 29.12.2026 | https://www.youtube.com/watch?v=5yluA2ITuew |
 | Short 3 « Le tiers du Coran en quelques secondes » | 30.12.2026 | https://www.youtube.com/watch?v=V-jEjKs7zWk |
-| Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 | https://www.youtube.com/watch?v=QWiT6PIDz_k (старая нарезка; исправленная — черновик `c0a6b4a5-5423-4981-8822-51fb69012716`, план 02.01.2027 при согласии заменить) |
+| Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 | https://www.youtube.com/watch?v=QWiT6PIDz_k (старая нарезка, 02.01.2027 станет приватной; исправленная — черновик `c0a6b4a5-5423-4981-8822-51fb69012716`, выходит 02.01.2027) |
 | Short 5 « Le plus lourd sur la balance » | 31.12.2026 (план) | черновик vidIQ `c493d92d-045e-420c-a013-eaf28ee1871e` |
 | Short 6 « Le geste que personne ne voit » | 31.12.2026 (план) | черновик vidIQ `dedf4008-9c29-4100-8b3e-9e23b317d45c` |
 | Short 7 « Une montagne comme Ouhoud » | 01.01.2027 (план) | черновик vidIQ `53c393da-0b1d-4c55-88d1-b4fd79546709` |
