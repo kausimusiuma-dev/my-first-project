@@ -2,7 +2,7 @@
 
 🇫🇷 **Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes** — 🇷🇺 **Когда всё казалось потерянным… что Аллах сделал для 5 пророков**
 
-Статус: **собрано 30.12.2026 — лонг 11:46 и 5 Shorts по 24,9–26,3 с; лонг выходит 30.12, Shorts — с 31.12 (см. «Публикация»).**
+Статус: **опубликовано 30.12.2026 — лонг https://www.youtube.com/watch?v=VY1PUmBXDdc (11:46); 5 Shorts по 24,9–26,3 с выходят 31.12–02.01.2027 (см. «Публикация»).**
 - Крючок с первой секунды: « Un feu qui ne brûle pas… » и крупная плашка « UN FEU QUI NE BRÛLE PAS » на первом кадре, открытая петля «фраза со дна моря — в конце» закрывается в истории 5.
 - Озвучка (Lumean, голос Khalid): лонг + 5 крючков Shorts + фраза-переход — один заказ `01a2c73c-c0b9-791e-a110-3ff18745a801` (9 019 токенов ≈ 4,8 ₽). Проверка: текст прочитан полностью, все 67 смысловых фраз нашлись в озвучке.
 - Готовый лонг: **11:46**, 1920×1080, 30 к/с, громкость −14 LUFS, 134 плана, 9 карточек (заставка, 5 перебивок « ISSUE n/5 », 2 затемнения, концовка), 68 плашек (из них 3 крупные плашки крючка), 39 лент-источников, 4 карточки с арабским текстом. Места под рекламу (затемнение 1 с): **4:47** и **8:00**.
@@ -150,7 +150,7 @@
 
 ### Готовые Shorts (собраны 30.12, код `render_cartoon/ep05_shorts.py`)
 
-У каждого: первый кадр — крупная плашка-крючок; сверху всё время плашка « ISSUE n/5 »; по ходу — плашки, лента-источник и карточка с арабским текстом из лонга; субтитры по смыслу; в конце (≈ 6 с) плашка « VIDÉO COMPLÈTE · Quand tout semblait perdu… 5 prophètes » со стрелкой вниз — «Полное видео». Громкость −14 LUFS. Описание каждого кончается строкой « ▶ Vidéo complète : ссылка на лонг » — «▶ Полное видео: …», затем хэштеги. Фраза-переход в конце у всех одна: 🇫🇷 « Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. » — 🇷🇺 «Остальные четыре истории — в полном видео: ссылка прямо под этим роликом.»
+У каждого: первый кадр — крупная плашка-крючок; сверху всё время плашка « ISSUE n/5 »; по ходу — плашки, лента-источник и карточка с арабским текстом из лонга; субтитры по смыслу; в конце (≈ 6 с) плашка « VIDÉO COMPLÈTE · Quand tout semblait perdu… 5 prophètes » со стрелкой вниз — «Полное видео». Громкость −14 LUFS. Описание каждого кончается строкой « ▶ Vidéo complète : https://www.youtube.com/watch?v=VY1PUmBXDdc » — «▶ Полное видео: …», затем хэштеги. Фраза-переход в конце у всех одна: 🇫🇷 « Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. » — 🇷🇺 «Остальные четыре истории — в полном видео: ссылка прямо под этим роликом.»
 
 #### Short 1 (24,9 с) · `laisse-une-trace_ep5_short1.mp4`
 
@@ -176,13 +176,15 @@
 > Nouh, paix sur lui, a appelé son peuple pendant 950 ans, et presque personne n'a cru. Alors il a dit à Allah : « Je suis vaincu. Accorde-moi la victoire. » Histoire 1 sur 5 de la vidéo « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes ».
 > Sources : Coran 29:14 ; 54:10-12 (traduction du sens).
 >
-> ▶ Vidéo complète : ссылка на лонг
+> ▶ Vidéo complète : https://www.youtube.com/watch?v=VY1PUmBXDdc
 >
 > #islam #prophètes #coran #shorts
 
-🇷🇺 «Нух, мир ему, призывал свой народ 950 лет, и почти никто не уверовал. Тогда он сказал Аллаху: «Я побеждён — помоги же!» История 1 из 5 ролика «Когда всё казалось потерянным… что Аллах сделал для 5 пророков». Источники: Коран 29:14; 54:10–12 (перевод смысла). ▶ Полное видео: ссылка на лонг».
+🇷🇺 «Нух, мир ему, призывал свой народ 950 лет, и почти никто не уверовал. Тогда он сказал Аллаху: «Я побеждён — помоги же!» История 1 из 5 ролика «Когда всё казалось потерянным… что Аллах сделал для 5 пророков». Источники: Коран 29:14; 54:10–12 (перевод смысла). ▶ Полное видео: https://www.youtube.com/watch?v=VY1PUmBXDdc».
 
 **Теги**: islam, prophète nouh, histoire de nouh, histoires des prophètes, coran, invocation, patience, shorts
+
+**Ссылка**: выйдет по плану (см. «Публикация»)
 
 #### Short 2 (26,2 с) · `laisse-une-trace_ep5_short2.mp4`
 
@@ -208,13 +210,15 @@
 > Jeté dans un brasier, Ibrahim, paix sur lui, a dit une seule phrase : « Allah nous suffit, et quel excellent garant. » Et Allah a dit au feu : « Sois une fraîcheur salutaire. » Histoire 2 sur 5 de la vidéo « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes ».
 > Sources : Coran 21:68-69 ; 37:97 (traduction du sens) ; al-Boukhari n°4563.
 >
-> ▶ Vidéo complète : ссылка на лонг
+> ▶ Vidéo complète : https://www.youtube.com/watch?v=VY1PUmBXDdc
 >
 > #islam #prophètes #hadith #shorts
 
-🇷🇺 «Брошенный в костёр, Ибрахим, мир ему, сказал одну-единственную фразу: «Нам достаточно Аллаха, и как прекрасен Он как Покровитель». И Аллах сказал огню: «Стань прохладой и миром». История 2 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 21:68–69; 37:97 (перевод смысла); аль-Бухари № 4563. ▶ Полное видео: ссылка на лонг».
+🇷🇺 «Брошенный в костёр, Ибрахим, мир ему, сказал одну-единственную фразу: «Нам достаточно Аллаха, и как прекрасен Он как Покровитель». И Аллах сказал огню: «Стань прохладой и миром». История 2 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 21:68–69; 37:97 (перевод смысла); аль-Бухари № 4563. ▶ Полное видео: https://www.youtube.com/watch?v=VY1PUmBXDdc».
 
 **Теги**: islam, prophète ibrahim, hasbunallah wa nimal wakil, histoire d'ibrahim, histoires des prophètes, hadith, Boukhari 4563, shorts
+
+**Ссылка**: выйдет по плану (см. «Публикация»)
 
 #### Short 3 (25,8 с) · `laisse-une-trace_ep5_short3.mp4`
 
@@ -240,13 +244,15 @@
 > Jeté dans un puits par ses propres frères, Youssouf, paix sur lui, est arrivé au pouvoir en Égypte. Et quand ses frères sont venus devant lui, il leur a dit : « Pas de reproche contre vous aujourd'hui. » Histoire 3 sur 5 de la vidéo « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes ».
 > Sources : Coran 12:92 ; 12:100 (traduction du sens).
 >
-> ▶ Vidéo complète : ссылка на лонг
+> ▶ Vidéo complète : https://www.youtube.com/watch?v=VY1PUmBXDdc
 >
 > #islam #prophètes #coran #shorts
 
-🇷🇺 «Брошенный в колодец собственными братьями, Юсуф, мир ему, пришёл к власти в Египте. А когда братья пришли к нему, он сказал им: «Сегодня нет вам упрёка». История 3 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 12:92; 12:100 (перевод смысла). ▶ Полное видео: ссылка на лонг».
+🇷🇺 «Брошенный в колодец собственными братьями, Юсуф, мир ему, пришёл к власти в Египте. А когда братья пришли к нему, он сказал им: «Сегодня нет вам упрёка». История 3 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 12:92; 12:100 (перевод смысла). ▶ Полное видео: https://www.youtube.com/watch?v=VY1PUmBXDdc».
 
 **Теги**: islam, prophète youssouf, histoire de youssouf, sourate youssouf, pardon, histoires des prophètes, coran, shorts
+
+**Ссылка**: выйдет по плану (см. «Публикация»)
 
 #### Short 4 (26,3 с) · `laisse-une-trace_ep5_short4.mp4`
 
@@ -273,13 +279,15 @@
 > La mer devant, l'armée de Pharaon derrière. Les compagnons de Moussa, paix sur lui, s'écriaient : « Nous allons être rattrapés ! » Et lui a répondu : « Jamais ! Mon Seigneur est avec moi, Il va me guider. » Histoire 4 sur 5 de la vidéo « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes ».
 > Sources : Coran 26:61-63 (traduction du sens).
 >
-> ▶ Vidéo complète : ссылка на лонг
+> ▶ Vidéo complète : https://www.youtube.com/watch?v=VY1PUmBXDdc
 >
 > #islam #prophètes #coran #shorts
 
-🇷🇺 «Впереди море, позади войско Фараона. Спутники Мусы, мир ему, кричали: «Нас настигнут!» А он ответил: «Ни в коем случае! Со мной мой Господь, Он укажет мне путь». История 4 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 26:61–63 (перевод смысла). ▶ Полное видео: ссылка на лонг».
+🇷🇺 «Впереди море, позади войско Фараона. Спутники Мусы, мир ему, кричали: «Нас настигнут!» А он ответил: «Ни в коем случае! Со мной мой Господь, Он укажет мне путь». История 4 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 26:61–63 (перевод смысла). ▶ Полное видео: https://www.youtube.com/watch?v=VY1PUmBXDdc».
 
 **Теги**: islam, prophète moussa, histoire de moussa, la mer rouge, tawakkul, histoires des prophètes, coran, shorts
+
+**Ссылка**: выйдет по плану (см. «Публикация»)
 
 #### Short 5 (25,8 с) · `laisse-une-trace_ep5_short5.mp4`
 
@@ -305,13 +313,15 @@
 > Au fond de la mer, dans les ténèbres, Younous, paix sur lui, a dit une phrase, et Allah l'a sauvé. Le Prophète, paix et salut sur lui, a dit qu'aucun musulman n'invoque avec elle pour quoi que ce soit sans qu'Allah lui réponde. Histoire 5 sur 5 de la vidéo « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes ».
 > Sources : Coran 21:87-88 (traduction du sens) ; at-Tirmidhi n°3505.
 >
-> ▶ Vidéo complète : ссылка на лонг
+> ▶ Vidéo complète : https://www.youtube.com/watch?v=VY1PUmBXDdc
 >
 > #islam #prophètes #dua #shorts
 
-🇷🇺 «На дне моря, во мраке, Юнус, мир ему, сказал одну фразу, и Аллах спас его. Пророк, мир ему и благословение, сказал: ни один мусульманин не взывает ею о чём-либо без того, чтобы Аллах не ответил ему. История 5 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 21:87–88 (перевод смысла); ат-Тирмизи № 3505. ▶ Полное видео: ссылка на лонг».
+🇷🇺 «На дне моря, во мраке, Юнус, мир ему, сказал одну фразу, и Аллах спас его. Пророк, мир ему и благословение, сказал: ни один мусульманин не взывает ею о чём-либо без того, чтобы Аллах не ответил ему. История 5 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 21:87–88 (перевод смысла); ат-Тирмизи № 3505. ▶ Полное видео: https://www.youtube.com/watch?v=VY1PUmBXDdc».
 
 **Теги**: islam, prophète younous, invocation de younous, la ilaha illa anta subhanaka, dua, histoires des prophètes, coran, shorts
+
+**Ссылка**: выйдет по плану (см. «Публикация»)
 
 ## Публикация (YouTube, канал @laisseunetrace, через vidIQ islam1000)
 
@@ -319,16 +329,18 @@
 
 | Ролик | Дата | Ссылка |
 |---|---|---|
-| Лонг « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes » | 30.12.2026 | LONG_LINK |
-| Short 1 « Il a appelé 950 ans… » | 31.12.2026 (план) | SHORT1 |
-| Short 2 « La phrase d'Ibrahim dans le feu » | 01.01.2027 (план) | SHORT2 |
-| Short 3 « Du fond d'un puits… au pouvoir » | 01.01.2027 (план) | SHORT3 |
-| Short 4 « La mer devant, l'armée derrière » | 02.01.2027 (план) | SHORT4 |
-| Short 5 « La phrase dite au fond de la mer » | 02.01.2027 (план) | SHORT5 |
+| Лонг « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes » | 30.12.2026 | https://www.youtube.com/watch?v=VY1PUmBXDdc |
+| Short 1 « Il a appelé 950 ans… » | 31.12.2026 (план) | черновик vidIQ `9cf9bf71-6716-4816-890c-a6f61c7dc21c` |
+| Short 2 « La phrase d'Ibrahim dans le feu » | 01.01.2027 (план) | черновик vidIQ `21ba3be4-c0de-4d39-9b19-b03e7b612b27` |
+| Short 3 « Du fond d'un puits… au pouvoir » | 01.01.2027 (план) | черновик vidIQ `b10874ae-1cd0-4370-8301-f47f423d53da` |
+| Short 4 « La mer devant, l'armée derrière » | 02.01.2027 (план) | черновик vidIQ `1c508fd9-c297-4922-8e69-e444f85ba40e` |
+| Short 5 « La phrase dite au fond de la mer » | 02.01.2027 (план) | черновик vidIQ `9189a216-875a-446d-b3be-f03f2c0e964c` |
+
+Обложка лонга загружена вместе с роликом и встала (проверено по превью YouTube). Shorts публикуются по напоминаниям: 31.12 в 10:22, 01.01 в 10:22, 02.01 в 10:07 по Парижу.
 
 Сделать вручную в YouTube Studio:
 - закрепить комментарий с фразой Юнуса (текст выше);
-- у каждого Short поставить «Похожее видео» → лонг серии 5;
+- у каждого Short поставить «Похожее видео» → лонг `VY1PUmBXDdc`;
 - реклама в середине лонга: 4:47 и 8:00;
 - конечная заставка лонга (последние 15 с, с 11:31): «Видео» → серия 4 `uxJSi1E3x8o`, «Подписка».
 
