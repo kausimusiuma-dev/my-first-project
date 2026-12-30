@@ -2,7 +2,7 @@
 
 🇫🇷 **7 petites actions qui pèsent des montagnes** — 🇷🇺 **7 маленьких дел, которые весят как горы**
 
-Статус: **опубликовано 29.12.2026 — лонг https://www.youtube.com/watch?v=uxJSi1E3x8o (11:03) и Shorts 1–2; Shorts 3–7 выходят по 2 в день (см. «Публикация»).**
+Статус: **опубликовано 29.12.2026 (Shorts 3–4 — 30.12) — лонг https://www.youtube.com/watch?v=uxJSi1E3x8o (11:03) и Shorts 1–4; Shorts 5–7 выходят по 2 в день (см. «Публикация»).**
 - Крючок с первой секунды (решение пользователя 29.12): « Trois secondes… » и крупная плашка « 3 SECONDES = UNE MONTAGNE ? » на первом кадре; прежнее начало с отсылкой к серии 3 убрано.
 - Озвучка (Lumean, голос Khalid): лонг — заказ `01a2c0b5-5263-7c39-8c4d-e7f8c2017036` (8 083 токена); новый крючок + 7 крючков Shorts + фраза-переход — заказ `01a2c0d8-1a9b-74c8-b3c9-015a90c02839` (765 токенов ≈ 0,41 ₽). Проверка: текст прочитан полностью, совпадение 100 %.
 - Готовый лонг: **11:03**, 1920×1080, 30 к/с, громкость −14 LUFS, 140 планов (107 картинок Lumean + 1 клип vidIQ), 11 карточек, 55 плашек, 20 печатей-источников, 4 карточки зикров. Места под рекламу (затемнение 1 с): **4:26** и **7:33**.
@@ -270,7 +270,7 @@ YouTube снимает с монетизации «повторяющийся» 
 
 **Теги**: islam, hadith, rappel, sourate al ikhlas, coran, tiers du coran, Boukhari 5013, bonnes actions, shorts
 
-**Ссылка**: выйдет по плану (см. «Публикация»)
+**Ссылка**: https://www.youtube.com/watch?v=V-jEjKs7zWk
 
 #### Short 4 (23,8 с) · `laisse-une-trace_ep4_short4.mp4`
 
@@ -304,7 +304,7 @@ YouTube снимает с монетизации «повторяющийся» 
 
 **Теги**: islam, hadith, rappel, la hawla wa la quwwata illa billah, dhikr, trésor du paradis, Boukhari 4205, Muslim 2704, shorts
 
-**Ссылка**: выйдет по плану (см. «Публикация»)
+**Ссылка**: https://www.youtube.com/watch?v=QWiT6PIDz_k
 
 #### Short 5 (24,7 с) · `laisse-une-trace_ep4_short5.mp4`
 
@@ -416,8 +416,8 @@ YouTube снимает с монетизации «повторяющийся» 
 | Лонг « 7 petites actions qui pèsent des MONTAGNES (la 7e vaut le mont Ouhoud) » | 29.12.2026 | https://www.youtube.com/watch?v=uxJSi1E3x8o |
 | Short 1 « 3 secondes qui pèsent une montagne » | 29.12.2026 | https://www.youtube.com/watch?v=-Q9EAkd7Nsk |
 | Short 2 « Une phrase qui remplit la balance » | 29.12.2026 | https://www.youtube.com/watch?v=5yluA2ITuew |
-| Short 3 « Le tiers du Coran en quelques secondes » | 30.12.2026 (план) | черновик vidIQ `b9389e21-2fb5-4760-8110-a6b498c50b1c` |
-| Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 (план) | черновик vidIQ `db4b7beb-6ff5-4853-b010-a894387ab25a` |
+| Short 3 « Le tiers du Coran en quelques secondes » | 30.12.2026 | https://www.youtube.com/watch?v=V-jEjKs7zWk |
+| Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 | https://www.youtube.com/watch?v=QWiT6PIDz_k |
 | Short 5 « Le plus lourd sur la balance » | 31.12.2026 (план) | черновик vidIQ `c493d92d-045e-420c-a013-eaf28ee1871e` |
 | Short 6 « Le geste que personne ne voit » | 31.12.2026 (план) | черновик vidIQ `dedf4008-9c29-4100-8b3e-9e23b317d45c` |
 | Short 7 « Une montagne comme Ouhoud » | 01.01.2027 (план) | черновик vidIQ `53c393da-0b1d-4c55-88d1-b4fd79546709` |
