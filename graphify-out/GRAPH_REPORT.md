@@ -1,16 +1,16 @@
 # Graph Report - my-first-project  (2026-12-30)
 
 ## Corpus Check
-- 45 files · ~136,325 words
+- 54 files · ~160,662 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 539 nodes · 885 edges · 25 communities (19 shown, 6 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.86)
+- 646 nodes · 1199 edges · 27 communities (20 shown, 7 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 15 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7a7c5b6f`
+- Built from commit: `1b684c6b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -29,7 +29,6 @@
 - README.md
 - render3d/README.md
 - cartoon.py
-- os
 - ep04_shorts.py
 - Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)
 - Сценарий лонга (FR + RU, тайминги — оценка до озвучки)
@@ -40,46 +39,48 @@
 - json
 - ep03_plan.py
 - ep04_build.py
+- ep05_render.py
+- json
 
 ## God Nodes (most connected - your core abstractions)
 1. `Партия 4 — ошибки 4, 5 и 6 (28 шт.)` - 31 edges
 2. `Партия 2 — ошибки 1 и 2 (25 шт.)` - 26 edges
 3. `Партия 5 — повторение, лекарство, дуа, призыв, заставка (17 шт.)` - 24 edges
-4. `Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)` - 19 edges
-5. `Серия 2 — длинное видео в новом стиле: картинки + субтитры` - 15 edges
-6. `Сценарий лонга (FR + RU, точные тайминги готового ролика 11:03)` - 14 edges
-7. `Сценарий лонга (FR + RU, тайминги — оценка до озвучки)` - 14 edges
-8. `Длинное видео — сценарий` - 14 edges
-9. `Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — без людей, картинка под каждую фразу` - 14 edges
-10. `action_card()` - 13 edges
+4. `font()` - 21 edges
+5. `Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)` - 19 edges
+6. `Серия 2 — длинное видео в новом стиле: картинки + субтитры` - 15 edges
+7. `Сценарий лонга (FR + RU, точные тайминги готового ролика 11:46)` - 14 edges
+8. `Сценарий лонга (FR + RU, точные тайминги готового ролика 11:03)` - 14 edges
+9. `Длинное видео — сценарий` - 14 edges
+10. `Сценарий лонга ≈ 10 минут (FR + RU, озвучено 27.12) — без людей, картинка под каждую фразу` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `render_cartoon — сборка роликов в стиле «мультяшный ведущий»` --references--> `plate_layer()`  [INFERRED]
   videos/render_cartoon/README.md → videos/render_cartoon/ep04_gfx.py
-- `draw_stamps()` --calls--> `back_out()`  [EXTRACTED]
-  videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
-- `draw_caption()` --calls--> `caption_layer()`  [EXTRACTED]
-  videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
-- `draw_dhikr()` --calls--> `dhikr_layer()`  [EXTRACTED]
-  videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
-- `endplate_layer()` --calls--> `font()`  [EXTRACTED]
-  videos/render_cartoon/ep04_shorts.py → videos/render_cartoon/ep04_gfx.py
+- `draw_ribbons()` --calls--> `ribbon_layer()`  [EXTRACTED]
+  videos/render_cartoon/ep05_render.py → videos/render_cartoon/ep05_gfx.py
+- `frame()` --calls--> `ribbon_layer()`  [EXTRACTED]
+  videos/render_cartoon/ep05_shorts.py → videos/render_cartoon/ep05_gfx.py
+- `draw_arabic()` --calls--> `parchment_layer()`  [EXTRACTED]
+  videos/render_cartoon/ep05_render.py → videos/render_cartoon/ep05_gfx.py
+- `frame()` --calls--> `parchment_layer()`  [EXTRACTED]
+  videos/render_cartoon/ep05_shorts.py → videos/render_cartoon/ep05_gfx.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (25 total, 6 thin omitted)
+## Communities (27 total, 7 thin omitted)
 
 ### Community 0 - "Серия 2 — длинное видео в новом стиле: картинки + субтитры"
 Cohesion: 0.06
-Nodes (27): Версия TikTok (62 с) — озвучка, Версия YouTube Shorts (27 с) — озвучка, Превью (обложка), Серия 1 — «Три уведомления» (Trois notifications), Текст на экране (обе версии), Тексты для публикации, 0:00 — Крючок, 0:25 — Хадис о семи делах (+19 more)
+Nodes (28): Версия TikTok (62 с) — озвучка, Версия YouTube Shorts (27 с) — озвучка, Превью (обложка), Серия 1 — «Три уведомления» (Trois notifications), Текст на экране (обе версии), Тексты для публикации, 0:00 — Крючок, 0:25 — Хадис о семи делах (+20 more)
 
 ### Community 1 - "ep04_gfx.py"
-Cohesion: 0.10
-Nodes (30): action_card(), back_out(), caption(), caption_layer(), clamp(), _crop_layer(), dawn_placeholder(), demo() (+22 more)
+Cohesion: 0.06
+Nodes (51): action_card(), back_out(), caption(), caption_layer(), clamp(), _crop_layer(), dawn_placeholder(), demo() (+43 more)
 
 ### Community 2 - "ep04_render.py"
-Cohesion: 0.14
+Cohesion: 0.15
 Nodes (23): caption_groups_meaning(), chars(), is_soft(), size(), split(), motes_fast(), active(), after_card() (+15 more)
 
 ### Community 3 - "Партия 4 — ошибки 4, 5 и 6 (28 шт.)"
@@ -107,27 +108,27 @@ Cohesion: 0.07
 Nodes (27): 0:00 — Крючок · ✅ озвучен и собран (40,6 с), 0:42 — Ошибка 1/6 — показуха (рия), 2:13 — Ошибка 2/6 — попрекать тем, что дал, 3:11 — Ошибка 3/6 — банкрот (язык и несправедливость), 4:48 — Пауза — место для рекламы в середине, 5:01 — Ошибка 4/6 — пропускать намаз аср, 5:47 — Ошибка 5/6 — решать за Аллаха, кого Он не простит, 6:41 — Ошибка 6/6 — грехи наедине (+19 more)
 
 ### Community 13 - "cartoon.py"
-Cohesion: 0.13
-Nodes (29): alpha_mul(), back(), background(), black_level(), bottom_gradient(), caption_groups(), clamp(), draw_caption() (+21 more)
+Cohesion: 0.12
+Nodes (31): alpha_mul(), back(), background(), black_level(), bottom_gradient(), caption_groups(), clamp(), draw_caption() (+23 more)
 
 ### Community 15 - "ep04_shorts.py"
-Cohesion: 0.13
-Nodes (18): plate_layer(), alpha(), build(), cut_pts(), m(), remap(), endplate_layer(), fade() (+10 more)
+Cohesion: 0.10
+Nodes (30): plate_layer(), alpha(), build(), cut_pts(), m(), remap(), endplate_layer(), fade() (+22 more)
 
 ### Community 16 - "Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)"
 Cohesion: 0.11
 Nodes (19): P34 · 3:00.3–3:06.4 — сундук с золотыми кубиками, кубики утекают по светящимся ручьям к чужим ящикам, P35 · 3:07.2–3:13.4 — старый двор у колодца в сумерках, над ним светится большой знак вопроса, P36 · 3:13.8–3:19.1 — вывернутый пустой кошелёк на пустом рыночном прилавке, P37 · 3:19.6–3:25.6 — большой закрытый сундук светится на рассветной равнине, P38 · 3:25.8–3:31.7 — сундук открыт: золотые кубики с иконками — коврик, полумесяц, монета, P39 · 3:32.1–3:35.5 — из темноты вылетают острые красные облачка речи с дымом, P40 · 3:35.7–3:39.8 — разбитый кувшин с рассыпанными монетами, треснувший щит, буря — несправедливость, P41 · 3:40.2–3:43.6 — кубики из сундука улетают по пяти лучам в пять пустых ящиков (+11 more)
 
 ### Community 17 - "Сценарий лонга (FR + RU, тайминги — оценка до озвучки)"
-Cohesion: 0.09
-Nodes (23): 5 Shorts 9:16 — по 25 с, каждый начинается с крючка и ведёт на лонг, Адаб (нормы шариата), Все источники, И последний из пророков ﷺ — пещера, Идея, История 1/5 — Нух: «Я побеждён — помоги!», История 2/5 — Ибрахим: огонь, ставший прохладой, История 3/5 — Юсуф: из колодца — к власти (+15 more)
+Cohesion: 0.07
+Nodes (30): 5 Shorts 9:16 — по ≈ 25 с, каждый начинается с крючка и ведёт на лонг, Short 1 (24,9 с) · `laisse-une-trace_ep5_short1.mp4`, Short 2 (26,2 с) · `laisse-une-trace_ep5_short2.mp4`, Short 3 (25,8 с) · `laisse-une-trace_ep5_short3.mp4`, Short 4 (26,3 с) · `laisse-une-trace_ep5_short4.mp4`, Short 5 (25,8 с) · `laisse-une-trace_ep5_short5.mp4`, Адаб (нормы шариата), Все источники (+22 more)
 
 ### Community 18 - "Сценарий лонга (FR + RU, тайминги по прикидке до озвучки)"
 Cohesion: 0.06
 Nodes (32): 7 Shorts 9:16 — по 25 с, каждый начинается с крючка и ведёт на лонг, Short 1 (26,1 с) · `laisse-une-trace_ep4_short1.mp4`, Short 2 (25,2 с) · `laisse-une-trace_ep4_short2.mp4`, Short 3 (24,6 с) · `laisse-une-trace_ep4_short3.mp4`, Short 4 (23,8 с) · `laisse-une-trace_ep4_short4.mp4`, Short 5 (24,7 с) · `laisse-une-trace_ep4_short5.mp4`, Short 6 (25,5 с) · `laisse-une-trace_ep4_short6.mp4`, Short 7 (24,6 с) · `laisse-une-trace_ep4_short7.mp4` (+24 more)
 
 ### Community 19 - "ep03_build.py"
-Cohesion: 0.22
+Cohesion: 0.20
 Nodes (9): align_beats(), decode(), hook(), long(), make_dua_card(), norm(), sentence_end(), shots_for() (+1 more)
 
 ### Community 20 - "numpy"
@@ -135,34 +136,38 @@ Cohesion: 0.13
 Nodes (24): arc_mask(), avatar(), banner(), crescent(), gold_mask(), gold_text(), preview(), bar_len() (+16 more)
 
 ### Community 22 - "json"
-Cohesion: 0.23
+Cohesion: 0.36
 Nodes (4): beat_pictures(), build(), main(), tc()
 
 ### Community 23 - "ep03_plan.py"
-Cohesion: 0.24
+Cohesion: 0.36
 Nodes (4): main(), tc(), tok(), write_md()
 
 ### Community 24 - "ep04_build.py"
-Cohesion: 0.31
-Nodes (5): align_beats(), find_anchor(), main(), norm(), tts()
+Cohesion: 0.20
+Nodes (7): align_beats(), find_anchor(), main(), norm(), tts(), align_beats(), main()
+
+### Community 25 - "ep05_render.py"
+Cohesion: 0.18
+Nodes (21): active(), after_card(), background(), blend_rise(), bottom_grad(), cache_get(), clamp(), draw_arabic() (+13 more)
 
 ## Knowledge Gaps
-- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Серия 3 — картинки под озвучку (промпты)` connect `Партия 5 — повторение, лекарство, дуа, призыв, заставка (17 шт.)` to `Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)`, `Партия 4 — ошибки 4, 5 и 6 (28 шт.)`, `Партия 2 — ошибки 1 и 2 (25 шт.)`?**
-  _High betweenness centrality (0.154) - this node is a cross-community bridge._
+  _High betweenness centrality (0.112) - this node is a cross-community bridge._
 - **Should `Серия 2 — длинное видео в новом стиле: картинки + субтитры` be split into smaller, more focused modules?**
-  _Cohesion score 0.06050420168067227 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05855855855855856 - nodes in this community are weakly interconnected._
 - **Why does `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` connect `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` to `Серия 2 — длинное видео в новом стиле: картинки + субтитры`?**
-  _High betweenness centrality (0.068) - this node is a cross-community bridge._
+  _High betweenness centrality (0.049) - this node is a cross-community bridge._
 - **Should `ep04_gfx.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.0977891156462585 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.060534822215692036 - nodes in this community are weakly interconnected._
 - **Why does `Серия 4 — «7 маленьких дел, которые весят как горы»` connect `Сценарий лонга (FR + RU, тайминги по прикидке до озвучки)` to `Серия 2 — длинное видео в новом стиле: картинки + субтитры`?**
-  _High betweenness centrality (0.053) - this node is a cross-community bridge._
-- **Should `ep04_render.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.1431451612903226 - nodes in this community are weakly interconnected._
+  _High betweenness centrality (0.038) - this node is a cross-community bridge._
 - **Should `Партия 4 — ошибки 4, 5 и 6 (28 шт.)` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
+- **Should `Партия 2 — ошибки 1 и 2 (25 шт.)` be split into smaller, more focused modules?**
+  _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._
