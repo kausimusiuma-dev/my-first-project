@@ -6,7 +6,7 @@
 - Крючок с первой секунды (решение пользователя 29.12): « Trois secondes… » и крупная плашка « 3 SECONDES = UNE MONTAGNE ? » на первом кадре; прежнее начало с отсылкой к серии 3 убрано.
 - Озвучка (Lumean, голос Khalid): лонг — заказ `01a2c0b5-5263-7c39-8c4d-e7f8c2017036` (8 083 токена); новый крючок + 7 крючков Shorts + фраза-переход — заказ `01a2c0d8-1a9b-74c8-b3c9-015a90c02839` (765 токенов ≈ 0,41 ₽). Проверка: текст прочитан полностью, совпадение 100 %.
 - Готовый лонг: **11:03**, 1920×1080, 30 к/с, громкость −14 LUFS, 140 планов (107 картинок Lumean + 1 клип vidIQ), 11 карточек, 55 плашек, 20 печатей-источников, 4 карточки зикров. Места под рекламу (затемнение 1 с): **4:26** и **7:33**.
-- 7 Shorts 9:16 по 23,8–26,1 с: крючок → суть дела из лонга → «полное видео — по ссылке ниже».
+- 7 Shorts 9:16 по 24–33 с: крючок → суть дела из лонга → «полное видео — по ссылке ниже». 30.12.2026 Shorts 4–7 перенарезаны по смыслу (каждый понятен без лонга), см. разделы Shorts.
 - Обложка: `laisse-une-trace_ep4_oblozhka.jpg` (1920×1080), на YouTube встала.
 - Проверка по адабу всех картинок и кадров: людей, лиц, рук, животных, чёток и читаемых надписей нет; две картинки перерисованы (E88 — крест на воротах кладбища, E100 — ряд лампадок как на чужом празднике).
 - После проверки кадров в деле 7 плашка « POUR TOUS » заменена на две: « LA PRIÈRE : POUR TOUS » / « LE CORTÈGE : LES HOMMES » («Молитва — для всех» / «Проводы до кладбища — мужчины»), чтобы на экране не выглядело, будто проводы — для всех.
@@ -272,21 +272,21 @@ YouTube снимает с монетизации «повторяющийся» 
 
 **Ссылка**: https://www.youtube.com/watch?v=V-jEjKs7zWk
 
-#### Short 4 (23,8 с) · `laisse-une-trace_ep4_short4.mp4`
+#### Short 4 (31,0 с, исправлен 30.12) · `laisse-une-trace_ep4_short4.mp4`
 
 **Название**: 🇫🇷 Un trésor du Paradis que personne ne peut voler (Hadith) #shorts — 🇷🇺 Сокровище рая, которое никто не украдёт (хадис)
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « UN TRÉSOR QU'ON NE PEUT PAS VOLER » — 🇷🇺 «Сокровище, которое не украсть»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: было: «…lui a dit : « Veux-tu… trésors du Paradis » → Son sens : …» — не сказано, кому и что сокровище — это фраза; зритель написал «Ça veux rien dire». Добавлены Абу Муса и «Et il lui a appris une phrase. Elle est écrite à l'écran».)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
 | 0:00 | Un trésor du Paradis que personne ne peut te voler. | Сокровище рая, которое никто не сможет у тебя украсть. |
-| 0:03 | Le Prophète, paix et salut sur lui, lui a dit : « Veux-tu que je t'indique un trésor parmi les trésors du Paradis ? » | Пророк, мир ему и благословение, сказал ему: «Указать ли тебе на одно из сокровищ рая?» |
-| 0:10 | Son sens : « Il n'y a de force ni de puissance qu'en Allah. » | Её смысл: «Нет силы и мощи ни у кого, кроме Аллаха». |
-| 0:15 | Rapporté par al-Boukhari et Muslim. | Передали аль-Бухари и Муслим. |
-| 0:18 | Les six autres actions sont dans la vidéo complète : le lien est juste en dessous. | Остальные шесть дел — в полном видео: ссылка прямо под этим роликом. |
+| 0:03 | Abou Moussa al-Ach'ari, qu'Allah l'agrée, raconte que le Prophète, paix et salut sur lui, lui a dit : « Veux-tu que je t'indique un trésor parmi les trésors du Paradis ? » | Абу Муса аль-Ашари, да будет доволен им Аллах, рассказывает, что Пророк, мир ему и благословение, сказал ему: «Указать ли тебе на одно из сокровищ рая?» |
+| 0:13 | Et il lui a appris une phrase. Elle est écrite à l'écran. Son sens : « Il n'y a de force ni de puissance qu'en Allah. » | И научил его одной фразе. Она написана на экране. Её смысл: «Нет силы и мощи ни у кого, кроме Аллаха». |
+| 0:22 | Rapporté par al-Boukhari et Muslim. | Передали аль-Бухари и Муслим. |
+| 0:25 | Les six autres actions sont dans la vidéo complète : le lien est juste en dessous. | Остальные шесть дел — в полном видео: ссылка прямо под этим роликом. |
 
 **На экране**: ACTION 4/7 — «Дело 4/7»; UN TRÉSOR DU PARADIS — «Сокровище рая»; печать: Al-Boukhari n°4205 · Muslim n°2704; карточка: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ — Lâ hawla wa lâ quwwata illâ bi-llâh; в конце « VIDÉO COMPLÈTE » — «Полное видео».
 
@@ -306,21 +306,36 @@ YouTube снимает с монетизации «повторяющийся» 
 
 **Ссылка**: https://www.youtube.com/watch?v=QWiT6PIDz_k
 
-#### Short 5 (24,7 с) · `laisse-une-trace_ep4_short5.mp4`
+**Исправленная версия (30.12.2026)**: собрана заново (31,0 с), черновик vidIQ `c0a6b4a5-5423-4981-8822-51fb69012716`, описание:
+
+🇫🇷
+> Abou Moussa al-Ach'ari, qu'Allah l'agrée, raconte que le Prophète, paix et salut sur lui, lui a dit : « Veux-tu que je t'indique un trésor parmi les trésors du Paradis ? Dis : Lâ hawla wa lâ quwwata illâ bi-llâh. » Son sens : « Il n'y a de force ni de puissance qu'en Allah. » Action 4 sur 7 de la série « 7 petites actions qui pèsent des montagnes ».
+> Source : al-Boukhari n°4205, Muslim n°2704.
+>
+> ▶ Vidéo complète : https://www.youtube.com/watch?v=uxJSi1E3x8o
+>
+> #islam #hadith #rappel #dhikr #shorts
+
+🇷🇺 «Абу Муса аль-Ашари, да будет доволен им Аллах, рассказывает, что Пророк, мир ему и благословение, сказал ему: «Указать ли тебе на одно из сокровищ рая? Говори: ля хауля ва ля куввата илля би-Ллях». Её смысл: «Нет силы и мощи ни у кого, кроме Аллаха». Дело 4 из 7 серии «7 маленьких дел, которые весят как горы». Источник: аль-Бухари № 4205, Муслим № 2704. ▶ Полное видео: https://www.youtube.com/watch?v=uxJSi1E3x8o».
+
+Под вышедшей версией QWiT6PIDz_k 30.12 зритель @laurentchenebert написал «Ça veux rien dire» («Это ничего не значит»): в нарезке не было слов, кому Пророк ﷺ сказал и что сокровище — это сама фраза. Новая версия выходит 02.01.2027, если пользователь согласится заменить ею старую (старую тогда скрыть).
+
+#### Short 5 (30,0 с, исправлен 30.12) · `laisse-une-trace_ep4_short5.mp4`
 
 **Название**: 🇫🇷 Le plus lourd sur la balance (Hadith) #shorts — 🇷🇺 Самое тяжёлое на весах (хадис)
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « LE PLUS LOURD SUR TA BALANCE ? » — 🇷🇺 «Самое тяжёлое на твоих весах?»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: добавлено «Aujourd'hui : un sourire, une parole douce, un « pardon »…» — без него вывод «самое тяжёлое начинается с самого лёгкого» был непонятен.)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
 | 0:00 | Le plus lourd sur ta balance ? Ce n'est pas ce que tu crois. | Самое тяжёлое на твоих весах? Совсем не то, что ты думаешь. |
 | 0:03 | Le Prophète, paix et salut sur lui, a dit : « Il n'y a rien de plus lourd dans la balance du croyant, le Jour de la Résurrection, qu'un bon caractère. » | Пророк, мир ему и благословение, сказал: «Нет ничего тяжелее на весах верующего в День воскресения, чем благой нрав». |
 | 0:12 | Rapporté par at-Tirmidhi, qui l'a jugé authentique. | Передал ат-Тирмизи и назвал хадис достоверным. |
-| 0:16 | Le plus lourd sur la balance commence par le plus léger. | Самое тяжёлое на весах начинается с самого лёгкого. |
-| 0:19 | Les six autres actions sont dans la vidéo complète : le lien est juste en dessous. | Остальные шесть дел — в полном видео: ссылка прямо под этим роликом. |
+| 0:16 | Aujourd'hui : un sourire, une parole douce, un « pardon » que tu repoussais depuis longtemps. | Сегодня: улыбка, мягкое слово, «прости», которое ты давно откладывал. |
+| 0:21 | Le plus lourd sur la balance commence par le plus léger. | Самое тяжёлое на весах начинается с самого лёгкого. |
+| 0:24 | Les six autres actions sont dans la vidéo complète : le lien est juste en dessous. | Остальные шесть дел — в полном видео: ссылка прямо под этим роликом. |
 
 **На экране**: ACTION 5/7 — «Дело 5/7»; LA PLUS LOURDE — «Самое тяжёлое»; LE BON CARACTÈRE — «Благой нрав»; печать: At-Tirmidhi n°2002 · hasan sahih; в конце « VIDÉO COMPLÈTE » — «Полное видео».
 
@@ -340,21 +355,22 @@ YouTube снимает с монетизации «повторяющийся» 
 
 **Ссылка**: выйдет по плану (см. «Публикация»)
 
-#### Short 6 (25,5 с) · `laisse-une-trace_ep4_short6.mp4`
+#### Short 6 (30,9 с, исправлен 30.12) · `laisse-une-trace_ep4_short6.mp4`
 
 **Название**: 🇫🇷 Le geste que personne ne voit (Hadith) #shorts — 🇷🇺 Поступок, которого никто не видит (хадис)
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « UN GESTE DE DEUX SECONDES » — 🇷🇺 «Жест на две секунды»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: было оборвано «…et personne ne le sait» — непонятно, что именно никто не знает. Добавлено «Aujourd'hui, c'est une bouteille sur le trottoir. Tu te baisses, tu l'enlèves…».)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
 | 0:00 | Un geste de deux secondes… et un homme se promène au Paradis. | Жест на две секунды… и человек расхаживает по раю. |
-| 0:04 | Le Prophète, paix et salut sur lui, a dit : « J'ai vu un homme se promener au Paradis grâce à un arbre qu'il avait coupé au milieu de la route, parce qu'il gênait les gens. » | Пророк, мир ему и благословение, сказал: «Я видел человека, который расхаживал по раю из-за дерева, которое он срубил посреди дороги, потому что оно мешало людям». |
+| 0:03 | Le Prophète, paix et salut sur lui, a dit : « J'ai vu un homme se promener au Paradis grâce à un arbre qu'il avait coupé au milieu de la route, parce qu'il gênait les gens. » | Пророк, мир ему и благословение, сказал: «Я видел человека, который расхаживал по раю благодаря дереву, которое он срубил посреди дороги, потому что оно мешало людям». |
 | 0:15 | Rapporté par Muslim. | Передал Муслим. |
-| 0:17 | … et personne ne le sait. Sauf Allah. | …и никто об этом не знает. Кроме Аллаха. |
-| 0:20 | Les six autres actions sont dans la vidéo complète : le lien est juste en dessous. | Остальные шесть дел — в полном видео: ссылка прямо под этим роликом. |
+| 0:17 | Aujourd'hui, c'est une bouteille sur le trottoir. | Сегодня это бутылка на тротуаре. |
+| 0:20 | Tu te baisses, tu l'enlèves… et personne ne le sait. Sauf Allah. | Ты наклоняешься, убираешь её… и никто об этом не знает. Кроме Аллаха. |
+| 0:25 | Les six autres actions sont dans la vidéo complète : le lien est juste en dessous. | Остальные шесть дел — в полном видео: ссылка прямо под этим роликом. |
 
 **На экране**: ACTION 6/7 — «Дело 6/7»; LA ROUTE — «Дорога»; PERSONNE NE LE SAIT — «Никто не знает»; …SAUF ALLAH — «…кроме Аллаха»; печать: Sahih Muslim n°1914; в конце « VIDÉO COMPLÈTE » — «Полное видео».
 
@@ -374,34 +390,36 @@ YouTube снимает с монетизации «повторяющийся» 
 
 **Ссылка**: выйдет по плану (см. «Публикация»)
 
-#### Short 7 (24,6 с) · `laisse-une-trace_ep4_short7.mp4`
+#### Short 7 (32,8 с, исправлен 30.12) · `laisse-une-trace_ep4_short7.mp4`
 
 **Название**: 🇫🇷 Une montagne comme Ouhoud (Hadith) #shorts — 🇷🇺 Гора, как Ухуд (хадис)
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « QUELQUES MINUTES = UNE MONTAGNE » — 🇷🇺 «Несколько минут = гора»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: не было объяснено, что кират — это гора: добавлены два кирата и версия Муслима «меньший из них — как Ухуд»; в описание — уточнение про женщин.)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
 | 0:00 | Quelques minutes de prière… une montagne comme Ouhoud. | Несколько минут молитвы… гора, как Ухуд. |
-| 0:03 | Le Prophète, paix et salut sur lui, a dit : « Celui qui assiste à un enterrement jusqu'à ce que la prière soit faite aura un qirât. » | Пророк, мир ему и благословение, сказал: «Кто присутствует на похоронах, пока не совершат молитву, тому кират». |
-| 0:12 | Ouhoud. Une montagne près de Médine, longue de plusieurs kilomètres. Pour une prière de quelques minutes. | Ухуд. Гора у Медины длиной в несколько километров. За молитву в несколько минут. |
-| 0:19 | Les six autres actions sont dans la vidéo complète : le lien est juste en dessous. | Остальные шесть дел — в полном видео: ссылка прямо под этим роликом. |
+| 0:03 | Le Prophète, paix et salut sur lui, a dit : « Celui qui assiste à un enterrement jusqu'à ce que la prière soit faite aura un qirât. Et celui qui y reste jusqu'à l'enterrement aura deux qirâts. » | Пророк, мир ему и благословение, сказал: «Кто присутствует при похоронах, пока не совершат молитву, тому кират. А кто остаётся до погребения, тому два кирата». |
+| 0:16 | Et dans une version de Muslim : « Le plus petit des deux est comme le mont Ouhoud. » Rapporté par al-Boukhari et Muslim. | А в версии Муслима: «Меньший из них — как гора Ухуд». Передали аль-Бухари и Муслим. |
+| 0:25 | Pour une prière de quelques minutes. | За молитву в несколько минут. |
+| 0:27 | Les six autres actions sont dans la vidéo complète : le lien est juste en dessous. | Остальные шесть дел — в полном видео: ссылка прямо под этим роликом. |
 
 **На экране**: ACTION 7/7 — «Дело 7/7»; UN QIRÂT — «Один кират»; QUELQUES MINUTES — «Несколько минут»; печать: Al-Boukhari n°1325 · Muslim n°945; в конце « VIDÉO COMPLÈTE » — «Полное видео».
 
 **Описание**
 
 🇫🇷
-> Assister à la prière sur un mort jusqu'au bout : un qirât, et le plus petit des deux est comme le mont Ouhoud. Action 7 sur 7 de la série « 7 petites actions qui pèsent des montagnes ».
+> Assister à la prière sur un mort jusqu'au bout : un qirât, et le plus petit des deux qirâts est comme le mont Ouhoud. Action 7 sur 7 de la série « 7 petites actions qui pèsent des montagnes ».
 > Source : al-Boukhari n°1325, Muslim n°945.
+> Précision : la prière sur le mort est pour tous, hommes et femmes ; accompagner le cortège jusqu'au cimetière concerne les hommes (al-Boukhari, Muslim).
 >
 > ▶ Vidéo complète : https://www.youtube.com/watch?v=uxJSi1E3x8o
 >
 > #islam #hadith #rappel #ouhoud #shorts
 
-🇷🇺 «Остаться на молитве над умершим до конца — это кират, и меньший из двух — как гора Ухуд. Дело 7 из 7 серии «7 маленьких дел, которые весят как горы». Источник: аль-Бухари № 1325, Муслим № 945. ▶ Полное видео: ссылка на лонг».
+🇷🇺 «Остаться на молитве над умершим до конца — это кират, и меньший из двух киратов — как гора Ухуд. Дело 7 из 7 серии «7 маленьких дел, которые весят как горы». Источник: аль-Бухари № 1325, Муслим № 945. Уточнение: молитва над умершим — для всех, мужчин и женщин; провожать процессию до кладбища — для мужчин (аль-Бухари, Муслим). ▶ Полное видео: ссылка на лонг».
 
 **Теги**: islam, hadith, rappel, prière funéraire, mont ouhoud, qirat, Boukhari 1325, Muslim 945, shorts
 
@@ -417,7 +435,7 @@ YouTube снимает с монетизации «повторяющийся» 
 | Short 1 « 3 secondes qui pèsent une montagne » | 29.12.2026 | https://www.youtube.com/watch?v=-Q9EAkd7Nsk |
 | Short 2 « Une phrase qui remplit la balance » | 29.12.2026 | https://www.youtube.com/watch?v=5yluA2ITuew |
 | Short 3 « Le tiers du Coran en quelques secondes » | 30.12.2026 | https://www.youtube.com/watch?v=V-jEjKs7zWk |
-| Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 | https://www.youtube.com/watch?v=QWiT6PIDz_k |
+| Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 | https://www.youtube.com/watch?v=QWiT6PIDz_k (старая нарезка; исправленная — черновик `c0a6b4a5-5423-4981-8822-51fb69012716`, план 02.01.2027 при согласии заменить) |
 | Short 5 « Le plus lourd sur la balance » | 31.12.2026 (план) | черновик vidIQ `c493d92d-045e-420c-a013-eaf28ee1871e` |
 | Short 6 « Le geste que personne ne voit » | 31.12.2026 (план) | черновик vidIQ `dedf4008-9c29-4100-8b3e-9e23b317d45c` |
 | Short 7 « Une montagne comme Ouhoud » | 01.01.2027 (план) | черновик vidIQ `53c393da-0b1d-4c55-88d1-b4fd79546709` |

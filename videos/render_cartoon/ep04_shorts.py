@@ -38,17 +38,19 @@ SHORTS = {
                      ("Le Prophète, paix et salut sur lui, a dit : « Par Celui", "Rapporté par al-Boukhari."),
                      ("Les savants précisent", "pas du reste.")]),
     's4': dict(n=4, hook=('Un trésor du Paradis', 'peut te voler.'), plate='UN TRÉSOR\nQU\'ON NE PEUT PAS VOLER', hook_img='E44',
-               core=[("le Prophète, paix et salut sur lui, lui a dit : « Veux-tu", "trésors du Paradis ?"),
-                     ("Son sens : « Il n'y a de force", "Rapporté par al-Boukhari et Muslim.")]),
+               core=[("Abou Moussa al-Ach'ari", "trésors du Paradis ?"),
+                     ("Et il lui a appris une phrase.", "Rapporté par al-Boukhari et Muslim.")]),
     's5': dict(n=5, hook=('Le plus lourd sur ta balance', 'que tu crois.'), plate='LE PLUS LOURD\nSUR TA BALANCE ?', hook_img='E57',
                core=[("Le Prophète, paix et salut sur lui, a dit : « Il n'y a rien", "qui l'a jugé authentique."),
-                     ("Le plus lourd sur la balance commence", "par le plus léger.")]),
+                     ("Aujourd'hui : un sourire", "par le plus léger.")]),
     's6': dict(n=6, hook=('Un geste de deux secondes', 'se promène au Paradis.'), plate='UN GESTE\nDE DEUX SECONDES', hook_img='E68',
                core=[("Le Prophète, paix et salut sur lui, a dit : « J'ai vu", "Rapporté par Muslim."),
-                     ("et personne ne le sait.", "Sauf Allah.")]),
+                     ("Aujourd'hui, c'est une bouteille", "sur le trottoir."),
+                     ("Tu te baisses", "Sauf Allah.")]),
     's7': dict(n=7, hook=('Quelques minutes de prière', 'comme Ouhoud.'), plate='QUELQUES MINUTES\n= UNE MONTAGNE', hook_img='Q05',
-               core=[("le Prophète, paix et salut sur lui, a dit : « Celui qui assiste", "aura un qirât."),
-                     ("Ouhoud. Une montagne près", "de quelques minutes.")],
+               core=[("le Prophète, paix et salut sur lui, a dit : « Celui qui assiste", "aura deux qirâts."),
+                     ("Et dans une version de Muslim", "Rapporté par al-Boukhari et Muslim."),
+                     ("Pour une prière de quelques", "de quelques minutes.")],
                stamp=['Al-Boukhari n°1325', 'Muslim n°945']),
 }
 END_IMG = 'E97'
@@ -127,7 +129,9 @@ def build(layout, hook_res, hook_mp3, pics, clips, out_dir, sid):
         _, s1 = find_seq(lw, fb, s0)
         k = s1 + 1
         a, b = cut_pts(lw, s0, s1)
-        segs.append(dict(kind='core', src='long', a=a, b=b, words=lw[s0:s1 + 1]))
+        ws = [list(w) for w in lw[s0:s1 + 1]]
+        ws[0][0] = ws[0][0][:1].upper() + ws[0][0][1:]
+        segs.append(dict(kind='core', src='long', a=a, b=b, words=ws))
     e0, _ = find_seq(hw, END_FR, 0)
     e1 = len(hw) - 1
     a, b = cut_pts(hw, e0, e1)

@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1798530913.863528,
-    "seen": 1798530992.4078093,
-    "ast_hash": "22ad0b977b516a29078e0806ef96bb27",
+    "mtime": 1798655707.6078222,
+    "seen": 1798657692.3511617,
+    "ast_hash": "275641fa1d78722f8bac8d85d24d9c01",
     "semantic_hash": ""
   },
   "README.md": {
@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "videos/README.md": {
-    "mtime": 1798642127.85991,
-    "seen": 1798642137.4923408,
-    "ast_hash": "e670f94e5291be0f63cd4acdd56af864",
+    "mtime": 1798657689.5585754,
+    "seen": 1798657692.3511639,
+    "ast_hash": "19d150987199f009f7cf22dfe3ea27c7",
     "semantic_hash": ""
   },
   "videos/ep01-trois-notifications.md": {
@@ -198,9 +198,9 @@
     "semantic_hash": ""
   },
   "videos/ep04-7-petites-actions.md": {
-    "mtime": 1798621736.9198656,
-    "seen": 1798622750.1712842,
-    "ast_hash": "510e93cfe9bb1ec39a21408546e6ba22",
+    "mtime": 1798657689.5544791,
+    "seen": 1798657692.35117,
+    "ast_hash": "503998d3eb6a7eed3cdd8b8313eed226",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_build.py": {
@@ -246,9 +246,9 @@
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_shorts.py": {
-    "mtime": 1798532882.8850436,
-    "seen": 1798534736.7231443,
-    "ast_hash": "301a5e200bc8654a45061ebe88d98034",
+    "mtime": 1798655637.4418607,
+    "seen": 1798657692.3511386,
+    "ast_hash": "6c08bd496f3c1b27502b286049cc10eb",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_thumb.py": {
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "videos/ep05-histoires-prophetes.md": {
-    "mtime": 1798642136.6512775,
-    "seen": 1798642137.4923482,
-    "ast_hash": "575c3b53c842a9194b4e60ee6136b5ba",
+    "mtime": 1798657689.558123,
+    "seen": 1798657692.3511722,
+    "ast_hash": "eb7eec6a96aee95dba79548f14a1fb5d",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep05_build.py": {
@@ -312,9 +312,9 @@
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep05_shorts.py": {
-    "mtime": 1798640508.9196887,
-    "seen": 1798640736.9579442,
-    "ast_hash": "1906cceae75009e7fe874f6e9f4205fc",
+    "mtime": 1798655637.4424322,
+    "seen": 1798657692.3511505,
+    "ast_hash": "93592fe04afc2b1465297be272b0bf89",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep05_thumb.py": {

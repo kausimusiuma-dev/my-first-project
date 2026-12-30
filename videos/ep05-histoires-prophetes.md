@@ -2,11 +2,11 @@
 
 🇫🇷 **Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes** — 🇷🇺 **Когда всё казалось потерянным… что Аллах сделал для 5 пророков**
 
-Статус: **опубликовано 30.12.2026 — лонг https://www.youtube.com/watch?v=VY1PUmBXDdc (11:46); 5 Shorts по 24,9–26,3 с выходят 31.12–02.01.2027 (см. «Публикация»).**
+Статус: **опубликовано 30.12.2026 — лонг https://www.youtube.com/watch?v=VY1PUmBXDdc (11:46); 5 Shorts по 24,9–32,8 с (30.12 перенарезаны по смыслу) выходят 31.12–02.01.2027 (см. «Публикация»).**
 - Крючок с первой секунды: « Un feu qui ne brûle pas… » и крупная плашка « UN FEU QUI NE BRÛLE PAS » на первом кадре, открытая петля «фраза со дна моря — в конце» закрывается в истории 5.
 - Озвучка (Lumean, голос Khalid): лонг + 5 крючков Shorts + фраза-переход — один заказ `01a2c73c-c0b9-791e-a110-3ff18745a801` (9 019 токенов ≈ 4,8 ₽). Проверка: текст прочитан полностью, все 67 смысловых фраз нашлись в озвучке.
 - Готовый лонг: **11:46**, 1920×1080, 30 к/с, громкость −14 LUFS, 134 плана, 9 карточек (заставка, 5 перебивок « ISSUE n/5 », 2 затемнения, концовка), 68 плашек (из них 3 крупные плашки крючка), 39 лент-источников, 4 карточки с арабским текстом. Места под рекламу (затемнение 1 с): **4:47** и **8:00**.
-- 5 Shorts 9:16 по 24,9–26,3 с: крючок → суть одной истории из лонга → «полное видео — по ссылке ниже».
+- 5 Shorts 9:16 по 24,9–32,8 с (30.12 перенарезаны, чтобы каждый был понятен без лонга): крючок → суть одной истории из лонга → «полное видео — по ссылке ниже».
 - Обложка: `laisse-une-trace_ep5_oblozhka.jpg` (1920×1080): « AUCUNE ISSUE ?! » и плашка « 5 PROPHÈTES · CORAN & SUNNA ».
 - Проверка по адабу всех 118 картинок и кадров: людей, лиц, рук, животных, рыб, идолов-статуй и читаемых надписей нет, пророки не изображены; три картинки перерисованы (U11, U12 — вместо мрака вышли рассвет и кораллы; U24 — купола-луковицы как у церквей). Подробно — в [ep05-kartinki.md](ep05-kartinki.md).
 - Весь текст на экране — только по-французски (в серии 4 на перебивках остались русские подписи; здесь этого нет).
@@ -58,7 +58,7 @@
 | Формат | Что | Длина |
 |---|---|---|
 | YouTube лонг 16:9 | крючок + обещание + 5 историй + пещера + повторение + 94:5–6 + призыв | **11:46**, 2 места под рекламу: 4:47 и 8:00 |
-| 5 YouTube Shorts 9:16 | крючок → суть одной истории из лонга → переход на лонг | **24,9–26,3 с** |
+| 5 YouTube Shorts 9:16 | крючок → суть одной истории из лонга → переход на лонг | **24,9–32,8 с** |
 
 Публикация: лонг 30.12; Shorts с 31.12 — так, чтобы вместе с Shorts серии 4 выходило не больше 3 загрузок в день (лимит бесплатного vidIQ).
 
@@ -152,23 +152,23 @@
 
 У каждого: первый кадр — крупная плашка-крючок; сверху всё время плашка « ISSUE n/5 »; по ходу — плашки, лента-источник и карточка с арабским текстом из лонга; субтитры по смыслу; в конце (≈ 6 с) плашка « VIDÉO COMPLÈTE · Quand tout semblait perdu… 5 prophètes » со стрелкой вниз — «Полное видео». Громкость −14 LUFS. Описание каждого кончается строкой « ▶ Vidéo complète : https://www.youtube.com/watch?v=VY1PUmBXDdc » — «▶ Полное видео: …», затем хэштеги. Фраза-переход в конце у всех одна: 🇫🇷 « Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. » — 🇷🇺 «Остальные четыре истории — в полном видео: ссылка прямо под этим роликом.»
 
-#### Short 1 (24,9 с) · `laisse-une-trace_ep5_short1.mp4`
+#### Short 1 (24,9 с, исправлен 30.12) · `laisse-une-trace_ep5_short1.mp4`
 
 **Название**: 🇫🇷 Il a appelé 950 ans… et presque personne n'a cru | Nouh #shorts — 🇷🇺 Он призывал 950 лет… и почти никто не уверовал | Нух
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « 950 ANS… PRESQUE PERSONNE » — 🇷🇺 «950 лет… почти никто»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: имя Нуха не звучало, а «Son sens» шло без указания, что это его мольба; аят обрывался на «портах неба». Теперь «Alors Nouh a fait une invocation très courte. Elle est écrite à l'écran», аят целиком (54:11).)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
 | 0:00 | Neuf cent cinquante ans… et presque personne ne l'a suivi. | Девятьсот пятьдесят лет… и почти никто за ним не пошёл. |
-| 0:03 | Le Coran dit, traduction du sens : « Il demeura parmi eux mille ans moins cinquante ans. » | В Коране сказано (перевод смысла): «Он пробыл среди них тысячу лет без пятидесяти». |
-| 0:09 | Son sens : « Je suis vaincu. Accorde-moi la victoire. » | Их смысл: «Я побеждён — помоги же!» |
-| 0:14 | Et la réponse est venue du ciel : « Nous ouvrîmes alors les portes du ciel… » | И ответ пришёл с неба: «И Мы раскрыли врата неба…» |
+| 0:03 | Alors Nouh a fait une invocation très courte. | Тогда Нух обратился к Аллаху с очень короткой мольбой. |
+| 0:06 | Elle est écrite à l'écran. Son sens : « Je suis vaincu. Accorde-moi la victoire. » | Она написана на экране. Её смысл: «Я побеждён — помоги же!» |
+| 0:12 | Et la réponse est venue du ciel : « Nous ouvrîmes alors les portes du ciel à une eau torrentielle. » | И ответ пришёл с неба: «И Мы раскрыли врата неба для проливной воды». |
 | 0:18 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
 
-**На экране**: ISSUE 1/5 — «Выход 1/5»; 950 ANS — «950 лет»; « JE SUIS VAINCU » — «Я побеждён»; LES PORTES DU CIEL — «Врата неба»; ленты: Coran Al-'Ankabût 29:14, Al-Qamar 54:10, Al-Qamar 54:11-12; карточка: أَنِّي مَغْلُوبٌ فَانْتَصِرْ — Annî maghlûbun fa-ntasir (голос читает только смысл); в конце « VIDÉO COMPLÈTE » — «Полное видео».
+**На экране**: ISSUE 1/5 — «Выход 1/5»; « JE SUIS VAINCU » — «Я побеждён»; LES PORTES DU CIEL — «Врата неба»; ленты: Coran Al-Qamar 54:10, Al-Qamar 54:11-12; карточка: أَنِّي مَغْلُوبٌ فَانْتَصِرْ — Annî maghlûbun fa-ntasir (голос читает только смысл); в конце « VIDÉO COMPLÈTE » — «Полное видео».
 
 **Описание**
 
@@ -186,23 +186,23 @@
 
 **Ссылка**: выйдет по плану (см. «Публикация»)
 
-#### Short 2 (26,2 с) · `laisse-une-trace_ep5_short2.mp4`
+#### Short 2 (30,7 с, исправлен 30.12) · `laisse-une-trace_ep5_short2.mp4`
 
 **Название**: 🇫🇷 La phrase d'Ibrahim dans le feu | Hadith #shorts — 🇷🇺 Фраза Ибрахима в огне | хадис
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « JETÉ DANS LE FEU… UNE SEULE PHRASE » — 🇷🇺 «Брошен в огонь… одна-единственная фраза»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: не было сказано, что фразу сказал Ибрахим: «Son sens» шло сразу после «бросили в огонь». Теперь хадис Ибн Аббаса целиком: «…Ibrahim a dit une phrase. Elle est écrite à l'écran».)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
-| 0:00 | Jeté dans un brasier… et voici la seule phrase qu'il a dite. | Брошен в огромный костёр… и вот единственная фраза, которую он сказал. |
-| 0:03 | Ils ont allumé un brasier, et ils y ont jeté Ibrahim. | Они разожгли огромный костёр и бросили туда Ибрахима. |
-| 0:07 | Son sens : « Allah nous suffit, et quel excellent garant. » Rapporté par al-Boukhari. | Её смысл: «Нам достаточно Аллаха, и как прекрасен Он как Покровитель». Передал аль-Бухари. |
-| 0:13 | Et Allah a répondu, traduction du sens : « Ô feu, sois pour Ibrahim une fraîcheur salutaire. » | И Аллах ответил (перевод смысла): «О огонь, стань прохладой и миром для Ибрахима!» |
-| 0:20 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
+| 0:00 | Jeté dans un brasier… et voici la seule phrase qu'il a dite. | Брошенный в огромный костёр… и вот единственная фраза, которую он сказал. |
+| 0:03 | Ibn 'Abbâs, qu'Allah les agrée, rapporte qu'en étant jeté dans le feu, Ibrahim a dit une phrase. Elle est écrite à l'écran. Son sens : « Allah nous suffit, et quel excellent garant. » | Ибн Аббас, да будет доволен Аллах им и его отцом, передаёт: когда Ибрахима бросали в огонь, он сказал одну фразу. Она написана на экране. Её смысл: «Нам достаточно Аллаха, и как прекрасен Он как Покровитель». |
+| 0:15 | Rapporté par al-Boukhari. | Передал аль-Бухари. |
+| 0:17 | Et Allah a répondu, traduction du sens : « Ô feu, sois pour Ibrahim une fraîcheur salutaire. » | И Аллах ответил (перевод смысла): «О огонь, стань прохладой и миром для Ибрахима». |
+| 0:24 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
 
-**На экране**: ISSUE 2/5 — «Выход 2/5»; « BRÛLEZ-LE ! » — «Сожгите его!»; ALLAH NOUS SUFFIT — «Нам достаточно Аллаха»; UNE FRAÎCHEUR — «Прохлада»; ленты: Coran Al-Anbiyâ' 21:68 · As-Sâffât 37:97, Hadith Al-Boukhari n°4563, Coran Al-Anbiyâ' 21:69; карточка: حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ — Hasbuna-llâhu wa ni'ma-l-wakîl (голос читает только смысл); в конце « VIDÉO COMPLÈTE ».
+**На экране**: ISSUE 2/5 — «Выход 2/5»; ALLAH NOUS SUFFIT — «Нам достаточно Аллаха»; UNE FRAÎCHEUR — «Прохлада»; ленты: Al-Boukhari n°4563, Coran Al-Anbiyâ' 21:69; карточка: حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ — Hasbunâ-llâhu wa ni'ma-l-wakîl (голос читает только смысл); в конце « VIDÉO COMPLÈTE » — «Полное видео».
 
 **Описание**
 
@@ -220,58 +220,57 @@
 
 **Ссылка**: выйдет по плану (см. «Публикация»)
 
-#### Short 3 (25,8 с) · `laisse-une-trace_ep5_short3.mp4`
+#### Short 3 (29,9 с, исправлен 30.12) · `laisse-une-trace_ep5_short3.mp4`
 
 **Название**: 🇫🇷 Du fond d'un puits… au pouvoir | Youssouf #shorts — 🇷🇺 Со дна колодца — к власти | Юсуф
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « JETÉ DANS UN PUITS PAR SES FRÈRES » — 🇷🇺 «Брошен в колодец своими братьями»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: имя Юсуфа не звучало, «он мог бы отомстить» — непонятно кому, темница упоминалась без контекста. Теперь: имя, «стал хранителем запасов страны», «братья пришли просить продовольствия» и прощение.)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
-| 0:00 | Il a été jeté dans un puits par ses propres frères. Regarde comment ça s'est terminé. | Его бросили в колодец собственные братья. Смотри, чем всё закончилось. |
-| 0:06 | Il pourrait se venger. Il leur dit : « Pas de reproche contre vous aujourd'hui ! Qu'Allah vous pardonne. » | Он мог бы отомстить. Но он говорит: «Сегодня нет вам упрёка! Да простит вас Аллах». |
-| 0:12 | Il dit : « Il m'a fait du bien quand Il m'a fait sortir de la prison. » | Он говорит: «Он оказал мне благо, когда вывел меня из темницы». |
-| 0:16 | Il ne parle pas du puits. Pour ne pas faire honte à ses frères. | О колодце он не говорит. Чтобы не пристыдить братьев. |
-| 0:19 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
+| 0:00 | Il a été jeté dans un puits par ses propres frères. Regarde comment ça s'est terminé. | Его бросили в колодец собственные братья. Посмотри, чем это закончилось. |
+| 0:06 | Youssouf, paix sur lui. | Юсуф, мир ему. |
+| 0:08 | Et l'homme oublié de tous devient le responsable des réserves de tout le pays. | И человек, о котором все забыли, становится хранителем запасов всей страны. |
+| 0:13 | Des années plus tard, ses frères viennent lui demander des provisions, sans le reconnaître. Il pourrait se venger. Il leur dit : « Pas de reproche contre vous aujourd'hui ! Qu'Allah vous pardonne. » | Спустя годы братья приходят к нему просить продовольствия и не узнают его. Он мог бы отомстить. Он говорит им: «Нет вам сегодня упрёка! Да простит вас Аллах». |
+| 0:23 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
 
-**На экране**: ISSUE 3/5 — «Выход 3/5»; « PAS DE REPROCHE » — «Нет вам упрёка»; IL NE PARLE PAS DU PUITS — «О колодце — ни слова»; ленты: Coran Yûsuf 12:92, Yûsuf 12:100; в конце « VIDÉO COMPLÈTE ». Карточки с арабским текстом в этом Short нет.
+**На экране**: ISSUE 3/5 — «Выход 3/5»; DE LA PRISON AU POUVOIR — «Из темницы — к власти»; « PAS DE REPROCHE » — «Нет упрёка»; ленты: Coran Yûsuf 12:3, Yûsuf 12:43-56, Yûsuf 12:92; в конце « VIDÉO COMPLÈTE » — «Полное видео».
 
 **Описание**
 
 🇫🇷
-> Jeté dans un puits par ses propres frères, Youssouf, paix sur lui, est arrivé au pouvoir en Égypte. Et quand ses frères sont venus devant lui, il leur a dit : « Pas de reproche contre vous aujourd'hui. » Histoire 3 sur 5 de la vidéo « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes ».
-> Sources : Coran 12:92 ; 12:100 (traduction du sens).
+> Jeté dans un puits par ses propres frères, Youssouf, paix sur lui, est devenu le responsable des réserves de toute l'Égypte. Et quand ses frères sont venus lui demander des provisions, il leur a dit : « Pas de reproche contre vous aujourd'hui ! Qu'Allah vous pardonne. » Histoire 3 sur 5 de la vidéo « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes ».
+> Sources : Coran 12:15 ; 12:55-58 ; 12:92 (traduction du sens).
 >
 > ▶ Vidéo complète : https://www.youtube.com/watch?v=VY1PUmBXDdc
 >
 > #islam #prophètes #coran #shorts
 
-🇷🇺 «Брошенный в колодец собственными братьями, Юсуф, мир ему, пришёл к власти в Египте. А когда братья пришли к нему, он сказал им: «Сегодня нет вам упрёка». История 3 из 5 ролика «Когда всё казалось потерянным…». Источники: Коран 12:92; 12:100 (перевод смысла). ▶ Полное видео: https://www.youtube.com/watch?v=VY1PUmBXDdc».
+🇷🇺 «Брошенный в колодец собственными братьями, Юсуф, мир ему, стал хранителем запасов всего Египта. А когда братья пришли к нему просить продовольствия, он сказал им: «Нет вам сегодня упрёка! Да простит вас Аллах». История 3 из 5 ролика «Когда всё казалось потерянным… что Аллах сделал для 5 пророков». Источники: Коран 12:15; 12:55–58; 12:92 (перевод смысла). ▶ Полное видео: https://www.youtube.com/watch?v=VY1PUmBXDdc».
 
 **Теги**: islam, prophète youssouf, histoire de youssouf, sourate youssouf, pardon, histoires des prophètes, coran, shorts
 
 **Ссылка**: выйдет по плану (см. «Публикация»)
 
-#### Short 4 (26,3 с) · `laisse-une-trace_ep5_short4.mp4`
+#### Short 4 (31,8 с, исправлен 30.12) · `laisse-une-trace_ep5_short4.mp4`
 
 **Название**: 🇫🇷 La mer devant, l'armée derrière | Moussa #shorts — 🇷🇺 Впереди море, позади войско | Муса
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « LA MER DEVANT. L'ARMÉE DERRIÈRE. » — 🇷🇺 «Впереди море. Позади войско.»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: «Leur sens» шло без «Ses mots sont écrits à l'écran» (чьи слова — непонятно), море расступалось без причины. Добавлены обе фразы и «Alors Allah lui révèle : « Frappe la mer de ton bâton. »».)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
-| 0:00 | La mer devant. L'armée derrière. Aucune issue ? | Впереди море. Позади войско. Выхода нет? |
+| 0:00 | La mer devant. L'armée derrière. Aucune issue ? | Море впереди. Войско позади. Выхода нет? |
 | 0:04 | Les compagnons de Moussa s'écrient : « Nous allons être rattrapés ! » | Спутники Мусы восклицают: «Нас настигнут!» |
-| 0:08 | Et Moussa répond, avec une certitude totale. | И Муса отвечает с полной уверенностью. |
-| 0:11 | Leur sens : « Jamais ! Mon Seigneur est avec moi. Il va me guider. » | Их смысл: «Ни в коем случае! Со мной мой Господь, Он укажет мне путь». |
-| 0:16 | La mer se fend, et chaque partie devient comme une énorme montagne. | Море раскалывается, и каждая его часть становится подобна огромной горе. |
-| 0:20 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
+| 0:08 | Et Moussa répond, avec une certitude totale. Ses mots sont écrits à l'écran. Leur sens : « Jamais ! Mon Seigneur est avec moi. Il va me guider. » | А Муса отвечает с полной уверенностью. Его слова написаны на экране. Их смысл: «Нет же! Со мной мой Господь, Он укажет мне путь». |
+| 0:17 | Alors Allah lui révèle : « Frappe la mer de ton bâton. » La mer se fend, et chaque partie devient comme une énorme montagne. | Тогда Аллах внушает ему: «Ударь посохом по морю». Море расступается, и каждая часть становится как огромная гора. |
+| 0:25 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
 
-**На экране**: ISSUE 4/5 — «Выход 4/5»; AUCUNE ISSUE ? — «Выхода нет?»; « MON SEIGNEUR EST AVEC MOI » — «Со мной мой Господь»; LA MER S'OUVRE — «Море расступается»; ленты: Coran Ash-Shu'arâ' 26:62, 26:63; карточка: كَلَّا إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ — Kallâ, inna ma'iya Rabbî sa-yahdîn (голос читает только смысл); в конце « VIDÉO COMPLÈTE ».
+**На экране**: ISSUE 4/5 — «Выход 4/5»; AUCUNE ISSUE ? — «Выхода нет?»; « MON SEIGNEUR EST AVEC MOI » — «Со мной мой Господь»; LA MER S'OUVRE — «Море расступается»; ленты: Coran Ash-Shu'arâ' 26:62, 26:63; карточка: كَلَّا إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ — Kallâ, inna ma'iya rabbî sa-yahdîn (голос читает только смысл); в конце « VIDÉO COMPLÈTE » — «Полное видео». Посоха в кадре нет (только голос).
 
 **Описание**
 
@@ -289,23 +288,23 @@
 
 **Ссылка**: выйдет по плану (см. «Публикация»)
 
-#### Short 5 (25,8 с) · `laisse-une-trace_ep5_short5.mp4`
+#### Short 5 (32,8 с, исправлен 30.12) · `laisse-une-trace_ep5_short5.mp4`
 
 **Название**: 🇫🇷 La phrase dite au fond de la mer | Younous #shorts — 🇷🇺 Фраза, сказанная на дне моря | Юнус
 
 **Плашка-крючок на первом кадре**: 🇫🇷 « UNE PHRASE AU FOND DE LA MER » — 🇷🇺 «Фраза на дне моря»
 
-**Озвучка**
+**Озвучка** (новая нарезка 30.12.2026; почему: имя Юнуса не звучало, смысл мольбы шёл без «Son sens / écrite à l'écran», аят — без «Et Allah dit, traduction du sens». Всё добавлено.)
 
 | Время | 🇫🇷 | 🇷🇺 |
 |---|---|---|
 | 0:00 | Une phrase dite au fond de la mer… et Allah répond à celui qui la dit. | Фраза, сказанная на дне моря… и Аллах отвечает тому, кто её говорит. |
-| 0:05 | Pas de divinité à part Toi. Gloire à Toi. J'ai été du nombre des injustes. | Нет божества, кроме Тебя. Пречист Ты. Поистине, я был из несправедливых. |
-| 0:12 | Nous l'exauçâmes et le sauvâmes de l'angoisse. Et c'est ainsi que Nous sauvons les croyants. | Мы ответили ему и спасли его от скорби. Так Мы спасаем верующих. |
-| 0:18 | Toi aussi. | Тебя тоже. |
-| 0:19 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
+| 0:05 | Younous, paix sur lui. | Юнус, мир ему. |
+| 0:07 | Elle est écrite à l'écran. Son sens : « Pas de divinité à part Toi. Gloire à Toi. J'ai été du nombre des injustes. » | Она написана на экране. Её смысл: «Нет божества, кроме Тебя. Пречист Ты. Поистине, я был из несправедливых». |
+| 0:17 | Et Allah dit, traduction du sens : « Nous l'exauçâmes et le sauvâmes de l'angoisse. Et c'est ainsi que Nous sauvons les croyants. » | И Аллах говорит (перевод смысла): «Мы ответили ему и спасли его от скорби. Так Мы спасаем верующих». |
+| 0:26 | Les quatre autres histoires sont dans la vidéo complète : le lien est juste en dessous. | Остальные четыре истории — в полном видео: ссылка прямо под этим роликом. |
 
-**На экране**: ISSUE 5/5 — «Выход 5/5»; LA PHRASE — «Фраза»; AINSI NOUS SAUVONS LES CROYANTS — «Так Мы спасаем верующих»; TOI AUSSI — «Тебя тоже»; ленты: Coran Al-Anbiyâ' 21:87, 21:88; карточка: لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ — Lâ ilâha illâ Anta, subhânaka, innî kuntu mina-z-zâlimîn (голос читает только смысл); в конце « VIDÉO COMPLÈTE ».
+**На экране**: ISSUE 5/5 — «Выход 5/5»; LA PHRASE — «Та самая фраза»; AINSI NOUS SAUVONS LES CROYANTS — «Так Мы спасаем верующих»; ленты: Coran Al-Anbiyâ' 21:87, 21:88; карточка: لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ — Lâ ilâha illâ Anta, subhânaka, innî kuntu mina-z-zâlimîn (голос читает только смысл); в конце « VIDÉO COMPLÈTE » — «Полное видео».
 
 **Описание**
 
