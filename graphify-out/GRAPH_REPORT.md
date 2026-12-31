@@ -1,16 +1,16 @@
 # Graph Report - my-first-project  (2026-12-31)
 
 ## Corpus Check
-- 54 files · ~161,757 words
+- 56 files · ~173,286 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 646 nodes · 1197 edges · 27 communities (20 shown, 7 thin omitted)
+- 665 nodes · 1216 edges · 28 communities (21 shown, 7 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 13 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e1d4b078`
+- Built from commit: `97f45995`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -41,6 +41,7 @@
 - ep04_build.py
 - ep05_render.py
 - json
+- Сценарий лонга (FR + RU)
 
 ## God Nodes (most connected - your core abstractions)
 1. `Партия 4 — ошибки 4, 5 и 6 (28 шт.)` - 31 edges
@@ -69,19 +70,19 @@
 ## Import Cycles
 - None detected.
 
-## Communities (27 total, 7 thin omitted)
+## Communities (28 total, 7 thin omitted)
 
 ### Community 0 - "Серия 2 — длинное видео в новом стиле: картинки + субтитры"
-Cohesion: 0.06
-Nodes (28): Версия TikTok (62 с) — озвучка, Версия YouTube Shorts (27 с) — озвучка, Превью (обложка), Серия 1 — «Три уведомления» (Trois notifications), Текст на экране (обе версии), Тексты для публикации, 0:00 — Крючок, 0:25 — Хадис о семи делах (+20 more)
+Cohesion: 0.07
+Nodes (25): Версия TikTok (62 с) — озвучка, Версия YouTube Shorts (27 с) — озвучка, Превью (обложка), Серия 1 — «Три уведомления» (Trois notifications), Текст на экране (обе версии), Тексты для публикации, 0:00 — Крючок, 0:25 — Хадис о семи делах (+17 more)
 
 ### Community 1 - "ep04_gfx.py"
 Cohesion: 0.06
-Nodes (51): action_card(), back_out(), caption(), caption_layer(), clamp(), _crop_layer(), dawn_placeholder(), demo() (+43 more)
+Nodes (50): action_card(), back_out(), caption(), caption_layer(), clamp(), _crop_layer(), dawn_placeholder(), demo() (+42 more)
 
 ### Community 2 - "ep04_render.py"
-Cohesion: 0.12
-Nodes (25): caption_groups_meaning(), chars(), is_soft(), size(), split(), motes_fast(), plate_layer(), active() (+17 more)
+Cohesion: 0.14
+Nodes (23): caption_groups_meaning(), chars(), is_soft(), size(), split(), motes_fast(), active(), after_card() (+15 more)
 
 ### Community 3 - "Партия 4 — ошибки 4, 5 и 6 (28 шт.)"
 Cohesion: 0.06
@@ -112,8 +113,8 @@ Cohesion: 0.12
 Nodes (31): alpha_mul(), back(), background(), black_level(), bottom_gradient(), caption_groups(), clamp(), draw_caption() (+23 more)
 
 ### Community 15 - "ep04_shorts.py"
-Cohesion: 0.11
-Nodes (28): alpha(), build(), cut_pts(), m(), remap(), endplate_layer(), fade(), find_seq() (+20 more)
+Cohesion: 0.10
+Nodes (31): pill_layer(), alpha(), build(), cut_pts(), m(), remap(), endplate_layer(), fade() (+23 more)
 
 ### Community 16 - "Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)"
 Cohesion: 0.11
@@ -124,11 +125,11 @@ Cohesion: 0.07
 Nodes (30): 5 Shorts 9:16 — по ≈ 25 с, каждый начинается с крючка и ведёт на лонг, Short 1 (24,9 с, исправлен 30.12) · `laisse-une-trace_ep5_short1.mp4`, Short 2 (30,7 с, исправлен 30.12) · `laisse-une-trace_ep5_short2.mp4`, Short 3 (29,9 с, исправлен 30.12) · `laisse-une-trace_ep5_short3.mp4`, Short 4 (31,8 с, исправлен 30.12) · `laisse-une-trace_ep5_short4.mp4`, Short 5 (32,8 с, исправлен 30.12) · `laisse-une-trace_ep5_short5.mp4`, Адаб (нормы шариата), Все источники (+22 more)
 
 ### Community 18 - "Сценарий лонга (FR + RU, тайминги по прикидке до озвучки)"
-Cohesion: 0.06
-Nodes (32): 7 Shorts 9:16 — по 25 с, каждый начинается с крючка и ведёт на лонг, Short 1 (26,1 с) · `laisse-une-trace_ep4_short1.mp4`, Short 2 (25,2 с) · `laisse-une-trace_ep4_short2.mp4`, Short 3 (24,6 с) · `laisse-une-trace_ep4_short3.mp4`, Short 4 (31,0 с, исправлен 30.12) · `laisse-une-trace_ep4_short4.mp4`, Short 5 (30,0 с, исправлен 30.12) · `laisse-une-trace_ep4_short5.mp4`, Short 6 (30,9 с, исправлен 30.12) · `laisse-une-trace_ep4_short6.mp4`, Short 7 (32,8 с, исправлен 30.12) · `laisse-une-trace_ep4_short7.mp4` (+24 more)
+Cohesion: 0.05
+Nodes (35): 7 Shorts 9:16 — по 25 с, каждый начинается с крючка и ведёт на лонг, Short 1 (26,1 с) · `laisse-une-trace_ep4_short1.mp4`, Short 2 (25,2 с) · `laisse-une-trace_ep4_short2.mp4`, Short 3 (24,6 с) · `laisse-une-trace_ep4_short3.mp4`, Short 4 (31,0 с, исправлен 30.12) · `laisse-une-trace_ep4_short4.mp4`, Short 5 (30,0 с, исправлен 30.12) · `laisse-une-trace_ep4_short5.mp4`, Short 6 (30,9 с, исправлен 30.12) · `laisse-une-trace_ep4_short6.mp4`, Short 7 (32,8 с, исправлен 30.12) · `laisse-une-trace_ep4_short7.mp4` (+27 more)
 
 ### Community 19 - "ep03_build.py"
-Cohesion: 0.20
+Cohesion: 0.21
 Nodes (9): align_beats(), decode(), hook(), long(), make_dua_card(), norm(), sentence_end(), shots_for() (+1 more)
 
 ### Community 20 - "numpy"
@@ -144,12 +145,16 @@ Cohesion: 0.36
 Nodes (4): main(), tc(), tok(), write_md()
 
 ### Community 24 - "ep04_build.py"
-Cohesion: 0.20
+Cohesion: 0.19
 Nodes (7): align_beats(), find_anchor(), main(), norm(), tts(), align_beats(), main()
 
 ### Community 25 - "ep05_render.py"
-Cohesion: 0.18
+Cohesion: 0.19
 Nodes (21): active(), after_card(), background(), blend_rise(), bottom_grad(), cache_get(), clamp(), draw_arabic() (+13 more)
+
+### Community 27 - "Сценарий лонга (FR + RU)"
+Cohesion: 0.11
+Nodes (18): Адаб (нормы шариата), Все источники, Вступление: без осуждения, что будет в ролике, Идея, Крючок (с первой секунды, петля закрывается в части 5), Название, обложка, Shorts (план), Пауза 2 — второе место для рекламы, Пауза — место для рекламы в середине (+10 more)
 
 ## Knowledge Gaps
 - **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
@@ -158,16 +163,16 @@ Nodes (21): active(), after_card(), background(), blend_rise(), bottom_grad(), c
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Серия 3 — картинки под озвучку (промпты)` connect `Партия 5 — повторение, лекарство, дуа, призыв, заставка (17 шт.)` to `Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)`, `Партия 4 — ошибки 4, 5 и 6 (28 шт.)`, `Партия 2 — ошибки 1 и 2 (25 шт.)`?**
-  _High betweenness centrality (0.112) - this node is a cross-community bridge._
+  _High betweenness centrality (0.115) - this node is a cross-community bridge._
 - **Should `Серия 2 — длинное видео в новом стиле: картинки + субтитры` be split into smaller, more focused modules?**
-  _Cohesion score 0.05855855855855856 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06653225806451613 - nodes in this community are weakly interconnected._
 - **Why does `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` connect `Серия 2 — «7 уведомлений, которые придут в твою могилу» (длинное видео + 8 Shorts)` to `Серия 2 — длинное видео в новом стиле: картинки + субтитры`?**
-  _High betweenness centrality (0.049) - this node is a cross-community bridge._
+  _High betweenness centrality (0.050) - this node is a cross-community bridge._
 - **Should `ep04_gfx.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.060534822215692036 - nodes in this community are weakly interconnected._
-- **Why does `Серия 4 — «7 маленьких дел, которые весят как горы»` connect `Сценарий лонга (FR + RU, тайминги по прикидке до озвучки)` to `Серия 2 — длинное видео в новом стиле: картинки + субтитры`?**
-  _High betweenness centrality (0.038) - this node is a cross-community bridge._
+  _Cohesion score 0.06022282445046673 - nodes in this community are weakly interconnected._
 - **Should `ep04_render.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.12477718360071301 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.14408602150537633 - nodes in this community are weakly interconnected._
 - **Should `Партия 4 — ошибки 4, 5 и 6 (28 шт.)` be split into smaller, more focused modules?**
   _Cohesion score 0.06451612903225806 - nodes in this community are weakly interconnected._
+- **Should `Партия 2 — ошибки 1 и 2 (25 шт.)` be split into smaller, more focused modules?**
+  _Cohesion score 0.07692307692307693 - nodes in this community are weakly interconnected._
