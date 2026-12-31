@@ -1,0 +1,19 @@
+# TikTok FR 11b: soif extreme. Hook question -> answer at the end.
+P:Hook
+heat{dizzy:1}|shock|Trente-cinq degrés, et tu meurs de *soif* !
+=|shock|Ta bouteille est vide depuis *longtemps* !
+heat{empty:1}|whisper|Devant toi, une flaque d'eau. Tu bois, ou *pas* ?
+card{k:'title'}|big|Réfléchis bien. La bonne réponse est *à la fin* !
+card{k:'slow'}|norm|Voici d'abord trois règles. Un :  ne cours pas et ne te presse pas : tu perds *moins d'eau*.
+card{k:'noon'}|norm|Deux : le plus chaud, c'est de midi à seize heures. Attends *à l'ombre*.
+card{k:'ask'}|norm|Trois : demande de l'eau : dans un magasin, une station-service, une *maison*.
+P:Suite
+card{k:'carhot'}|big|Et ne t'enferme jamais dans une voiture au *soleil* !
+card{k:'car10'}|norm|En dix minutes, il fait dix degrés de *plus* à l'intérieur.
+card{k:'nevercar'}|norm|Et n'y laisse jamais ton chien ou ton chat, même pas *cinq minutes*.
+card{k:'myth2'}|norm|Et un soda bien sucré, ça désaltère ? *Non* !
+card{k:'myth2b'}|norm|Les boissons sucrées, c'est pire. Le mieux, c'est l'*eau plate*.
+heat{shade:1,wait:1}|norm|Alors, cette flaque ? Voici la *réponse*.
+card{k:'nopuddle'}|big|*Jamais* ! Ne bois pas dans une flaque, un fossé ou une mare !
+card{k:'germs'}|norm|Cette eau est pleine de microbes. Tu peux tomber *très malade*.
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

@@ -1,0 +1,172 @@
+{
+"parts": [
+"Hook",
+"Suite"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Trente-cinq degrés, et tu meurs de soif !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Ta bouteille est vide depuis longtemps !",
+"off": 52,
+"toff": 62
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "whisper",
+"tag": "[whispers]",
+"text": "Devant toi, une flaque d'eau. Tu bois, ou pas ?",
+"off": 103,
+"toff": 114
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Réfléchis bien. La bonne réponse est à la fin !",
+"off": 162,
+"toff": 172
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Voici d'abord trois règles. Un :  ne cours pas et ne te presse pas : tu perds moins d'eau.",
+"off": 220,
+"toff": 220
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Deux : le plus chaud, c'est de midi à seize heures. Attends à l'ombre.",
+"off": 311,
+"toff": 311
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Trois : demande de l'eau : dans un magasin, une station-service, une maison.",
+"off": 382,
+"toff": 382
+},
+{
+"part": 1,
+"shot": 6,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Et ne t'enferme jamais dans une voiture au soleil !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 1,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "En dix minutes, il fait dix degrés de plus à l'intérieur.",
+"off": 62,
+"toff": 62
+},
+{
+"part": 1,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Et n'y laisse jamais ton chien ou ton chat, même pas cinq minutes.",
+"off": 120,
+"toff": 120
+},
+{
+"part": 1,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Et un soda bien sucré, ça désaltère ? Non !",
+"off": 187,
+"toff": 187
+},
+{
+"part": 1,
+"shot": 10,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Les boissons sucrées, c'est pire. Le mieux, c'est l'eau plate.",
+"off": 231,
+"toff": 231
+},
+{
+"part": 1,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Alors, cette flaque ? Voici la réponse.",
+"off": 294,
+"toff": 294
+},
+{
+"part": 1,
+"shot": 12,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Jamais ! Ne bois pas dans une flaque, un fossé ou une mare !",
+"off": 334,
+"toff": 344
+},
+{
+"part": 1,
+"shot": 13,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Cette eau est pleine de microbes. Tu peux tomber très malade.",
+"off": 405,
+"toff": 405
+},
+{
+"part": 1,
+"shot": 14,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 467,
+"toff": 467
+}
+],
+"texts": [
+"[shocked] Trente-cinq degrés, et tu meurs de soif ! [shocked] Ta bouteille est vide depuis longtemps ! [whispers] Devant toi, une flaque d'eau. Tu bois, ou pas ? [excited] Réfléchis bien. La bonne réponse est à la fin ! Voici d'abord trois règles. Un :  ne cours pas et ne te presse pas : tu perds moins d'eau. Deux : le plus chaud, c'est de midi à seize heures. Attends à l'ombre. Trois : demande de l'eau : dans un magasin, une station-service, une maison.",
+"[excited] Et ne t'enferme jamais dans une voiture au soleil ! En dix minutes, il fait dix degrés de plus à l'intérieur. Et n'y laisse jamais ton chien ou ton chat, même pas cinq minutes. Et un soda bien sucré, ça désaltère ? Non ! Les boissons sucrées, c'est pire. Le mieux, c'est l'eau plate. Alors, cette flaque ? Voici la réponse. [excited] Jamais ! Ne bois pas dans une flaque, un fossé ou une mare ! Cette eau est pleine de microbes. Tu peux tomber très malade. Abonne-toi, et apprends à survivre !"
+]
+}

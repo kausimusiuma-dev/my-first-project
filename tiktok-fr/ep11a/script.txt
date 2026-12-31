@@ -1,0 +1,20 @@
+# TikTok FR 11a: coup de chaleur. Hook question -> answer at the end.
+P:Hook
+heat{dizzy:1}|shock|Trente-cinq degrés, plus une goutte d'eau, et ta tête *tourne* !
+=|shock|Tu es loin de chez toi, et tu te sens *mal* !
+heat{empty:1}|whisper|Ta bouteille est vide. *Pas une goutte*.
+card{k:'title'}|big|Que fais-tu pour *survivre* ? Reste jusqu'au bout, la réponse est à la fin.
+card{k:'stroke'}|big|D'abord, apprends à reconnaître le *coup de chaleur*. Ton corps surchauffe.
+card{k:'sign1'}|norm|Mal de tête, vertiges, envie de *vomir*.
+card{k:'sign2'}|norm|Peau rouge et brûlante, grosse *faiblesse*.
+card{k:'sign3'}|norm|Danger si tu ne transpires plus, ou si tu *mélanges les mots*.
+P:Gestes
+card{k:'sign4'}|norm|Tu ressens ça ? *Arrête-toi* tout de suite. Ne continue pas.
+card{k:'liedown'}|norm|Assieds-toi ou allonge-toi, les jambes un peu *relevées*.
+card{k:'clothes'}|norm|Ouvre tes vêtements et enlève le *superflu*.
+card{k:'fan'}|norm|Évente-toi : un peu d'air, ça *rafraîchit*.
+card{k:'sips'}|norm|Si tu as de l'eau, bois par *petites gorgées*.
+card{k:'call'}|norm|Ça empire, ou quelqu'un s'évanouit ? Appelle tout de suite le *112*.
+heat{shade:1}|big|Et la réponse, le geste numéro un : va *à l'ombre*, immédiatement !
+card{k:'cool'}|happy|Puis un tissu mouillé sur la nuque, le front et les aisselles. Tu es *sauvé* !
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

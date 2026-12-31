@@ -1,0 +1,182 @@
+{
+"parts": [
+"Hook",
+"Gestes"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Trente-cinq degrés, plus une goutte d'eau, et ta tête tourne !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Tu es loin de chez toi, et tu te sens mal !",
+"off": 73,
+"toff": 83
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "whisper",
+"tag": "[whispers]",
+"text": "Ta bouteille est vide. Pas une goutte.",
+"off": 127,
+"toff": 138
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Que fais-tu pour survivre ? Reste jusqu'au bout, la réponse est à la fin.",
+"off": 177,
+"toff": 187
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "D'abord, apprends à reconnaître le coup de chaleur. Ton corps surchauffe.",
+"off": 261,
+"toff": 271
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Mal de tête, vertiges, envie de vomir.",
+"off": 345,
+"toff": 345
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Peau rouge et brûlante, grosse faiblesse.",
+"off": 384,
+"toff": 384
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Danger si tu ne transpires plus, ou si tu mélanges les mots.",
+"off": 426,
+"toff": 426
+},
+{
+"part": 1,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Tu ressens ça ? Arrête-toi tout de suite. Ne continue pas.",
+"off": 0,
+"toff": 0
+},
+{
+"part": 1,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Assieds-toi ou allonge-toi, les jambes un peu relevées.",
+"off": 59,
+"toff": 59
+},
+{
+"part": 1,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Ouvre tes vêtements et enlève le superflu.",
+"off": 115,
+"toff": 115
+},
+{
+"part": 1,
+"shot": 10,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Évente-toi : un peu d'air, ça rafraîchit.",
+"off": 158,
+"toff": 158
+},
+{
+"part": 1,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Si tu as de l'eau, bois par petites gorgées.",
+"off": 200,
+"toff": 200
+},
+{
+"part": 1,
+"shot": 12,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Ça empire, ou quelqu'un s'évanouit ? Appelle tout de suite le cent-douze.",
+"off": 245,
+"toff": 245
+},
+{
+"part": 1,
+"shot": 13,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Et la réponse, le geste numéro un : va à l'ombre, immédiatement !",
+"off": 319,
+"toff": 329
+},
+{
+"part": 1,
+"shot": 14,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "Puis un tissu mouillé sur la nuque, le front et les aisselles. Tu es sauvé !",
+"off": 395,
+"toff": 405
+},
+{
+"part": 1,
+"shot": 15,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 482,
+"toff": 482
+}
+],
+"texts": [
+"[shocked] Trente-cinq degrés, plus une goutte d'eau, et ta tête tourne ! [shocked] Tu es loin de chez toi, et tu te sens mal ! [whispers] Ta bouteille est vide. Pas une goutte. [serious] Que fais-tu pour survivre ? Reste jusqu'au bout, la réponse est à la fin. [serious] D'abord, apprends à reconnaître le coup de chaleur. Ton corps surchauffe. Mal de tête, vertiges, envie de vomir. Peau rouge et brûlante, grosse faiblesse. Danger si tu ne transpires plus, ou si tu mélanges les mots.",
+"Tu ressens ça ? Arrête-toi tout de suite. Ne continue pas. Assieds-toi ou allonge-toi, les jambes un peu relevées. Ouvre tes vêtements et enlève le superflu. Évente-toi : un peu d'air, ça rafraîchit. Si tu as de l'eau, bois par petites gorgées. Ça empire, ou quelqu'un s'évanouit ? Appelle tout de suite le cent-douze. [excited] Et la réponse, le geste numéro un : va à l'ombre, immédiatement ! [excited] Puis un tissu mouillé sur la nuque, le front et les aisselles. Tu es sauvé ! Abonne-toi, et apprends à survivre !"
+]
+}

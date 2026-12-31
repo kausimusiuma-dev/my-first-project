@@ -7,3 +7,6 @@ series/**/*.part*.mp4
 series/**/episode-silent.mp4
 series/**/sound/*.wav
 series/**/episode/silent.mp4
+tiktok-fr/**/silent.mp4
+tiktok-fr/**/*.wav
+tiktok-fr/**/voice/audio/
