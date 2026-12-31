@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "videos/README.md": {
-    "mtime": 1798736376.6041117,
-    "seen": 1798736379.8958395,
-    "ast_hash": "2503a8f0df9f11ea13bc13e523739b45",
+    "mtime": 1798739512.6313891,
+    "seen": 1798739513.699859,
+    "ast_hash": "7c5f51e9a78eec367267ea8a1fe3392c",
     "semantic_hash": ""
   },
   "videos/ep01-trois-notifications.md": {
@@ -198,9 +198,9 @@
     "semantic_hash": ""
   },
   "videos/ep04-7-petites-actions.md": {
-    "mtime": 1798728272.5574028,
-    "seen": 1798728726.4813328,
-    "ast_hash": "c081ab2d060d829bea717c000524ef2b",
+    "mtime": 1798739508.6609824,
+    "seen": 1798739513.6998677,
+    "ast_hash": "dbc08a67a5e0310dda07f40b676bc3ef",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep04_build.py": {
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "videos/ep05-histoires-prophetes.md": {
-    "mtime": 1798709168.3561118,
-    "seen": 1798709180.6336882,
-    "ast_hash": "979cd87c329121aa34ab040a6746011d",
+    "mtime": 1798739508.661858,
+    "seen": 1798739513.6998703,
+    "ast_hash": "221ec3081d94d24354bbc358c74a87c9",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep05_build.py": {
@@ -336,9 +336,9 @@
     "semantic_hash": ""
   },
   "videos/ep06-nouvel-an.md": {
-    "mtime": 1798736371.0056338,
-    "seen": 1798736379.89585,
-    "ast_hash": "f3c22084a1a77cb1322671286e2204c0",
+    "mtime": 1798739508.6632006,
+    "seen": 1798739513.6998746,
+    "ast_hash": "b38718daed1d6244102443f9d3df7178",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep06_build.py": {

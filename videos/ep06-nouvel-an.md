@@ -2,7 +2,7 @@
 
 🇫🇷 **Le Nouvel An : 5 mots du Prophète ﷺ qui changent tout** — 🇷🇺 **Новый год: 5 слов Пророка ﷺ, которые меняют всё**
 
-Статус: **собрано 31.12.2026 — лонг 12:02, 4 Shorts, обложка; ждёт публикации.** Файлы: `laisse-une-trace_ep6_long.mp4`, `laisse-une-trace_ep6_short1…4.mp4`, `laisse-une-trace_ep6_oblozhka.jpg`.
+Статус: **собрано 31.12.2026 — лонг 12:02, 4 Shorts, обложка; черновики в vidIQ, выходят 01.01 (лонг + Shorts 1–2) и 02.01.2027 (Shorts 3–4).** Файлы: `laisse-une-trace_ep6_long.mp4`, `laisse-une-trace_ep6_short1…4.mp4`, `laisse-une-trace_ep6_oblozhka.jpg`.
 
 Задание пользователя 31.12: «Щас новый год нужен ролик под это. Есть хадис: кто уподобляется какому-то народу, тот из них. Усовершенствуй это, создай 12-мин ролик». Сценарий и расходы утверждены («Делай»).
 
@@ -116,7 +116,7 @@
 | Les savants expliquent que l'imitation interdite concerne ce qui est propre à un peuple, ce qui le distingue des autres : ses fêtes religieuses, ses rites, ses signes. | Учёные объясняют, что запретное подражание касается того, что присуще именно какому-то народу и отличает его от других: его религиозных праздников, обрядов, символов. |
 | La suite est dans la vidéo complète : le lien est juste en dessous. | Продолжение — в полном видео: ссылка прямо под этим роликом. |
 
-**Описание**: 🇫🇷 « Celui qui imite un peuple fait partie d'eux » (Abou Dawoud n°4031) : ce que ces cinq mots veulent dire avant le 31 décembre. — 🇷🇺 «Кто уподобляется народу, тот из них» (Абу Дауд № 4031): что значат эти пять слов перед 31 декабря.
+**Описание**: 🇫🇷 « Celui qui imite un peuple fait partie d'eux » (Abou Dawoud n°4031) : ce que ces cinq mots veulent dire pour le Nouvel An. — 🇷🇺 «Кто уподобляется народу, тот из них» (Абу Дауд № 4031): что значат эти пять слов для Нового года.
 
 ### Short 2 (32,3 с) · `laisse-une-trace_ep6_short2.mp4`
 
@@ -164,9 +164,19 @@
 
 **Описание**: 🇫🇷 Les 4 questions qu'Allah posera sur chaque année de ta vie (at-Tirmidhi n°2417). — 🇷🇺 4 вопроса, которые Аллах задаст о каждом годе твоей жизни (ат-Тирмизи № 2417).
 
-## Публикация (YouTube, канал @laisseunetrace)
+## Публикация (YouTube, канал @laisseunetrace, через vidIQ islam1000)
 
-**Ждёт решения пользователя** (31.12): загрузить вручную в YouTube Studio сегодня до полуночи или через vidIQ 01.01 после 08:00 UTC (лимит 31.12 — 3 из 3 загрузок — израсходован).
+Пользователь 31.12 выбрал вариант 2: публикация через vidIQ 01.01 после 08:00 UTC (лимит 31.12 — 3 из 3 загрузок — израсходован). Очередь старых Shorts сдвинута на 2 дня: серия 4 Short 7 и серия 5 Shorts 2–3 — 03.01, серия 5 Shorts 4–5 и исправленный Short 4 серии 4 — 04.01.
+
+Все ролики: публичные, категория «Образование» (27), «синтетический контент» — нет, обложка лонга приложена к черновику. В описаниях Shorts вместо ссылки стоит «[LIEN]» — её заменят ссылкой на лонг сразу после его публикации.
+
+| Ролик | Дата | Черновик vidIQ (postId) |
+|---|---|---|
+| Лонг « Le Nouvel An : 5 mots du Prophète ﷺ qui changent tout \| Rappel islam » | 01.01.2027, ≈ 09:07 по Парижу (план) | `29c21004-8abf-4f90-b134-6bfbc223e957` |
+| Short 1 « Cinq mots du Prophète ﷺ sur le Nouvel An » | 01.01.2027 (план) | `fd75369e-3265-45ab-a756-177002b22ddd` |
+| Short 2 « Pourquoi l'année commence le 1er janvier ? » | 01.01.2027 (план) | `0018fd17-e3e0-437c-bc45-8e0e093c36d1` |
+| Short 3 « Deux fêtes à Médine : ce que le Prophète ﷺ a fait » | 02.01.2027, ≈ 10:07 по Парижу (план) | `0f895a9d-a96f-4a56-acaf-ee691e60c2c0` |
+| Short 4 « Une année de plus ? Non : une année de moins » | 02.01.2027 (план) | `417051c9-979c-4ef4-a90c-95bbc1687edf` |
 
 Сделать вручную в YouTube Studio после публикации:
 - закрепить комментарий (текст выше);

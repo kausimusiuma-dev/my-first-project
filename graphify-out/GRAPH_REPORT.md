@@ -1,7 +1,7 @@
 # Graph Report - my-first-project  (2026-12-31)
 
 ## Corpus Check
-- 65 files · ~193,719 words
+- 65 files · ~193,973 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 1 file(s) not represented in the graph (top: (none) 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ba358756`
+- Built from commit: `4b0ed433`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -55,21 +55,21 @@
 5. `Партия 3 — ошибка 3 и пауза под рекламу (18 шт.)` - 19 edges
 6. `clamp()` - 15 edges
 7. `Серия 2 — длинное видео в новом стиле: картинки + субтитры` - 15 edges
-8. `back_out()` - 14 edges
-9. `ease_out()` - 14 edges
-10. `glow_layer()` - 14 edges
+8. `Сценарий лонга (FR + RU, точные тайминги готового ролика 11:03)` - 14 edges
+9. `Сценарий лонга (FR + RU, точные тайминги готового ролика 11:46)` - 14 edges
+10. `back_out()` - 14 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `render_cartoon — сборка роликов в стиле «мультяшный ведущий»` --references--> `plate_layer()`  [INFERRED]
   videos/render_cartoon/README.md → videos/render_cartoon/ep04_gfx.py
-- `shot_frame()` --calls--> `particles()`  [EXTRACTED]
-  videos/render_cartoon/ep06_render.py → videos/render_cartoon/ep05_gfx.py
-- `draw_plates()` --calls--> `plate_layer()`  [EXTRACTED]
-  videos/render_cartoon/ep06_render.py → videos/render_cartoon/ep05_gfx.py
-- `draw_pills()` --calls--> `pill_layer()`  [EXTRACTED]
-  videos/render_cartoon/ep06_render.py → videos/render_cartoon/ep05_gfx.py
-- `draw_arabic()` --calls--> `parchment_layer()`  [EXTRACTED]
-  videos/render_cartoon/ep06_render.py → videos/render_cartoon/ep05_gfx.py
+- `draw_stamps()` --calls--> `back_out()`  [EXTRACTED]
+  videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
+- `frame()` --calls--> `back_out()`  [EXTRACTED]
+  videos/render_cartoon/ep04_shorts.py → videos/render_cartoon/ep04_gfx.py
+- `draw_caption()` --calls--> `caption_layer()`  [EXTRACTED]
+  videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
+- `frame()` --calls--> `caption_layer()`  [EXTRACTED]
+  videos/render_cartoon/ep04_shorts.py → videos/render_cartoon/ep04_gfx.py
 
 ## Import Cycles
 - None detected.

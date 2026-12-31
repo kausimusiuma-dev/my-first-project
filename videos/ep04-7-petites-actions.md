@@ -435,10 +435,10 @@ YouTube снимает с монетизации «повторяющийся» 
 | Short 1 « 3 secondes qui pèsent une montagne » | 29.12.2026 | https://www.youtube.com/watch?v=-Q9EAkd7Nsk |
 | Short 2 « Une phrase qui remplit la balance » | 29.12.2026 | https://www.youtube.com/watch?v=5yluA2ITuew |
 | Short 3 « Le tiers du Coran en quelques secondes » | 30.12.2026 | https://www.youtube.com/watch?v=V-jEjKs7zWk |
-| Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 | https://www.youtube.com/watch?v=QWiT6PIDz_k (старая нарезка, 02.01.2027 станет приватной; исправленная — черновик `c0a6b4a5-5423-4981-8822-51fb69012716`, выходит 02.01.2027) |
+| Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 | https://www.youtube.com/watch?v=QWiT6PIDz_k (старая нарезка, 04.01.2027 станет приватной; исправленная — черновик `c0a6b4a5-5423-4981-8822-51fb69012716`, выходит 04.01.2027 — 31.12 очередь сдвинута на 2 дня ради новогодней серии 6) |
 | Short 5 « Le plus lourd sur la balance » | 31.12.2026 | https://www.youtube.com/watch?v=oPBdutsy8Bg |
 | Short 6 « Le geste que personne ne voit » | 31.12.2026 | https://www.youtube.com/watch?v=IHvbJp8bVo4 |
-| Short 7 « Une montagne comme Ouhoud » | 01.01.2027 (план) | черновик vidIQ `53c393da-0b1d-4c55-88d1-b4fd79546709` |
+| Short 7 « Une montagne comme Ouhoud » | 03.01.2027 (план, сдвинут с 01.01 ради серии 6) | черновик vidIQ `53c393da-0b1d-4c55-88d1-b4fd79546709` |
 
 Обложка лонга загружена вместе с роликом и встала. Сделать вручную в YouTube Studio:
 - закрепить комментарий с вызовом на 7 дней (текст выше);
