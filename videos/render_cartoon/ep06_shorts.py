@@ -34,7 +34,7 @@ SHORTS = {
                      ("le Nouvel An n'est pas une date neutre", "tombée du ciel.")]),
     's3': dict(n=3, hook=('arrive à Médine', "ce qu'il a fait."), hook_from='Le Prophète', plate='DEUX FÊTES\nÀ MÉDINE', hook_img='C301',
                core=[("Anas ibn Mâlik", "où ils s'amusaient."),
-                     ("Alors le Prophète paix et salut sur lui a dit : « Allah", "Rupture du jeûne. »")]),
+                     ("Alors le Prophète paix et salut sur lui a dit : « Allah", "Abou Dawoud et an-Nasâ'i.")]),
     's4': dict(n=5, hook=('Une année de plus', 'année de moins.'), plate='UNE ANNÉE\nDE MOINS', hook_img='E511',
                core=[("Le Prophète paix et salut sur lui a dit : « Les pieds", "sur quatre choses. »"),
                      ("Sur sa vie", "l'a-t-il usé. »")]),
@@ -183,7 +183,7 @@ def endplate_layer():
     out = Image.new('RGBA', (max(lay.width, 200, tw), lay.height + 300), (0, 0, 0, 0))
     out.alpha_composite(lay, ((out.width - lay.width) // 2, 0))
     d2 = ImageDraw.Draw(out)
-    d2.text((out.width / 2, lay.height + 18), EP_TITLE, font=sub, fill=gx.AMBER_L + (255,), anchor='mt',
+    d2.text((out.width / 2, lay.height + 18), EP_TITLE, font=sub, fill=ep06_gfx.GOLD_L + (255,), anchor='mt',
             stroke_width=3, stroke_fill=(6, 10, 32, 255))
     out.alpha_composite(arr, ((out.width - 200) // 2, lay.height + 90))
     return out
