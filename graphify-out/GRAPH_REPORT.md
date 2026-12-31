@@ -1,7 +1,7 @@
-# Graph Report - my-first-project  (2026-12-30)
+# Graph Report - my-first-project  (2026-12-31)
 
 ## Corpus Check
-- 54 files · ~161,723 words
+- 54 files · ~161,757 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6012c014`
+- Built from commit: `e1d4b078`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -57,12 +57,12 @@
 ## Surprising Connections (you probably didn't know these)
 - `render_cartoon — сборка роликов в стиле «мультяшный ведущий»` --references--> `plate_layer()`  [INFERRED]
   videos/render_cartoon/README.md → videos/render_cartoon/ep04_gfx.py
-- `cut_pts()` --calls--> `norm()`  [EXTRACTED]
-  videos/render_cartoon/ep05_shorts.py → videos/render_cartoon/ep04_shorts.py
-- `endplate_layer()` --calls--> `font()`  [EXTRACTED]
-  videos/render_cartoon/ep04_shorts.py → videos/render_cartoon/ep04_gfx.py
+- `draw_stamps()` --calls--> `back_out()`  [EXTRACTED]
+  videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
 - `frame()` --calls--> `back_out()`  [EXTRACTED]
   videos/render_cartoon/ep04_shorts.py → videos/render_cartoon/ep04_gfx.py
+- `draw_caption()` --calls--> `caption_layer()`  [EXTRACTED]
+  videos/render_cartoon/ep04_render.py → videos/render_cartoon/ep04_gfx.py
 - `frame()` --calls--> `caption_layer()`  [EXTRACTED]
   videos/render_cartoon/ep04_shorts.py → videos/render_cartoon/ep04_gfx.py
 

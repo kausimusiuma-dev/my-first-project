@@ -184,7 +184,7 @@
 
 **Теги**: islam, prophète nouh, histoire de nouh, histoires des prophètes, coran, invocation, patience, shorts
 
-**Ссылка**: выйдет по плану (см. «Публикация»)
+**Ссылка**: https://www.youtube.com/watch?v=zzbCAE7mnsE (вышел 31.12.2026)
 
 #### Short 2 (30,7 с, исправлен 30.12) · `laisse-une-trace_ep5_short2.mp4`
 
@@ -329,7 +329,7 @@
 | Ролик | Дата | Ссылка |
 |---|---|---|
 | Лонг « Quand tout semblait perdu… ce qu'Allah a fait pour 5 prophètes » | 30.12.2026 | https://www.youtube.com/watch?v=VY1PUmBXDdc |
-| Short 1 « Il a appelé 950 ans… » | 31.12.2026 (план) | черновик vidIQ `9cf9bf71-6716-4816-890c-a6f61c7dc21c` |
+| Short 1 « Il a appelé 950 ans… » | 31.12.2026 | https://www.youtube.com/watch?v=zzbCAE7mnsE |
 | Short 2 « La phrase d'Ibrahim dans le feu » | 01.01.2027 (план) | черновик vidIQ `21ba3be4-c0de-4d39-9b19-b03e7b612b27` |
 | Short 3 « Du fond d'un puits… au pouvoir » | 01.01.2027 (план) | черновик vidIQ `b10874ae-1cd0-4370-8301-f47f423d53da` |
 | Short 4 « La mer devant, l'armée derrière » | 02.01.2027 (план) | черновик vidIQ `1c508fd9-c297-4922-8e69-e444f85ba40e` |

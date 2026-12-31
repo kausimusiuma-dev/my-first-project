@@ -353,7 +353,7 @@ YouTube снимает с монетизации «повторяющийся» 
 
 **Теги**: islam, hadith, rappel, bon caractère, akhlaq, balance, Tirmidhi 2002, bonnes actions, shorts
 
-**Ссылка**: выйдет по плану (см. «Публикация»)
+**Ссылка**: https://www.youtube.com/watch?v=oPBdutsy8Bg (вышел 31.12.2026)
 
 #### Short 6 (30,9 с, исправлен 30.12) · `laisse-une-trace_ep4_short6.mp4`
 
@@ -388,7 +388,7 @@ YouTube снимает с монетизации «повторяющийся» 
 
 **Теги**: islam, hadith, rappel, route, bonnes actions, sincérité, Muslim 1914, sunna, shorts
 
-**Ссылка**: выйдет по плану (см. «Публикация»)
+**Ссылка**: https://www.youtube.com/watch?v=IHvbJp8bVo4 (вышел 31.12.2026)
 
 #### Short 7 (32,8 с, исправлен 30.12) · `laisse-une-trace_ep4_short7.mp4`
 
@@ -436,8 +436,8 @@ YouTube снимает с монетизации «повторяющийся» 
 | Short 2 « Une phrase qui remplit la balance » | 29.12.2026 | https://www.youtube.com/watch?v=5yluA2ITuew |
 | Short 3 « Le tiers du Coran en quelques secondes » | 30.12.2026 | https://www.youtube.com/watch?v=V-jEjKs7zWk |
 | Short 4 « Un trésor du Paradis que personne ne peut voler » | 30.12.2026 | https://www.youtube.com/watch?v=QWiT6PIDz_k (старая нарезка, 02.01.2027 станет приватной; исправленная — черновик `c0a6b4a5-5423-4981-8822-51fb69012716`, выходит 02.01.2027) |
-| Short 5 « Le plus lourd sur la balance » | 31.12.2026 (план) | черновик vidIQ `c493d92d-045e-420c-a013-eaf28ee1871e` |
-| Short 6 « Le geste que personne ne voit » | 31.12.2026 (план) | черновик vidIQ `dedf4008-9c29-4100-8b3e-9e23b317d45c` |
+| Short 5 « Le plus lourd sur la balance » | 31.12.2026 | https://www.youtube.com/watch?v=oPBdutsy8Bg |
+| Short 6 « Le geste que personne ne voit » | 31.12.2026 | https://www.youtube.com/watch?v=IHvbJp8bVo4 |
 | Short 7 « Une montagne comme Ouhoud » | 01.01.2027 (план) | черновик vidIQ `53c393da-0b1d-4c55-88d1-b4fd79546709` |
 
 Обложка лонга загружена вместе с роликом и встала. Сделать вручную в YouTube Studio:
