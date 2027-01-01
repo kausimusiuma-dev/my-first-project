@@ -1,0 +1,150 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "La nuit tombe. Autour de toi, rien que des arbres !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Où est la maison ? Où est le chemin ?",
+"off": 62,
+"toff": 72
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "whisper",
+"tag": "[whispers]",
+"text": "Tu es perdu dans la forêt. Quel est le premier réflexe ? Réponse à la fin.",
+"off": 110,
+"toff": 121
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Appelle le cent-douze. C'est gratuit, même sans crédit.",
+"off": 196,
+"toff": 196
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Dis que tu es perdu, d'où tu viens, et ce que tu vois autour.",
+"off": 252,
+"toff": 252
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Ensuite, économise ta batterie : mode économie d'énergie.",
+"off": 314,
+"toff": 314
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Siffle avec un sifflet : on l'entend bien plus loin que ta voix.",
+"off": 372,
+"toff": 372
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Trois signaux d'affilée, c'est un appel de détresse.",
+"off": 437,
+"toff": 437
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Accroche un vêtement de couleur vive à une branche, bien haut.",
+"off": 490,
+"toff": 490
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "S'il y a une clairière, va dessus : on te verra du ciel.",
+"off": 553,
+"toff": 553
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Mais surtout, ne cours pas dans tous les sens : tu te perds encore plus !",
+"off": 610,
+"toff": 620
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Voici la réponse : dès que tu comprends que tu es perdu, arrête-toi !",
+"off": 694,
+"toff": 704
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "La règle des enfants : serre un arbre dans tes bras, et reste là. Les secours te trouveront.",
+"off": 774,
+"toff": 784
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 877,
+"toff": 877
+}
+],
+"texts": [
+"[shocked] La nuit tombe. Autour de toi, rien que des arbres ! [shocked] Où est la maison ? Où est le chemin ? [whispers] Tu es perdu dans la forêt. Quel est le premier réflexe ? Réponse à la fin. Appelle le cent-douze. C'est gratuit, même sans crédit. Dis que tu es perdu, d'où tu viens, et ce que tu vois autour. Ensuite, économise ta batterie : mode économie d'énergie. Siffle avec un sifflet : on l'entend bien plus loin que ta voix. Trois signaux d'affilée, c'est un appel de détresse. Accroche un vêtement de couleur vive à une branche, bien haut. S'il y a une clairière, va dessus : on te verra du ciel. [excited] Mais surtout, ne cours pas dans tous les sens : tu te perds encore plus ! [excited] Voici la réponse : dès que tu comprends que tu es perdu, arrête-toi ! [excited] La règle des enfants : serre un arbre dans tes bras, et reste là. Les secours te trouveront. Abonne-toi, et apprends à survivre !"
+]
+}

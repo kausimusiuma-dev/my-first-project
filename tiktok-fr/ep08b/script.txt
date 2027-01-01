@@ -1,0 +1,18 @@
+# TikTok FR ep08b
+P:Main
+mount{slide:1}|shock|Ton ami vient d'être emporté par une *avalanche* !
+=|shock|Il est quelque part sous la *neige* !
+card{k:'golden'}|big|Tu as combien de temps pour le sauver ? Réponse *à la fin*.
+card{k:'watch'}|norm|Pendant qu'il glisse, ne le *quitte pas des yeux*.
+card{k:'lastseen'}|norm|Retiens l'endroit où tu l'as vu pour la *dernière fois*.
+card{k:'call'}|norm|Appelle le 112. Mais n'attends pas les secours : cherche *toi-même*.
+card{k:'trio'}|norm|Pour ça, il faut trois choses : *détecteur, sonde et pelle*.
+card{k:'beacon'}|norm|Le détecteur bipe de plus en plus vite quand tu *t'approches*.
+card{k:'probe'}|norm|Avec la sonde, pique la neige jusqu'à *toucher* quelqu'un.
+card{k:'shovel'}|norm|Creuse sur le côté, depuis le bas de la *pente*, c'est plus rapide.
+card{k:'face'}|norm|Dégage d'abord son *visage*, pour qu'il puisse respirer.
+card{k:'myth2'}|norm|Et on peut fuir une avalanche *en courant* ?
+card{k:'myth2b'}|norm|Non ! Elle va plus vite que n'importe quel skieur.
+card{k:'chance'}|big|Et la réponse : *quinze minutes* ! Presque tout le monde survit, si on le sort à temps.
+card{k:'chance2'}|norm|Après une demi-heure, les chances sont divisées par *plus de deux*.
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

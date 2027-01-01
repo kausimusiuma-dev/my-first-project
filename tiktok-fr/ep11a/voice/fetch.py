@@ -26,7 +26,7 @@ while len(done)<len(orders):
             res=d['result']; json.dump(res,open(f'audio/p{int(i):02d}.res.json','w'))
             dl(res['files'][0],f'audio/p{int(i):02d}.mp3')
             for sf in res.get('service_files',[]):
-                if sf.endswith('result.json'): dl(sf,f'audio/p{int(i):02d}.align.{sf.split("/chunks/")[1].split("/")[0]}.json')
+                if sf.endswith('result.json'): dl(sf,f'audio/p{int(i):02d}.align.{sf.split("/chunks/")[1].split("/")[0] if "/chunks/" in sf else 0}.json')
             print(i,'ok',len(res['files']),len(res.get('service_files',[])),flush=True); done.add(i)
         time.sleep(2)
     time.sleep(10)

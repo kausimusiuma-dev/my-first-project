@@ -1,0 +1,160 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Il gèle dans ta maison, et tu regardes la cuisinière à gaz !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Et si tu l'allumais pour te réchauffer ?",
+"off": 71,
+"toff": 81
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Four ouvert, gaz allumé : bonne idée, ou erreur mortelle ? Réponse à la fin.",
+"off": 122,
+"toff": 132
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "D'abord, la bonne idée : remplis une bouteille solide d'eau chaude, pas bouillante.",
+"off": 209,
+"toff": 209
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Ferme bien le bouchon, et enroule-la dans une serviette.",
+"off": 293,
+"toff": 293
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Mets-la sous la couverture, près des pieds ou du ventre.",
+"off": 350,
+"toff": 350
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Si tu as de l'électricité, un radiateur électrique, c'est le mieux.",
+"off": 407,
+"toff": 407
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Mais jamais plusieurs radiateurs sur une seule prise !",
+"off": 475,
+"toff": 475
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Mange chaud : porridge, noix, chocolat, thé sucré. La nourriture, c'est ton carburant.",
+"off": 530,
+"toff": 530
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Et le gaz, ou le four ouvert ? Jamais !",
+"off": 617,
+"toff": 627
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Ils brûlent l'oxygène, et dégagent du monoxyde de carbone.",
+"off": 667,
+"toff": 667
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Ce gaz n'a ni couleur, ni odeur. On s'endort, tout simplement.",
+"off": 726,
+"toff": 726
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Barbecue, charbon, réchaud à gaz dans l'appartement : c'est interdit aussi.",
+"off": 789,
+"toff": 789
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "Si tu as un détecteur de monoxyde de carbone, vérifie qu'il marche !",
+"off": 865,
+"toff": 875
+},
+{
+"part": 0,
+"shot": 13,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 944,
+"toff": 944
+}
+],
+"texts": [
+"[shocked] Il gèle dans ta maison, et tu regardes la cuisinière à gaz ! [shocked] Et si tu l'allumais pour te réchauffer ? [serious] Four ouvert, gaz allumé : bonne idée, ou erreur mortelle ? Réponse à la fin. D'abord, la bonne idée : remplis une bouteille solide d'eau chaude, pas bouillante. Ferme bien le bouchon, et enroule-la dans une serviette. Mets-la sous la couverture, près des pieds ou du ventre. Si tu as de l'électricité, un radiateur électrique, c'est le mieux. Mais jamais plusieurs radiateurs sur une seule prise ! Mange chaud : porridge, noix, chocolat, thé sucré. La nourriture, c'est ton carburant. [excited] Et le gaz, ou le four ouvert ? Jamais ! Ils brûlent l'oxygène, et dégagent du monoxyde de carbone. Ce gaz n'a ni couleur, ni odeur. On s'endort, tout simplement. Barbecue, charbon, réchaud à gaz dans l'appartement : c'est interdit aussi. [excited] Si tu as un détecteur de monoxyde de carbone, vérifie qu'il marche ! Abonne-toi, et apprends à survivre !"
+]
+}

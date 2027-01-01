@@ -1,0 +1,140 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Perdu dans la forêt, tu cherches le nord !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Sur l'arbre, il y a de la mousse !",
+"off": 53,
+"toff": 63
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "La mousse pousse toujours au nord : vrai ou faux ? Réponse à la fin.",
+"off": 98,
+"toff": 108
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "[curious]",
+"text": "Autre idée : si tu marches tout droit, tu finis par sortir ?",
+"off": 177,
+"toff": 187
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Non ! Sans repères, on tourne en rond sans s'en rendre compte.",
+"off": 248,
+"toff": 248
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "[curious]",
+"text": "Marcher la nuit, pour ne pas perdre de temps ?",
+"off": 311,
+"toff": 321
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Non ! La nuit, on se blesse facilement. Attends le jour.",
+"off": 368,
+"toff": 368
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "[curious]",
+"text": "Si les oiseaux mangent ces baies, elles sont comestibles ?",
+"off": 425,
+"toff": 435
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Non ! Certaines baies sont sans danger pour eux, mais toxiques pour toi.",
+"off": 494,
+"toff": 494
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Écoute : une route, un train, un chien qui aboie. Marche vers les bruits.",
+"off": 567,
+"toff": 567
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Un ruisseau peut t'aider : suis-le vers l'aval. L'eau mène aux gens.",
+"off": 641,
+"toff": 641
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Alors, la mousse ? Faux ! Elle pousse là où c'est humide et ombragé, de tous les côtés.",
+"off": 710,
+"toff": 720
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 808,
+"toff": 808
+}
+],
+"texts": [
+"[shocked] Perdu dans la forêt, tu cherches le nord ! [shocked] Sur l'arbre, il y a de la mousse ! [serious] La mousse pousse toujours au nord : vrai ou faux ? Réponse à la fin. [curious] Autre idée : si tu marches tout droit, tu finis par sortir ? Non ! Sans repères, on tourne en rond sans s'en rendre compte. [curious] Marcher la nuit, pour ne pas perdre de temps ? Non ! La nuit, on se blesse facilement. Attends le jour. [curious] Si les oiseaux mangent ces baies, elles sont comestibles ? Non ! Certaines baies sont sans danger pour eux, mais toxiques pour toi. Écoute : une route, un train, un chien qui aboie. Marche vers les bruits. Un ruisseau peut t'aider : suis-le vers l'aval. L'eau mène aux gens. [serious] Alors, la mousse ? Faux ! Elle pousse là où c'est humide et ombragé, de tous les côtés. Abonne-toi, et apprends à survivre !"
+]
+}

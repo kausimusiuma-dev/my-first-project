@@ -1,0 +1,15 @@
+# TikTok FR ep09b
+P:Main
+forest{lost:1}|shock|Perdu dans la forêt, tu cherches le *nord* !
+=|shock|Sur l'arbre, il y a de la *mousse* !
+card{k:'myth1'}|big|La mousse pousse toujours au nord : vrai ou faux ? Réponse *à la fin*.
+card{k:'myth2'}|norm|Autre idée : si tu marches tout droit, tu finis par *sortir* ?
+card{k:'myth2b'}|norm|Non ! Sans repères, on *tourne en rond* sans s'en rendre compte.
+card{k:'myth3'}|norm|Marcher la nuit, pour ne pas perdre de *temps* ?
+card{k:'myth3b'}|norm|Non ! La nuit, on se blesse facilement. Attends le *jour*.
+card{k:'myth4'}|norm|Si les oiseaux mangent ces baies, elles sont *comestibles* ?
+card{k:'myth4b'}|norm|Non ! Certaines baies sont sans danger pour eux, mais *toxiques* pour toi.
+card{k:'sounds'}|norm|Écoute : une route, un train, un chien qui aboie. Marche vers les *bruits*.
+card{k:'stream'}|norm|Un ruisseau peut t'aider : suis-le *vers l'aval*. L'eau mène aux gens.
+card{k:'myth1b'}|big|Alors, la mousse ? *Faux* ! Elle pousse là où c'est humide et ombragé, de tous les côtés.
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

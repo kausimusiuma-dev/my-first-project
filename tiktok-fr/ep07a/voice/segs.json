@@ -1,0 +1,160 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Crac ! La glace cède sous tes pieds !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Tu tombes dans l'eau glacée !",
+"off": 48,
+"toff": 58
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Le froid te coupe le souffle !",
+"off": 88,
+"toff": 98
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Tu as quelques minutes pour sortir. Mais de quel côté ? Réponse à la fin.",
+"off": 129,
+"toff": 139
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Retiens la règle : un, dix, un.",
+"off": 213,
+"toff": 213
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Une minute pour calmer ta respiration. Ne panique pas.",
+"off": 245,
+"toff": 245
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Dix minutes où tes bras et tes jambes t'obéissent encore. Agis vite.",
+"off": 300,
+"toff": 300
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "N'enlève pas tes vêtements : l'air entre les couches te maintient.",
+"off": 369,
+"toff": 369
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Pose tes bras et ta poitrine sur la glace, bien à plat.",
+"off": 436,
+"toff": 436
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Bats des jambes comme un nageur, pour mettre ton corps à l'horizontale.",
+"off": 492,
+"toff": 492
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Glisse sur la glace sur le ventre, pas sur les genoux.",
+"off": 564,
+"toff": 564
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Ne te lève surtout pas ! Roule sur le côté pour t'éloigner du trou.",
+"off": 619,
+"toff": 619
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Et la réponse : sors toujours du côté d'où tu es venu !",
+"off": 687,
+"toff": 697
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "Là, la glace t'a déjà porté. Elle est plus solide !",
+"off": 753,
+"toff": 763
+},
+{
+"part": 0,
+"shot": 13,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 815,
+"toff": 815
+}
+],
+"texts": [
+"[shocked] Crac ! La glace cède sous tes pieds ! [shocked] Tu tombes dans l'eau glacée ! [shocked] Le froid te coupe le souffle ! [serious] Tu as quelques minutes pour sortir. Mais de quel côté ? Réponse à la fin. Retiens la règle : un, dix, un. Une minute pour calmer ta respiration. Ne panique pas. Dix minutes où tes bras et tes jambes t'obéissent encore. Agis vite. N'enlève pas tes vêtements : l'air entre les couches te maintient. Pose tes bras et ta poitrine sur la glace, bien à plat. Bats des jambes comme un nageur, pour mettre ton corps à l'horizontale. Glisse sur la glace sur le ventre, pas sur les genoux. Ne te lève surtout pas ! Roule sur le côté pour t'éloigner du trou. [excited] Et la réponse : sors toujours du côté d'où tu es venu ! [excited] Là, la glace t'a déjà porté. Elle est plus solide ! Abonne-toi, et apprends à survivre !"
+]
+}

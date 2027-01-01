@@ -1,0 +1,170 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Ton ami vient d'être emporté par une avalanche !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Il est quelque part sous la neige !",
+"off": 59,
+"toff": 69
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Tu as combien de temps pour le sauver ? Réponse à la fin.",
+"off": 105,
+"toff": 115
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Pendant qu'il glisse, ne le quitte pas des yeux.",
+"off": 173,
+"toff": 173
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Retiens l'endroit où tu l'as vu pour la dernière fois.",
+"off": 222,
+"toff": 222
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Appelle le cent-douze. Mais n'attends pas les secours : cherche toi-même.",
+"off": 277,
+"toff": 277
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Pour ça, il faut trois choses : détecteur, sonde et pelle.",
+"off": 351,
+"toff": 351
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Le détecteur bipe de plus en plus vite quand tu t'approches.",
+"off": 410,
+"toff": 410
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Avec la sonde, pique la neige jusqu'à toucher quelqu'un.",
+"off": 471,
+"toff": 471
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Creuse sur le côté, depuis le bas de la pente, c'est plus rapide.",
+"off": 528,
+"toff": 528
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Dégage d'abord son visage, pour qu'il puisse respirer.",
+"off": 594,
+"toff": 594
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "norm",
+"tag": "[curious]",
+"text": "Et on peut fuir une avalanche en courant ?",
+"off": 649,
+"toff": 659
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Non ! Elle va plus vite que n'importe quel skieur.",
+"off": 702,
+"toff": 702
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Et la réponse : quinze minutes ! Presque tout le monde survit, si on le sort à temps.",
+"off": 753,
+"toff": 763
+},
+{
+"part": 0,
+"shot": 13,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Après une demi-heure, les chances sont divisées par plus de deux.",
+"off": 849,
+"toff": 849
+},
+{
+"part": 0,
+"shot": 14,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 915,
+"toff": 915
+}
+],
+"texts": [
+"[shocked] Ton ami vient d'être emporté par une avalanche ! [shocked] Il est quelque part sous la neige ! [serious] Tu as combien de temps pour le sauver ? Réponse à la fin. Pendant qu'il glisse, ne le quitte pas des yeux. Retiens l'endroit où tu l'as vu pour la dernière fois. Appelle le cent-douze. Mais n'attends pas les secours : cherche toi-même. Pour ça, il faut trois choses : détecteur, sonde et pelle. Le détecteur bipe de plus en plus vite quand tu t'approches. Avec la sonde, pique la neige jusqu'à toucher quelqu'un. Creuse sur le côté, depuis le bas de la pente, c'est plus rapide. Dégage d'abord son visage, pour qu'il puisse respirer. [curious] Et on peut fuir une avalanche en courant ? Non ! Elle va plus vite que n'importe quel skieur. [serious] Et la réponse : quinze minutes ! Presque tout le monde survit, si on le sort à temps. Après une demi-heure, les chances sont divisées par plus de deux. Abonne-toi, et apprends à survivre !"
+]
+}

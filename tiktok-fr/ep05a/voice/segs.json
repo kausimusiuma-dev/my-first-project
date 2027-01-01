@@ -1,0 +1,160 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Moins quarante-cinq dehors, et ton chauffage tombe en panne !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Chaque heure, il fait plus froid chez toi !",
+"off": 72,
+"toff": 82
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Comment tenir vingt-quatre heures sans geler ? Le meilleur truc est à la fin.",
+"off": 126,
+"toff": 136
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Sans chauffage, un appartement se refroidit en quelques heures.",
+"off": 214,
+"toff": 214
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Si ton corps descend sous trente-cinq degrés, c'est l'hypothermie.",
+"off": 278,
+"toff": 278
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Tu trembles, puis tu ne trembles plus et tu as sommeil ? Danger !",
+"off": 345,
+"toff": 345
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Règle un : choisis une seule pièce, et ferme toutes les portes.",
+"off": 411,
+"toff": 411
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Bouche les fentes des fenêtres avec des serviettes.",
+"off": 475,
+"toff": 475
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Couvre la fenêtre avec une couverture épaisse.",
+"off": 527,
+"toff": 527
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Règle deux : habille-toi en couches. Bonnet et chaussettes, même à la maison.",
+"off": 574,
+"toff": 574
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Et pas d'alcool : il donne l'impression de chaud, mais tu refroidis plus vite.",
+"off": 652,
+"toff": 652
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Et voici le meilleur truc : construis une tente sur ton lit !",
+"off": 731,
+"toff": 741
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Des chaises, un balai, deux couvertures : ton corps réchauffe ce petit espace.",
+"off": 803,
+"toff": 803
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "Et si ton chat vient avec toi, c'est une bouillotte bonus !",
+"off": 882,
+"toff": 892
+},
+{
+"part": 0,
+"shot": 13,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 952,
+"toff": 952
+}
+],
+"texts": [
+"[shocked] Moins quarante-cinq dehors, et ton chauffage tombe en panne ! [shocked] Chaque heure, il fait plus froid chez toi ! [serious] Comment tenir vingt-quatre heures sans geler ? Le meilleur truc est à la fin. Sans chauffage, un appartement se refroidit en quelques heures. Si ton corps descend sous trente-cinq degrés, c'est l'hypothermie. Tu trembles, puis tu ne trembles plus et tu as sommeil ? Danger ! Règle un : choisis une seule pièce, et ferme toutes les portes. Bouche les fentes des fenêtres avec des serviettes. Couvre la fenêtre avec une couverture épaisse. Règle deux : habille-toi en couches. Bonnet et chaussettes, même à la maison. Et pas d'alcool : il donne l'impression de chaud, mais tu refroidis plus vite. [excited] Et voici le meilleur truc : construis une tente sur ton lit ! Des chaises, un balai, deux couvertures : ton corps réchauffe ce petit espace. [excited] Et si ton chat vient avec toi, c'est une bouillotte bonus ! Abonne-toi, et apprends à survivre !"
+]
+}

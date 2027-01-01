@@ -1,0 +1,17 @@
+# TikTok FR ep08a
+P:Main
+mount{slide:1}|shock|Un grondement ! Une *avalanche* dévale la pente !
+=|shock|Elle fonce à cent *kilomètres* à l'heure !
+buried{phase:'dark'}|whisper|Tu es sous la neige. Tout est noir. Où est le *haut* ? Réponse à la fin.
+card{k:'shout'}|norm|D'abord, *crie* ! Tes amis doivent voir où tu es.
+card{k:'side'}|norm|Fuis *sur le côté*, vers le bord de l'avalanche.
+card{k:'drop'}|norm|Lâche tes bâtons et les objets lourds : ils t'*entraînent*.
+slide{phase:'swim'}|norm|Bats des bras comme si tu *nageais*, pour rester en surface.
+card{k:'mouth'}|norm|Et ferme la bouche, pour qu'elle ne se remplisse pas de *neige*.
+slide{phase:'stop'}|big|L'avalanche ralentit. C'est le moment le plus *important* !
+card{k:'pocket'}|norm|Une main devant ton visage : elle garde une *poche d'air*.
+card{k:'armup'}|norm|L'autre bras tendu vers le *haut*, pour qu'on te voie.
+card{k:'concrete'}|norm|En quelques secondes, la neige devient dure comme du *béton*.
+card{k:'spit'}|big|Et pour trouver le haut : laisse couler un peu de *salive*. Elle descend toujours !
+buried{phase:'calm'}|happy|Alors tu sais où est le haut. Respire lentement, et *attends les secours*.
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

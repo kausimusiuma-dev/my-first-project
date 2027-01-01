@@ -1,0 +1,19 @@
+# TikTok FR ep10b
+P:Main
+storm{clouds:1,flash:1}|shock|L'orage éclate, et tu cours vers une *voiture* !
+=|shock|Mais pourquoi la voiture te protège de la *foudre* ?
+card{k:'myth2'}|big|Grâce aux pneus en caoutchouc ? La vraie réponse est *à la fin* !
+card{k:'myth1'}|norm|Autre mythe : la foudre ne frappe jamais *deux fois* au même endroit.
+card{k:'myth1b'}|norm|Faux ! Les grandes tours sont frappées des *dizaines* de fois par an.
+=|norm|Un endroit déjà frappé peut être *frappé encore*.
+card{k:'myth3'}|norm|Pas de pluie, donc pas de *danger* ?
+card{k:'myth3b'}|norm|Faux ! La foudre peut frapper à *dix kilomètres* du nuage.
+card{k:'busstop'}|norm|Un abribus, ou une tonnelle ? Ça ne protège *pas* de la foudre.
+card{k:'house'}|norm|Le meilleur abri, c'est un *bâtiment* : maison, magasin, école.
+=|norm|À l'intérieur, reste loin des fenêtres, et ne prends *pas de douche*.
+=|norm|Et attends *trente minutes* après le dernier coup de tonnerre.
+storm{car:1,inside:1}|big|Et la voiture ? Ce ne sont pas les pneus qui te *protègent* !
+card{k:'myth2b'}|norm|C'est la *carrosserie en métal*. Ferme bien les portes et les fenêtres.
+card{k:'cage'}|happy|Le courant passe par le métal, autour de toi, et part dans le *sol*. Tu es *protégé* !
+=|norm|Ne touche pas les parties en *métal*, et attends la fin de l'orage.
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

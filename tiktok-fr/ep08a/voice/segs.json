@@ -1,0 +1,160 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Un grondement ! Une avalanche dévale la pente !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Elle fonce à cent kilomètres à l'heure !",
+"off": 58,
+"toff": 68
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "whisper",
+"tag": "[whispers]",
+"text": "Tu es sous la neige. Tout est noir. Où est le haut ? Réponse à la fin.",
+"off": 109,
+"toff": 120
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "D'abord, crie ! Tes amis doivent voir où tu es.",
+"off": 191,
+"toff": 191
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Fuis sur le côté, vers le bord de l'avalanche.",
+"off": 239,
+"toff": 239
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Lâche tes bâtons et les objets lourds : ils t'entraînent.",
+"off": 286,
+"toff": 286
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Bats des bras comme si tu nageais, pour rester en surface.",
+"off": 344,
+"toff": 344
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Et ferme la bouche, pour qu'elle ne se remplisse pas de neige.",
+"off": 403,
+"toff": 403
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "L'avalanche ralentit. C'est le moment le plus important !",
+"off": 466,
+"toff": 476
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Une main devant ton visage : elle garde une poche d'air.",
+"off": 534,
+"toff": 534
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "L'autre bras tendu vers le haut, pour qu'on te voie.",
+"off": 591,
+"toff": 591
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "En quelques secondes, la neige devient dure comme du béton.",
+"off": 644,
+"toff": 644
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Et pour trouver le haut : laisse couler un peu de salive. Elle descend toujours !",
+"off": 704,
+"toff": 714
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "Alors tu sais où est le haut. Respire lentement, et attends les secours.",
+"off": 796,
+"toff": 806
+},
+{
+"part": 0,
+"shot": 13,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 879,
+"toff": 879
+}
+],
+"texts": [
+"[shocked] Un grondement ! Une avalanche dévale la pente ! [shocked] Elle fonce à cent kilomètres à l'heure ! [whispers] Tu es sous la neige. Tout est noir. Où est le haut ? Réponse à la fin. D'abord, crie ! Tes amis doivent voir où tu es. Fuis sur le côté, vers le bord de l'avalanche. Lâche tes bâtons et les objets lourds : ils t'entraînent. Bats des bras comme si tu nageais, pour rester en surface. Et ferme la bouche, pour qu'elle ne se remplisse pas de neige. [excited] L'avalanche ralentit. C'est le moment le plus important ! Une main devant ton visage : elle garde une poche d'air. L'autre bras tendu vers le haut, pour qu'on te voie. En quelques secondes, la neige devient dure comme du béton. [excited] Et pour trouver le haut : laisse couler un peu de salive. Elle descend toujours ! [excited] Alors tu sais où est le haut. Respire lentement, et attends les secours. Abonne-toi, et apprends à survivre !"
+]
+}

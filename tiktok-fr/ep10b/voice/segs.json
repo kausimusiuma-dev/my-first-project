@@ -1,0 +1,180 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "L'orage éclate, et tu cours vers une voiture !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Mais pourquoi la voiture te protège de la foudre ?",
+"off": 57,
+"toff": 67
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Grâce aux pneus en caoutchouc ? La vraie réponse est à la fin !",
+"off": 118,
+"toff": 128
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Autre mythe : la foudre ne frappe jamais deux fois au même endroit.",
+"off": 192,
+"toff": 192
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Faux ! Les grandes tours sont frappées des dizaines de fois par an.",
+"off": 260,
+"toff": 260
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 1,
+"style": "norm",
+"tag": "",
+"text": "Un endroit déjà frappé peut être frappé encore.",
+"off": 328,
+"toff": 328
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "[curious]",
+"text": "Pas de pluie, donc pas de danger ?",
+"off": 376,
+"toff": 386
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Faux ! La foudre peut frapper à dix kilomètres du nuage.",
+"off": 421,
+"toff": 421
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Un abribus, ou une tonnelle ? Ça ne protège pas de la foudre.",
+"off": 478,
+"toff": 478
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Le meilleur abri, c'est un bâtiment : maison, magasin, école.",
+"off": 540,
+"toff": 540
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 1,
+"style": "norm",
+"tag": "",
+"text": "À l'intérieur, reste loin des fenêtres, et ne prends pas de douche.",
+"off": 602,
+"toff": 602
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 2,
+"style": "norm",
+"tag": "",
+"text": "Et attends trente minutes après le dernier coup de tonnerre.",
+"off": 670,
+"toff": 670
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Et la voiture ? Ce ne sont pas les pneus qui te protègent !",
+"off": 731,
+"toff": 741
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "C'est la carrosserie en métal. Ferme bien les portes et les fenêtres.",
+"off": 801,
+"toff": 801
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "Le courant passe par le métal, autour de toi, et part dans le sol. Tu es protégé !",
+"off": 871,
+"toff": 881
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 1,
+"style": "norm",
+"tag": "",
+"text": "Ne touche pas les parties en métal, et attends la fin de l'orage.",
+"off": 964,
+"toff": 964
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 1030,
+"toff": 1030
+}
+],
+"texts": [
+"[shocked] L'orage éclate, et tu cours vers une voiture ! [shocked] Mais pourquoi la voiture te protège de la foudre ? [excited] Grâce aux pneus en caoutchouc ? La vraie réponse est à la fin ! Autre mythe : la foudre ne frappe jamais deux fois au même endroit. Faux ! Les grandes tours sont frappées des dizaines de fois par an. Un endroit déjà frappé peut être frappé encore. [curious] Pas de pluie, donc pas de danger ? Faux ! La foudre peut frapper à dix kilomètres du nuage. Un abribus, ou une tonnelle ? Ça ne protège pas de la foudre. Le meilleur abri, c'est un bâtiment : maison, magasin, école. À l'intérieur, reste loin des fenêtres, et ne prends pas de douche. Et attends trente minutes après le dernier coup de tonnerre. [excited] Et la voiture ? Ce ne sont pas les pneus qui te protègent ! C'est la carrosserie en métal. Ferme bien les portes et les fenêtres. [excited] Le courant passe par le métal, autour de toi, et part dans le sol. Tu es protégé ! Ne touche pas les parties en métal, et attends la fin de l'orage. Abonne-toi, et apprends à survivre !"
+]
+}

@@ -1,0 +1,16 @@
+# TikTok FR ep06a
+P:Main
+room{phase:'dark',mood:'scared',zoom:[1.25,1.1]}|shock|Clic ! Toute la ville est plongée dans le *noir* !
+=|shock|Et le courant ne reviendra pas avant *une semaine* !
+card{k:'title'}|big|Quelle est la toute première chose à faire ? La réponse est *à la fin*.
+card{k:'flash'}|norm|La lampe torche, c'est ta meilleure amie. Elle ne peut pas provoquer d'*incendie*.
+card{k:'jar'}|norm|Astuce : pose ta lampe sous une bouteille d'eau, et toute la pièce *s'éclaire*.
+card{k:'saver'}|norm|Mets ton téléphone en *économie d'énergie*, et baisse la luminosité.
+card{k:'powerbank'}|norm|Une *batterie externe* chargée peut sauver ton téléphone pendant des jours.
+card{k:'fridge'}|norm|N'ouvre pas le frigo pour rien : fermé, il garde le froid plusieurs *heures*.
+card{k:'card'}|norm|Les terminaux de paiement ne marchent plus. Garde toujours un peu d'*argent liquide*.
+bath{drip:1}|big|Et voici la réponse. Bientôt, le robinet ne donnera plus qu'un *filet d'eau*.
+card{k:'pump'}|norm|Dans les immeubles, l'eau monte grâce à des *pompes* électriques.
+bath{bottles:1}|big|Alors, dès la première heure : remplis la *baignoire* et des bouteilles !
+card{k:'water3'}|norm|Il faut environ *trois litres* d'eau par jour et par personne.
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

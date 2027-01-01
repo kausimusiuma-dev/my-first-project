@@ -1,0 +1,17 @@
+# TikTok FR ep07a
+P:Main
+lake{crack:1,zoom:[1.25,1.1]}|shock|Crac ! La glace *cède* sous tes pieds !
+=|shock|Tu tombes dans l'eau *glacée* !
+hole{phase:'shock'}|shock|Le froid te coupe le *souffle* !
+card{k:'title'}|big|Tu as quelques minutes pour sortir. Mais de *quel côté* ? Réponse à la fin.
+card{k:'rule'}|norm|Retiens la règle : *un, dix, un*.
+card{k:'rule1'}|norm|*Une minute* pour calmer ta respiration. Ne panique pas.
+card{k:'rule10'}|norm|*Dix minutes* où tes bras et tes jambes t'obéissent encore. Agis vite.
+card{k:'clothes'}|norm|N'enlève pas tes vêtements : l'air entre les couches te *maintient*.
+hole{phase:'arms'}|norm|Pose tes bras et ta poitrine *sur la glace*, bien à plat.
+hole{phase:'kick'}|norm|Bats des jambes comme un nageur, pour mettre ton corps à l'*horizontale*.
+hole{phase:'crawl'}|norm|Glisse sur la glace *sur le ventre*, pas sur les genoux.
+card{k:'nostand'}|norm|Ne te lève *surtout pas* ! Roule sur le côté pour t'éloigner du trou.
+hole{phase:'turn'}|big|Et la réponse : sors toujours du côté *d'où tu es venu* !
+card{k:'back'}|happy|Là, la glace t'a déjà porté. Elle est plus *solide* !
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

@@ -1,0 +1,17 @@
+# TikTok FR ep05b
+P:Main
+kitchen{stove:1,mood:'think'}|shock|Il gèle dans ta maison, et tu regardes la *cuisinière à gaz* !
+=|shock|Et si tu l'allumais pour te *réchauffer* ?
+card{k:'myth3'}|big|Four ouvert, gaz allumé : bonne idée, ou *erreur mortelle* ? Réponse à la fin.
+bottle{step:1}|norm|D'abord, la bonne idée : remplis une bouteille solide d'eau *chaude*, pas bouillante.
+bottle{step:2}|norm|Ferme bien le bouchon, et enroule-la dans une *serviette*.
+bottle{step:3}|norm|Mets-la sous la couverture, près des *pieds* ou du ventre.
+card{k:'heater'}|norm|Si tu as de l'électricité, un *radiateur* électrique, c'est le mieux.
+card{k:'socket'}|norm|Mais jamais plusieurs radiateurs sur *une seule prise* !
+card{k:'sweet'}|norm|Mange chaud : porridge, noix, chocolat, *thé sucré*. La nourriture, c'est ton carburant.
+kitchen{stove:1,cross:1,mood:'scared'}|big|Et le gaz, ou le four ouvert ? *Jamais* !
+card{k:'co'}|norm|Ils brûlent l'oxygène, et dégagent du *monoxyde de carbone*.
+card{k:'co2'}|norm|Ce gaz n'a ni couleur, ni odeur. On s'*endort*, tout simplement.
+card{k:'nogrill'}|norm|Barbecue, charbon, réchaud à gaz dans l'appartement : c'est *interdit* aussi.
+card{k:'detector'}|happy|Si tu as un détecteur de monoxyde de carbone, *vérifie* qu'il marche !
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

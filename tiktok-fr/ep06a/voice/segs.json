@@ -1,0 +1,150 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Clic ! Toute la ville est plongée dans le noir !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Et le courant ne reviendra pas avant une semaine !",
+"off": 59,
+"toff": 69
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Quelle est la toute première chose à faire ? La réponse est à la fin.",
+"off": 120,
+"toff": 130
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "La lampe torche, c'est ta meilleure amie. Elle ne peut pas provoquer d'incendie.",
+"off": 200,
+"toff": 200
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Astuce : pose ta lampe sous une bouteille d'eau, et toute la pièce s'éclaire.",
+"off": 281,
+"toff": 281
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Mets ton téléphone en économie d'énergie, et baisse la luminosité.",
+"off": 359,
+"toff": 359
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Une batterie externe chargée peut sauver ton téléphone pendant des jours.",
+"off": 426,
+"toff": 426
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "N'ouvre pas le frigo pour rien : fermé, il garde le froid plusieurs heures.",
+"off": 500,
+"toff": 500
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Les terminaux de paiement ne marchent plus. Garde toujours un peu d'argent liquide.",
+"off": 576,
+"toff": 576
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Et voici la réponse. Bientôt, le robinet ne donnera plus qu'un filet d'eau.",
+"off": 660,
+"toff": 670
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Dans les immeubles, l'eau monte grâce à des pompes électriques.",
+"off": 746,
+"toff": 746
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Alors, dès la première heure : remplis la baignoire et des bouteilles !",
+"off": 810,
+"toff": 820
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Il faut environ trois litres d'eau par jour et par personne.",
+"off": 892,
+"toff": 892
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 953,
+"toff": 953
+}
+],
+"texts": [
+"[shocked] Clic ! Toute la ville est plongée dans le noir ! [shocked] Et le courant ne reviendra pas avant une semaine ! [serious] Quelle est la toute première chose à faire ? La réponse est à la fin. La lampe torche, c'est ta meilleure amie. Elle ne peut pas provoquer d'incendie. Astuce : pose ta lampe sous une bouteille d'eau, et toute la pièce s'éclaire. Mets ton téléphone en économie d'énergie, et baisse la luminosité. Une batterie externe chargée peut sauver ton téléphone pendant des jours. N'ouvre pas le frigo pour rien : fermé, il garde le froid plusieurs heures. Les terminaux de paiement ne marchent plus. Garde toujours un peu d'argent liquide. [serious] Et voici la réponse. Bientôt, le robinet ne donnera plus qu'un filet d'eau. Dans les immeubles, l'eau monte grâce à des pompes électriques. [excited] Alors, dès la première heure : remplis la baignoire et des bouteilles ! Il faut environ trois litres d'eau par jour et par personne. Abonne-toi, et apprends à survivre !"
+]
+}

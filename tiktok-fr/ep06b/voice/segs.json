@@ -1,0 +1,170 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Panne de courant depuis des jours, et ton voisin a un générateur !",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Il l'a installé… dans son appartement !",
+"off": 77,
+"toff": 87
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "C'est dangereux, ou pas ? Regarde bien, la réponse est à la fin.",
+"off": 127,
+"toff": 137
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "[curious]",
+"text": "Autre idée : chauffer la maison avec la cuisinière à gaz ?",
+"off": 202,
+"toff": 212
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Non ! Elle brûle l'oxygène, et dégage un gaz toxique.",
+"off": 271,
+"toff": 271
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "[curious]",
+"text": "Et les bougies, c'est sans danger ?",
+"off": 325,
+"toff": 335
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Chaque hiver, des bougies oubliées provoquent des incendies.",
+"off": 371,
+"toff": 371
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Coincé dans l'ascenseur pendant la panne ? N'essaie pas d'ouvrir les portes.",
+"off": 432,
+"toff": 432
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Appuie sur le bouton d'appel, ou appelle le cent-douze, et attends.",
+"off": 509,
+"toff": 509
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "[curious]",
+"text": "Quand le courant revient, tu rebranches tout en même temps ?",
+"off": 577,
+"toff": 587
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Non ! Un appareil à la fois, pour ne pas surcharger le réseau.",
+"off": 648,
+"toff": 648
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "big",
+"tag": "[excited]",
+"text": "Alors, le générateur dans l'appartement ? C'est mortel !",
+"off": 711,
+"toff": 721
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Il dégage du monoxyde de carbone, sans couleur ni odeur.",
+"off": 778,
+"toff": 778
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Un générateur, c'est seulement dehors, loin des fenêtres.",
+"off": 835,
+"toff": 835
+},
+{
+"part": 0,
+"shot": 13,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "Mal de tête, nausée, envie de dormir ? Sors tout de suite, et appelle le cent-douze.",
+"off": 893,
+"toff": 903
+},
+{
+"part": 0,
+"shot": 14,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 988,
+"toff": 988
+}
+],
+"texts": [
+"[shocked] Panne de courant depuis des jours, et ton voisin a un générateur ! [shocked] Il l'a installé… dans son appartement ! [serious] C'est dangereux, ou pas ? Regarde bien, la réponse est à la fin. [curious] Autre idée : chauffer la maison avec la cuisinière à gaz ? Non ! Elle brûle l'oxygène, et dégage un gaz toxique. [curious] Et les bougies, c'est sans danger ? Chaque hiver, des bougies oubliées provoquent des incendies. Coincé dans l'ascenseur pendant la panne ? N'essaie pas d'ouvrir les portes. Appuie sur le bouton d'appel, ou appelle le cent-douze, et attends. [curious] Quand le courant revient, tu rebranches tout en même temps ? Non ! Un appareil à la fois, pour ne pas surcharger le réseau. [excited] Alors, le générateur dans l'appartement ? C'est mortel ! Il dégage du monoxyde de carbone, sans couleur ni odeur. Un générateur, c'est seulement dehors, loin des fenêtres. [excited] Mal de tête, nausée, envie de dormir ? Sors tout de suite, et appelle le cent-douze. Abonne-toi, et apprends à survivre !"
+]
+}

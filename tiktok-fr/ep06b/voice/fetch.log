@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/my-first-project/tiktok-fr/ep06b/voice/fetch.py", line 29, in <module>
+    if sf.endswith('result.json'): dl(sf,f'audio/p{int(i):02d}.align.{sf.split("/chunks/")[1].split("/")[0]}.json')
+                                                                      ~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

@@ -1,0 +1,160 @@
+{
+"parts": [
+"Main"
+],
+"segs": [
+{
+"part": 0,
+"shot": 0,
+"sub": 0,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Des pêcheurs sont assis sur le lac gelé. Donc c'est sans danger ?",
+"off": 0,
+"toff": 10
+},
+{
+"part": 0,
+"shot": 0,
+"sub": 1,
+"style": "shock",
+"tag": "[shocked]",
+"text": "Pas si vite ! La glace peut te piéger !",
+"off": 76,
+"toff": 86
+},
+{
+"part": 0,
+"shot": 1,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Comment savoir si la glace tient ? Le piège le plus sournois est à la fin.",
+"off": 126,
+"toff": 136
+},
+{
+"part": 0,
+"shot": 2,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Pour une personne, la glace doit faire au moins sept centimètres.",
+"off": 211,
+"toff": 211
+},
+{
+"part": 0,
+"shot": 3,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Pour un groupe, au moins douze centimètres.",
+"off": 277,
+"toff": 277
+},
+{
+"part": 0,
+"shot": 4,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Une glace transparente et bleutée, c'est la plus solide.",
+"off": 321,
+"toff": 321
+},
+{
+"part": 0,
+"shot": 5,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Une glace blanche et trouble est deux fois plus faible.",
+"off": 378,
+"toff": 378
+},
+{
+"part": 0,
+"shot": 6,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Grise, jaune ou sombre ? Danger ! Il y a de l'eau dessous.",
+"off": 434,
+"toff": 434
+},
+{
+"part": 0,
+"shot": 7,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Évite les roseaux, les branches, et les endroits où arrivent des ruisseaux.",
+"off": 493,
+"toff": 493
+},
+{
+"part": 0,
+"shot": 8,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Et ne saute jamais pour tester la glace !",
+"off": 569,
+"toff": 569
+},
+{
+"part": 0,
+"shot": 9,
+"sub": 0,
+"style": "big",
+"tag": "[serious]",
+"text": "Alors, là où sont les pêcheurs, c'est sûr ?",
+"off": 611,
+"toff": 621
+},
+{
+"part": 0,
+"shot": 10,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Non ! À deux pas, la glace peut être beaucoup plus fine.",
+"off": 665,
+"toff": 665
+},
+{
+"part": 0,
+"shot": 11,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Et sous une épaisse couche de neige, la glace est plus fine : la neige la réchauffe.",
+"off": 722,
+"toff": 722
+},
+{
+"part": 0,
+"shot": 12,
+"sub": 0,
+"style": "happy",
+"tag": "[excited]",
+"text": "Tu entends un craquement ? Allonge-toi, et recule en rampant !",
+"off": 807,
+"toff": 817
+},
+{
+"part": 0,
+"shot": 13,
+"sub": 0,
+"style": "norm",
+"tag": "",
+"text": "Abonne-toi, et apprends à survivre !",
+"off": 880,
+"toff": 880
+}
+],
+"texts": [
+"[shocked] Des pêcheurs sont assis sur le lac gelé. Donc c'est sans danger ? [shocked] Pas si vite ! La glace peut te piéger ! [serious] Comment savoir si la glace tient ? Le piège le plus sournois est à la fin. Pour une personne, la glace doit faire au moins sept centimètres. Pour un groupe, au moins douze centimètres. Une glace transparente et bleutée, c'est la plus solide. Une glace blanche et trouble est deux fois plus faible. Grise, jaune ou sombre ? Danger ! Il y a de l'eau dessous. Évite les roseaux, les branches, et les endroits où arrivent des ruisseaux. Et ne saute jamais pour tester la glace ! [serious] Alors, là où sont les pêcheurs, c'est sûr ? Non ! À deux pas, la glace peut être beaucoup plus fine. Et sous une épaisse couche de neige, la glace est plus fine : la neige la réchauffe. [excited] Tu entends un craquement ? Allonge-toi, et recule en rampant ! Abonne-toi, et apprends à survivre !"
+]
+}

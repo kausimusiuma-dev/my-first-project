@@ -1,0 +1,18 @@
+# TikTok FR ep06b
+P:Main
+stairs{dark:1,knock:1}|shock|Panne de courant depuis des jours, et ton voisin a un *générateur* !
+=|shock|Il l'a installé… dans son *appartement* !
+card{k:'generator'}|big|C'est dangereux, ou pas ? Regarde bien, la réponse est *à la fin*.
+card{k:'myth1'}|norm|Autre idée : chauffer la maison avec la *cuisinière à gaz* ?
+card{k:'myth1b'}|norm|Non ! Elle brûle l'oxygène, et dégage un gaz *toxique*.
+card{k:'myth2'}|norm|Et les bougies, c'est *sans danger* ?
+card{k:'myth2b'}|norm|Chaque hiver, des bougies oubliées provoquent des *incendies*.
+card{k:'lift'}|norm|Coincé dans l'ascenseur pendant la panne ? N'essaie *pas* d'ouvrir les portes.
+card{k:'lift2'}|norm|Appuie sur le bouton d'appel, ou appelle le *112*, et attends.
+card{k:'myth3'}|norm|Quand le courant revient, tu rebranches *tout* en même temps ?
+card{k:'myth3b'}|norm|Non ! Un appareil à la fois, pour ne pas *surcharger* le réseau.
+card{k:'gen2'}|big|Alors, le générateur dans l'appartement ? C'est *mortel* !
+card{k:'co2'}|norm|Il dégage du *monoxyde de carbone*, sans couleur ni odeur.
+card{k:'gen3'}|norm|Un générateur, c'est seulement *dehors*, loin des fenêtres.
+card{k:'co3'}|happy|Mal de tête, nausée, envie de dormir ? Sors *tout de suite*, et appelle le 112.
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

@@ -1,0 +1,16 @@
+# TikTok FR ep09a
+P:Main
+forest{dusk:1,zoom:[1.25,1.08]}|shock|La nuit tombe. Autour de toi, rien que des *arbres* !
+=|shock|Où est la maison ? Où est le *chemin* ?
+forest{lost:1}|whisper|Tu es perdu dans la forêt. Quel est le *premier* réflexe ? Réponse à la fin.
+lost{phase:'phone'}|norm|Appelle le *112*. C'est gratuit, même sans crédit.
+card{k:'where'}|norm|Dis que tu es perdu, d'où tu viens, et ce que tu *vois* autour.
+card{k:'battery'}|norm|Ensuite, économise ta batterie : mode *économie d'énergie*.
+lost{phase:'whistle'}|norm|Siffle avec un sifflet : on l'entend bien plus *loin* que ta voix.
+card{k:'sos3'}|norm|Trois signaux d'affilée, c'est un appel de *détresse*.
+forest{hat:1}|norm|Accroche un vêtement de couleur *vive* à une branche, bien haut.
+card{k:'clearing'}|norm|S'il y a une clairière, va dessus : on te verra *du ciel*.
+forest{run:1}|big|Mais surtout, ne cours pas dans tous les sens : tu te perds *encore plus* !
+card{k:'stop'}|big|Voici la réponse : dès que tu comprends que tu es perdu, *arrête-toi* !
+lost{phase:'hug'}|happy|La règle des enfants : *serre un arbre* dans tes bras, et reste là. Les secours te trouveront.
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !

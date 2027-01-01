@@ -1,0 +1,17 @@
+# TikTok FR ep05a
+P:Main
+room{phase:'dark',mood:'scared',zoom:[1.25,1.1]}|shock|Moins quarante-cinq dehors, et ton chauffage *tombe en panne* !
+=|shock|Chaque heure, il fait plus *froid* chez toi !
+card{k:'title'}|big|Comment tenir vingt-quatre heures sans *geler* ? Le meilleur truc est à la fin.
+card{k:'drop'}|norm|Sans chauffage, un appartement se refroidit en *quelques heures*.
+card{k:'body35'}|norm|Si ton corps descend sous trente-cinq degrés, c'est l'*hypothermie*.
+card{k:'danger'}|norm|Tu trembles, puis tu ne trembles plus et tu as sommeil ? *Danger* !
+plan{close:1}|norm|Règle un : choisis *une seule pièce*, et ferme toutes les portes.
+window{temp:-45,towel:1}|norm|Bouche les fentes des fenêtres avec des *serviettes*.
+window{temp:-45,blanket:1}|norm|Couvre la fenêtre avec une *couverture* épaisse.
+layers{n:4}|norm|Règle deux : habille-toi en *couches*. Bonnet et chaussettes, même à la maison.
+card{k:'alcohol'}|norm|Et pas d'alcool : il donne l'impression de chaud, mais tu *refroidis* plus vite.
+tent{build:.3}|big|Et voici le meilleur truc : construis une *tente* sur ton lit !
+tent{build:1,inside:1}|norm|Des chaises, un balai, deux couvertures : ton corps *réchauffe* ce petit espace.
+tent{build:1,inside:1,cat:1}|happy|Et si ton chat vient avec toi, c'est une *bouillotte bonus* !
+card{k:'sub'}|norm|Abonne-toi, et apprends à *survivre* !
