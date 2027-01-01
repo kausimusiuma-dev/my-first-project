@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "videos/README.md": {
-    "mtime": 1798739512.6313891,
-    "seen": 1798739513.699859,
-    "ast_hash": "7c5f51e9a78eec367267ea8a1fe3392c",
+    "mtime": 1798794568.4692552,
+    "seen": 1798794571.836894,
+    "ast_hash": "7f0b3b00182a842e85e57f8f65ac7819",
     "semantic_hash": ""
   },
   "videos/ep01-trois-notifications.md": {
@@ -336,9 +336,9 @@
     "semantic_hash": ""
   },
   "videos/ep06-nouvel-an.md": {
-    "mtime": 1798739508.6632006,
-    "seen": 1798739513.6998746,
-    "ast_hash": "b38718daed1d6244102443f9d3df7178",
+    "mtime": 1798794568.468836,
+    "seen": 1798794571.8369045,
+    "ast_hash": "d8f80e5fc50ec7321b57b117a0378e12",
     "semantic_hash": ""
   },
   "videos/render_cartoon/ep06_build.py": {

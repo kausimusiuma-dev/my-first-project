@@ -2,7 +2,7 @@
 
 🇫🇷 **Le Nouvel An : 5 mots du Prophète ﷺ qui changent tout** — 🇷🇺 **Новый год: 5 слов Пророка ﷺ, которые меняют всё**
 
-Статус: **собрано 31.12.2026 — лонг 12:02, 4 Shorts, обложка; черновики в vidIQ, выходят 01.01 (лонг + Shorts 1–2) и 02.01.2027 (Shorts 3–4).** Файлы: `laisse-une-trace_ep6_long.mp4`, `laisse-une-trace_ep6_short1…4.mp4`, `laisse-une-trace_ep6_oblozhka.jpg`.
+Статус: **опубликовано 01.01.2027 — лонг https://www.youtube.com/watch?v=tNGP608vDR8 (12:02), Shorts 1–2 вышли 01.01, Shorts 3–4 выходят 02.01.2027.** Файлы: `laisse-une-trace_ep6_long.mp4`, `laisse-une-trace_ep6_short1…4.mp4`, `laisse-une-trace_ep6_oblozhka.jpg`.
 
 Задание пользователя 31.12: «Щас новый год нужен ролик под это. Есть хадис: кто уподобляется какому-то народу, тот из них. Усовершенствуй это, создай 12-мин ролик». Сценарий и расходы утверждены («Делай»).
 
@@ -101,7 +101,7 @@
 
 Собраны 31.12 (код `render_cartoon/ep06_shorts.py`). У каждого сверху всё время плашка « PARTIE n/5 », по ходу — плашки, лента-источник и карточка с арабским текстом из лонга, субтитры по смыслу; громкость −14 LUFS. Фраза-переход у всех одна: 🇫🇷 « La suite est dans la vidéo complète : le lien est juste en dessous. » — 🇷🇺 «Продолжение — в полном видео: ссылка прямо под этим роликом.»
 
-Описание каждого Short кончается строкой « ▶ Vidéo complète : <ссылка на лонг> » — «▶ Полное видео: …», затем хэштеги #islam #nouvelan #shorts.
+Описание каждого Short кончается строкой « ▶ Vidéo complète : https://www.youtube.com/watch?v=tNGP608vDR8 » — «▶ Полное видео: …», затем хэштеги #islam #nouvelan #shorts.
 
 ### Short 1 (34,6 с) · `laisse-une-trace_ep6_short1.mp4`
 
@@ -168,13 +168,13 @@
 
 Пользователь 31.12 выбрал вариант 2: публикация через vidIQ 01.01 после 08:00 UTC (лимит 31.12 — 3 из 3 загрузок — израсходован). Очередь старых Shorts сдвинута на 2 дня: серия 4 Short 7 и серия 5 Shorts 2–3 — 03.01, серия 5 Shorts 4–5 и исправленный Short 4 серии 4 — 04.01.
 
-Все ролики: публичные, категория «Образование» (27), «синтетический контент» — нет, обложка лонга приложена к черновику. В описаниях Shorts вместо ссылки стоит «[LIEN]» — её заменят ссылкой на лонг сразу после его публикации.
+Лонг вышел 01.01.2027 в 09:08 по Парижу, обложка встала (проверено по превью YouTube). Все ролики: публичные, категория «Образование» (27), «синтетический контент» — нет, обложка лонга приложена к черновику. В описаниях всех 4 Shorts «[LIEN]» заменён ссылкой на лонг (01.01, сразу после его публикации).
 
-| Ролик | Дата | Черновик vidIQ (postId) |
+| Ролик | Дата | Ссылка / черновик vidIQ (postId) |
 |---|---|---|
-| Лонг « Le Nouvel An : 5 mots du Prophète ﷺ qui changent tout \| Rappel islam » | 01.01.2027, ≈ 09:07 по Парижу (план) | `29c21004-8abf-4f90-b134-6bfbc223e957` |
-| Short 1 « Cinq mots du Prophète ﷺ sur le Nouvel An » | 01.01.2027 (план) | `fd75369e-3265-45ab-a756-177002b22ddd` |
-| Short 2 « Pourquoi l'année commence le 1er janvier ? » | 01.01.2027 (план) | `0018fd17-e3e0-437c-bc45-8e0e093c36d1` |
+| Лонг « Le Nouvel An : 5 mots du Prophète ﷺ qui changent tout \| Rappel islam » | 01.01.2027 | https://www.youtube.com/watch?v=tNGP608vDR8 |
+| Short 1 « Cinq mots du Prophète ﷺ sur le Nouvel An » | 01.01.2027 | https://www.youtube.com/watch?v=V1ZmAYYZSJQ |
+| Short 2 « Pourquoi l'année commence le 1er janvier ? » | 01.01.2027 | https://www.youtube.com/watch?v=mkcyJNxa_gE |
 | Short 3 « Deux fêtes à Médine : ce que le Prophète ﷺ a fait » | 02.01.2027, ≈ 10:07 по Парижу (план) | `0f895a9d-a96f-4a56-acaf-ee691e60c2c0` |
 | Short 4 « Une année de plus ? Non : une année de moins » | 02.01.2027 (план) | `417051c9-979c-4ef4-a90c-95bbc1687edf` |
 
